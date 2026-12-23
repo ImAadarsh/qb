@@ -15,28 +15,29 @@
 13. b) Soviet Union
 14. b) To capture high‑resolution images of distant galaxies and stars
 15. a) Mangalyaan
-16. b) John Glenn
-17. b) Voyager 1
-18. a) Developing reusable rockets for commercial space tourism
-19. b) To study the outer Solar System and beyond
-20. b) ESA (European Space Agency)
-21. a) Arthur C. Clarke
-22. b) Telstar 1
-23. a) NASA's Curiosity Rover
-24. a) To provide global satellite internet coverage
-25. a) Scott Kelly
-26. a) Voyager 1
-27. c) Tiangong Space Station (TSS)
-28. a) Richard Branson
-29. a) To conduct long‑duration spaceflight experiments
-30. b) ESA (European Space Agency)
-31. a) Alexei Leonov
-32. a) Artemis
-33. a) SpaceX
-34. b) To study the geology of Mars
-35. a) Robert Goddard
-36. a) New Horizons
-37. b) ADITYA‑L1
-38. a) Gennady Padalka
-39. c) NASA and ESA collaboration
-40. a) To explore Jupiter's moon Europa for signs of life 
+
+16. a) James Webb Space Telescope
+17. b) Artemis
+18. c) Starship
+19. a) Starship Flight 5
+20. b) Voyager 1
+21. c) DART
+22. a) Tiangong
+23. b) Ingenuity
+24. c) JUICE
+25. a) Europa Clipper
+26. b) Space Launch System (SLS)
+27. c) Intuitive Machines
+28. a) Chang'e 6
+29. b) Solar sail
+30. c) New Glenn
+31. a) L2
+32. b) Falcon 9
+33. c) Gaganyaan
+34. a) OSIRIS-REx
+35. b) Karman line
+36. c) Voyager
+37. a) NISAR
+38. b) Ariane 6
+39. c) Liquid methane and liquid oxygen
+40. a) Euclid

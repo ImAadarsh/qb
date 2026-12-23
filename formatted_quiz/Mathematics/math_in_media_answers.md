@@ -25,28 +25,28 @@
 23. b) Lucy
 24. b) Blackjack
 25. a) Professor Layton
-26. b) Euclid
-27. b) Babylonian
-28. a) Archimedes
-29. b) René Descartes
-30. a) Liber Abaci
-31. a) Maya
-32. a) Andrew Wiles
-33. c) Ahmes
-34. b) Emmy Noether
-35. c) Gottfried Wilhelm Leibniz
-36. a) Baghdad
-37. b) Liu Hui
-38. b) Omar Khayyam
-39. a) Gerolamo Cardano
-40. a) Albrecht Dürer
-41. b) Graph theory
-42. a) Linear algebra
-43. a) Traveling Salesman Problem
-44. a) Chaos theory applications
-45. c) Network theory
-46. c) Dynamic stochastic general equilibrium models
-47. b) Claire Voisin
-48. b) Deep learning with attention mechanisms
-49. b) Zero‑knowledge proofs
-50. a) Stochastic optimization 
+26. b) Katherine Johnson
+27. a) Srinivasa Ramanujan
+28. a) "The Prisoner of Benda"
+29. b) A near-miss to Fermat's Last Theorem
+30. c) 10
+31. a) Prime numbers and their powers
+32. b) Enigma
+33. c) Different number bases
+34. a) A square
+35. b) $\pi$
+36. c) Prime numbers
+37. a) Chaos theory
+38. b) 73
+39. a) A 216-digit number pattern
+40. c) Planck's constant
+41. b) Portal
+42. a) On-base percentage and linear regression analysis
+43. c) Pythagoras
+44. a) The Curious Cases of Rutherford & Fry
+45. b) Hexadecimal
+46. c) A red herring
+47. a) Fermat's Room
+48. b) M. C. Escher
+49. a) 2
+50. c) Mathologer

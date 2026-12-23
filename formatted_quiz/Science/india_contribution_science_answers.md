@@ -25,28 +25,28 @@
 23. a) Hindu‑Arabic Numerals
 24. a) Crescograph
 25. a) Krishnan Iyer
-26. a) Serum Institute of India
-27. a) Mission Mangal
-28. b) Hyderabad
-29. a) Co‑WIN
-30. b) Christian Medical College (CMC) Vellore
-31. a) Praana
-32. a) Zydus Cadila
-33. b) Pad Man
-34. a) Unified Payments Interface (UPI)
-35. a) Mangalyaan
-36. a) Covaxin
-37. a) Mynvax
-38. a) AgVa Healthcare
-39. a) Pradhan Mantri Jan Aushadhi Yojana
-40. b) Bangalore
-41. a) Biocon
-42. a) Ayushman Bharat Digital Mission
-43. a) Gennova Biopharmaceuticals
-44. a) Centre for Development of Advanced Computing (C‑DAC)
-45. a) Rail Coach Factory, Kapurthala
-46. a) IIT Delhi
-47. a) Shukrayaan‑1
-48. b) Vistan Robotics
-49. a) Bharat Heavy Electricals Limited (BHEL)
-50. c) Pradhan Mantri Gramin Digital Saksharta Abhiyan (PMGDISHA) 
+26. a) Srinivasa Ramanujan
+27. b) Chandrayaan-3
+28. c) Vikram Sarabhai
+29. a) Sushruta
+30. b) Aditya-L1
+31. c) Har Gobind Khorana
+32. a) Prasanta Chandra Mahalanobis
+33. b) Jagadish Chandra Bose
+34. c) M. S. Swaminathan
+35. a) Prafulla Chandra Ray
+36. b) Aryabhata
+37. c) Venkatraman Ramakrishnan
+38. a) A. P. J. Abdul Kalam
+39. b) Aryabhata
+40. c) Mangalyaan
+41. a) G. N. Ramachandran
+42. b) Asima Chatterjee
+43. c) Birbal Sahni
+44. a) Gaganyaan
+45. b) Shanti Swarup Bhatnagar
+46. c) Tessy Thomas
+47. a) Bhaskara II
+48. b) E. C. G. Sudarshan
+49. c) IRNSS
+50. a) Gagandeep Kang

@@ -25,28 +25,28 @@
 23. b) Calcium Sulfate
 24. c) Sucrose
 25. b) Aluminum Sulfate
-26. b) Calcium Hydroxide
-27. b) Tetrafluoroethane
-28. c) Hydrated Silica
-29. b) Carbonic Acid
-30. c) Litmus Paper
-31. b) Calcium Oxide
-32. b) Phenyl oxalate ester
-33. b) Ethanol
-34. c) Calcium Carbonate
-35. b) Perchloroethylene
-36. b) Citric Acid
-37. b) Carbon Dioxide
-38. b) H₂S
-39. b) Ammonium Nitrate
-40. c) Sodium Bicarbonate
-41. a) Calcium Phosphate
-42. b) Urea
-43. c) Mercury
-44. c) Helium
-45. b) Tin
-46. b) Hydrogen
-47. c) Lead
-48. c) Gold
-49. b) Iodine
-50. b) Magnesium 
+26. a) Iron
+27. b) Dry ice
+28. c) Hydrogen
+29. a) $CH_4$
+30. b) Neon
+31. c) Calcium carbonate
+32. a) Bromine
+33. b) $O_3$
+34. c) Potassium
+35. a) Sulfuric acid
+36. b) Carbon
+37. c) Laughing gas
+38. a) Silver
+39. b) Iron(III) oxide
+40. c) Silicon
+41. a) Ammonium nitrate
+42. b) Gold
+43. c) $HCl$
+44. a) Polonium
+45. b) Silicon dioxide
+46. c) Oxygen
+47. a) Pb
+48. b) Ethanol
+49. c) Diamond
+50. a) Titanium

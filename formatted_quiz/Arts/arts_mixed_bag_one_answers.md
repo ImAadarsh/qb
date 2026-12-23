@@ -25,28 +25,28 @@
 23. b) Gang leader  
 24. b) Supporting classical music  
 25. a) British Indian Army  
-26. b) Advocating for farmers' rights  
-27. b) Black tea  
-28. a) Economic cooperation and development  
-29. b) Third Anglo‑Mysore War  
-30. a) Trains  
-31. a) It is believed to be a sacred site for Hindus  
-32. b) Newspaper editor  
-33. b) Kagyupa  
-34. b) Social stigma and discrimination  
-35. b) Balarama  
-36. b) Carnatic classical music  
-37. b) Project Tiger  
-38. c) Life insurance  
-39. b) Table grapes  
-40. b) To restore communal harmony  
-41. a) Its size and grizzled fur  
-42. b) Enhanced navigational accuracy  
-43. a) Faster pruning  
-44. b) National Senior Champion  
-45. b) Self‑discovery  
-46. b) Arunachal Pradesh  
-47. a) Increased educational opportunities in Kashmir  
-48. a) It is a major pilgrimage site  
-49. b) Overthrowing British rule in India  
-50. b) A music magazine 
+26. b) Kirana gharana  
+27. c) Gujarat  
+28. a) Muga silk  
+29. b) Moidams  
+30. c) Bansuri  
+31. a) Nagaland  
+32. b) Rukmini Devi Arundale  
+33. c) Bankim Chandra Chattopadhyay  
+34. a) Spiti Valley  
+35. b) Balkrishna Doshi  
+36. c) Cheriyal scroll painting  
+37. a) Tyagaraja  
+38. b) Karnataka  
+39. c) Shakti  
+40. a) Prithviraj Kapoor  
+41. b) Lost-wax casting  
+42. c) Pune  
+43. a) Bharata Muni  
+44. b) Mawphlang Sacred Forest  
+45. c) Anish Kapoor  
+46. a) Andhra Pradesh  
+47. b) Satyajit Ray  
+48. c) West Bengal  
+49. a) Sarod  
+50. b) Nashik  

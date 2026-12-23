@@ -125,127 +125,127 @@
     b) Orlando Bloom  
     c) Keira Knightley
 
-26. Who again directed "Titanic"?  
-    a) James Cameron  
-    b) Steven Spielberg  
-    c) Martin Scorsese
+26. Which 2019 South Korean film directed by Bong Joon-ho became the first non-English language movie to win the Academy Award for Best Picture?  
+   a) Minari  
+   b) Parasite  
+   c) Oldboy
 
-27. Which series is set in Stars Hollow again?  
-    a) Gilmore Girls  
-    b) The O.C.  
-    c) Gossip Girl
+27. Who directed the 2023 biographical thriller 'Oppenheimer', which won seven Academy Awards including Best Picture?  
+   a) Christopher Nolan  
+   b) Denis Villeneuve  
+   c) Ridley Scott
 
-28. Re‑asking: which actor played the Joker in "The Dark Knight"?  
-    a) Heath Ledger  
-    b) Jack Nicholson  
-    c) Jared Leto
+28. In 2024, which Payal Kapadia film became the first Indian feature in 30 years to compete for the Palme d'Or at Cannes, winning the Grand Prix?  
+   a) Laapataa Ladies  
+   b) Girls Will Be Girls  
+   c) All We Imagine as Light
 
-29. Which Tim Allen sitcom ran 1989‑1998?  
-    a) Home Improvement  
-    b) The Fresh Prince of Bel‑Air  
-    c) Roseanne
+29. Which animated Studio Ghibli film, directed by Hayao Miyazaki, won the Academy Award for Best Animated Feature in 2024?  
+   a) Spirited Away  
+   b) The Boy and the Heron  
+   c) Howl's Moving Castle
 
-30. Who does Jodie Foster portray in "The Silence of the Lambs"?  
-    a) Clarice Starling  
-    b) Hannibal Lecter  
-    c) Buffalo Bill
+30. In the sci-fi epic 'Dune' (2021) and 'Dune: Part Two' (2024), what is the name of the desert planet that is the sole source of 'melange'?  
+   a) Arrakis  
+   b) Caladan  
+   c) Giedi Prime
 
-31. Who directed "The Lord of the Rings" trilogy (asked again)?  
-    a) Peter Jackson  
-    b) Steven Spielberg  
-    c) James Cameron
+31. Who starred as Evelyn Quan Wang in the 2022 multiverse film 'Everything Everywhere All at Once', winning the Oscar for Best Actress?  
+   a) Stephanie Hsu  
+   b) Sandra Oh  
+   c) Michelle Yeoh
 
-32. Which actress plays Katniss Everdeen (again)?  
-    a) Jennifer Lawrence  
-    b) Shailene Woodley  
-    c) Mila Kunis
+32. Which Indian documentary short, directed by Kartiki Gonsalves, won the Academy Award for Best Documentary Short Film in 2023?  
+   a) All That Breathes  
+   b) The Elephant Whisperers  
+   c) Writing with Fire
 
-33. Which New York‑based web series (asked again) champions female friendship?  
-    a) Friends  
-    b) How I Met Your Mother  
-    c) Broad City
+33. In the HBO series 'Succession', what is the name of the media conglomerate owned by the Roy family?  
+   a) Waystar Royco  
+   b) Pierce Global  
+   c) GoJo Media
 
-34. Tony Soprano's actor (again):  
-    a) James Gandolfini  
-    b) Lorraine Bracco  
-    c) Edie Falco
+34. Who played the title role in Greta Gerwig's 2023 blockbuster film 'Barbie'?  
+   a) Emma Stone  
+   b) Florence Pugh  
+   c) Margot Robbie
 
-35. Character played by Keanu Reeves (again):  
-    a) Neo  
-    b) Morpheus  
-    c) Agent Smith
+35. Which 2024 historical drama series, adapted from James Clavell's novel, won a record 18 Emmy Awards in a single season?  
+   a) The Bear  
+   b) Shogun  
+   c) Fallout
 
-36. Actor portraying Jack Sparrow once more:  
-    a) Johnny Depp  
-    b) Orlando Bloom  
-    c) Keira Knightley
+36. Who composed the iconic score for films such as 'Interstellar', 'The Lion King', and 'Dune'?  
+   a) Hans Zimmer  
+   b) John Williams  
+   c) Ludwig Goransson
 
-37. Director of "Titanic" (repeat):  
-    a) James Cameron  
-    b) Steven Spielberg  
-    c) Martin Scorsese
+37. Which Malayalam survival thriller, directed by Chidambaram in 2024, became one of the highest-grossing Malayalam films of all time?  
+   a) Aadujeevitham  
+   b) Aavesham  
+   c) Manjummel Boys
 
-38. Series set in Stars Hollow (repeat):  
-    a) Gilmore Girls  
-    b) The O.C.  
-    c) Gossip Girl
+38. In Pixar's 'Inside Out 2' (2024), which new emotion voiced by Maya Hawke takes control of Riley's console?  
+   a) Envy  
+   b) Anxiety  
+   c) Nostalgia
 
-39. Joker actor (repeat):  
-    a) Heath Ledger  
-    b) Jack Nicholson  
-    c) Jared Leto
+39. Who directed 'Anora', which won the Palme d'Or at Cannes in 2024 and Best Picture at the 2025 Oscars?  
+   a) Sean Baker  
+   b) Brady Corbet  
+   c) Coralie Fargeat
 
-40. Tim Allen sitcom (repeat):  
-    a) Home Improvement  
-    b) The Fresh Prince of Bel‑Air  
-    c) Roseanne
+40. Which Indian actor won the National Film Award for Best Actor for his performance in the 2021 Telugu film 'Pushpa: The Rise'?  
+   a) Ram Charan  
+   b) Jr. NTR  
+   c) Allu Arjun
 
-41. Character played by Jodie Foster (repeat):  
-    a) Clarice Starling  
-    b) Hannibal Lecter  
-    c) Buffalo Bill
+41. In the Apple TV+ series 'Severance', employees undergo a surgical procedure to separate what two things?  
+   a) Dreams and waking thoughts  
+   b) Work memories and personal memories  
+   c) Speech and emotion
 
-42. Who directed "The Avengers" (repeat)?  
-    a) Joss Whedon  
-    b) James Cameron  
-    c) Steven Spielberg
+42. Which 1994 Quentin Tarantino film features an anthology of crime stories starring John Travolta, Samuel L. Jackson, and Uma Thurman?  
+   a) Pulp Fiction  
+   b) Reservoir Dogs  
+   c) Jackie Brown
 
-43. Actress playing Cersei Lannister (repeat):  
-    a) Lena Headey  
-    b) Emilia Clarke  
-    c) Maisie Williams
+43. Who played the role of Carmy Berzatto, a fine-dining chef returning to run his family's sandwich shop in Chicago, in 'The Bear'?  
+   a) Ebon Moss-Bachrach  
+   b) Ayo Edebiri  
+   c) Jeremy Allen White
 
-44. Main continent in "Game of Thrones" (repeat):  
-    a) Westeros  
-    b) Essos  
-    c) Sothoryos
+44. Which 2023 Hindi satirical comedy-drama, directed by Kiran Rao, follows two brides who are accidentally swapped on a train?  
+   a) 12th Fail  
+   b) Laapataa Ladies  
+   c) Rocky Aur Rani Kii Prem Kahaani
 
-45. Actor portraying Bane (repeat):  
-    a) Tom Hardy  
-    b) Heath Ledger  
-    c) Liam Neeson
+45. Which Japanese monster franchise celebrated its 70th anniversary in 2024 after 'Godzilla Minus One' won the Oscar for Best Visual Effects?  
+   a) Godzilla  
+   b) Gamera  
+   c) Ultraman
 
-46. Which actor played Luke Skywalker in the original "Star Wars" trilogy?  
-    a) Mark Hamill  
-    b) Harrison Ford  
-    c) Carrie Fisher
+46. Who directed the 1954 Japanese masterpiece 'Seven Samurai', which inspired numerous Westerns and action films?  
+   a) Yasujiro Ozu  
+   b) Kenji Mizoguchi  
+   c) Akira Kurosawa
 
-47. Which sitcom (1994‑2004) starred Jennifer Aniston and friends?  
-    a) Friends  
-    b) Seinfeld  
-    c) How I Met Your Mother
+47. In the animated series 'Arcane', based on the game 'League of Legends', what are the names of the two sisters at the centre of the story?  
+   a) Caitlyn and Mel  
+   b) Vi and Jinx  
+   c) Lux and Morgana
 
-48. Director of "The Lord of the Rings" (repeat again):  
-    a) Peter Jackson  
-    b) Steven Spielberg  
-    c) James Cameron
+48. Which 2024 film starring Demi Moore as an aging celebrity using a black-market drug won Best Screenplay at Cannes?  
+   a) The Substance  
+   b) Emilia Perez  
+   c) Conclave
 
-49. Actress playing Katniss Everdeen (repeat):  
-    a) Jennifer Lawrence  
-    b) Shailene Woodley  
-    c) Mila Kunis
+49. Who portrayed the legendary mathematician Srinivasa Ramanujan in the 2015 biographical film 'The Man Who Knew Infinity'?  
+   a) Irrfan Khan  
+   b) Riz Ahmed  
+   c) Dev Patel
 
-50. Popular feminist web series set in New York (repeat):  
-    a) Friends  
-    b) How I Met Your Mother  
-    c) Broad City 
+50. Which streaming series, created by Hwang Dong-hyuk, became Netflix's most-watched non-English show upon its 2021 debut and returned for Season 2 in December 2024?  
+   a) Alice in Borderland  
+   b) Squid Game  
+   c) Money Heist

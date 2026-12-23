@@ -125,127 +125,127 @@
     b) Andrey Kolmogorov  
     c) Kurt Gödel
 
-26. René Descartes' *La Géométrie* introduced which mathematical concept?  
-    a) Modular arithmetic  
-    b) Cartesian coordinates  
-    c) Fibonacci sequence
+26. Which number is known as the Hardy-Ramanujan number because it is the smallest number expressible as the sum of two positive cubes in two different ways?  
+   a) 1729  
+   b) 4104  
+   c) 13832
 
-27. The book *Principia Mathematica* by Whitehead and Russell focuses on …  
-    a) Quantum mechanics  
-    b) Symbolic logic  
-    c) Probability theory
+27. What is the only even prime number?  
+   a) 0  
+   b) 2  
+   c) 4
 
-28. Which book formalized quantum mechanics using Hilbert spaces?  
-    a) *Mathematische Grundlagen der Quantenmechanik*  
-    b) *Grundbegriffe der Wahrscheinlichkeitsrechnung*  
-    c) *Theory of Games and Economic Behavior*
+28. Which constant is approximately $1.6180339887\dots$ and satisfies $\phi^2 = \phi + 1$?  
+   a) Euler's number  
+   b) The Feigenbaum constant  
+   c) The Golden Ratio
 
-29. The foundation of game theory was established in …  
-    a) Gödel's *On Formally Undecidable Propositions*  
-    b) *Theory of Games and Economic Behavior*  
-    c) *Disquisitiones Arithmeticae*
+29. What is a positive integer called if it equals the sum of its proper positive divisors (for example, 6 and 28)?  
+   a) A perfect number  
+   b) An abundant number  
+   c) A triangular number
 
-30. Andrey Kolmogorov's seminal work in probability theory is titled …  
-    a) *Grundbegriffe der Wahrscheinlichkeitsrechnung*  
-    b) *La Géométrie*  
-    c) *Principia Mathematica*
+30. Which 1976 theorem was the first major mathematical theorem proved with substantial computer assistance?  
+   a) The Kepler Conjecture  
+   b) The Four Color Theorem  
+   c) Fermat's Last Theorem
 
-31. Kurt Gödel's incompleteness theorems were published in …  
-    a) *Disquisitiones Arithmeticae*  
-    b) *On Formally Undecidable Propositions*  
-    c) *Elements*
+31. What is the name of the curve traced by a point on the rim of a circular wheel as it rolls along a straight line?  
+   a) Catenary  
+   b) Cardioid  
+   c) Cycloid
 
-32. Which book gives a comprehensive overview of mathematical developments across cultures?  
-    a) *A History of Mathematics*  
-    b) *Math Through the Ages*  
-    c) *Journey Through Genius*
+32. Which shape is formed by a hanging chain or cable supported only at its ends under uniform gravity?  
+   a) Catenary  
+   b) Parabola  
+   c) Hyperbola
 
-33. Who wrote *Journey Through Genius: The Great Theorems of Mathematics*?  
-    a) Simon Singh  
-    b) William Dunham  
-    c) Steven Strogatz
+33. What is the sum of all the numbers on a standard European roulette wheel (0 through 36)?  
+   a) 630  
+   b) 666  
+   c) 703
 
-34. *Fermat's Enigma* tells the story of which famous theorem?  
-    a) Pythagorean theorem  
-    b) Fermat's Last Theorem  
-    c) Gödel's incompleteness theorem
+34. Which famous sequence starts $1, 1, 2, 5, 14, 42, 132, \dots$ and counts valid parenthesizations and binary trees?  
+   a) Bell numbers  
+   b) Lucas numbers  
+   c) Catalan numbers
 
-35. What is the focus of *Math Through the Ages*?  
-    a) Advanced mathematical theories  
-    b) Beginner‑friendly history of mathematics  
-    c) Quantum mechanics
+35. What is a prime number $p$ called when $2p + 1$ is also prime?  
+   a) A Sophie Germain prime  
+   b) A Mersenne prime  
+   c) A Fermat prime
 
-36. Steven Strogatz's book *Infinite Powers* discusses …  
-    a) Calculus and its impact on science  
-    b) Probability theory  
-    c) Game theory
+36. Which 17th-century mathematician wrote in the margin of Diophantus's *Arithmetica* that he had a "truly marvelous demonstration" too small to fit?  
+   a) Blaise Pascal  
+   b) Pierre de Fermat  
+   c) Marin Mersenne
 
-37. *The Joy of x* by Steven Strogatz is a …  
-    a) Satirical novel  
-    b) Lighthearted exploration of math in everyday life  
-    c) Comprehensive reference for professionals
+37. What is the mathematical term for a 12-faced regular polyhedron (one of the five Platonic solids)?  
+   a) Icosahedron  
+   b) Octahedron  
+   c) Dodecahedron
 
-38. *How Not to Be Wrong* by Jordan Ellenberg emphasizes …  
-    a) Applications of math in daily decision‑making  
-    b) The history of geometry  
-    c) Algebra and its foundations
+38. How many Platonic solids (convex regular polyhedra) exist in three-dimensional Euclidean space?  
+   a) 5  
+   b) 6  
+   c) 4
 
-39. *The Princeton Companion to Mathematics* is best suited for …  
-    a) Beginners in mathematics  
-    b) Advanced students and professionals  
-    c) Historians of mathematics
+39. Which French mathematician's *Traite de mecanique celeste* famously skipped steps with "it is easy to see," leading translator Nathaniel Bowditch to say it took hours to fill them in?  
+   a) Joseph-Louis Lagrange  
+   b) Pierre-Simon Laplace  
+   c) Jean le Rond d'Alembert
 
-40. *Flatland: A Romance of Many Dimensions* introduces dimensions through …  
-    a) A mathematical proof  
-    b) A fictional two‑dimensional world  
-    c) A set of axioms
+40. What is the name of the fractal formed by repeatedly removing the open middle third of line segments?  
+   a) Koch snowflake  
+   b) Sierpinski gasket  
+   c) Cantor set
 
-41. *Liber Abaci* introduced which famous problem?  
-    a) The Pythagorean theorem  
-    b) The rabbit problem  
-    c) Fermat's Last Theorem
+41. Which mathematical prize, often called the "Nobel Prize of Mathematics," is awarded every four years to mathematicians under age 40?  
+   a) The Fields Medal  
+   b) The Abel Prize  
+   c) The Wolf Prize
 
-42. Which book is described as a satirical novel about dimensions?  
-    a) *Flatland*  
-    b) *The Joy of x*  
-    c) *Infinite Powers*
+42. Which annual mathematics prize, established by the Norwegian government in 2002, has no age limit?  
+   a) The Chern Medal  
+   b) The Abel Prize  
+   c) The Gauss Prize
 
-43. What is a key topic in *The Princeton Companion to Mathematics*?  
-    a) A beginner's guide to algebra  
-    b) Modern mathematics across disciplines  
-    c) Famous mathematical theorems
+43. What is the smallest prime number greater than 100?  
+   a) 103  
+   b) 107  
+   c) 101
 
-44. *Journey Through Genius* discusses …  
-    a) Famous mathematical breakthroughs  
-    b) Practical applications of math  
-    c) Abstract algebra theories
+44. Which mathematician coined the term "fractal" in 1975?  
+   a) Benoit Mandelbrot  
+   b) Gaston Julia  
+   c) Waclaw Sierpinski
 
-45. Which book formalized the mathematical framework for quantum mechanics?  
-    a) *La Géométrie*  
-    b) *Mathematische Grundlagen der Quantenmechanik*  
-    c) *Principia Mathematica*
+45. In Euler's identity $e^{i\pi} + 1 = 0$, how many fundamental mathematical constants appear?  
+   a) 3  
+   b) 5  
+   c) 4
 
-46. Who co‑authored *Theory of Games and Economic Behavior*?  
-    a) John von Neumann and Oskar Morgenstern  
-    b) Bertrand Russell and Alfred North Whitehead  
-    c) Isaac Newton and Carl Friedrich Gauss
+46. What is the name of the paradox in which a solid sphere can be decomposed into finitely many pieces and reassembled into two identical copies of itself?  
+   a) Russell's Paradox  
+   b) Olbers' Paradox  
+   c) Banach-Tarski Paradox
 
-47. What inspired Fermat's work mentioned in *Arithmetica*?  
-    a) Fibonacci sequence  
-    b) Syncopated algebraic notation  
-    c) Modular arithmetic
+47. Which ancient Greek school reportedly had "Let no one ignorant of geometry enter" inscribed above its door?  
+   a) Plato's Academy  
+   b) Aristotle's Lyceum  
+   c) The Library of Alexandria
 
-48. Gödel's incompleteness theorems demonstrated the limits of …  
-    a) Probability theory  
-    b) Formal mathematical systems  
-    c) Classical mechanics
+48. What is the name of the unsolved conjecture stating that every even integer greater than 2 is the sum of two prime numbers?  
+   a) Twin Prime Conjecture  
+   b) Goldbach's Conjecture  
+   c) Collatz Conjecture
 
-49. What does *Math Through the Ages* offer?  
-    a) An advanced guide to calculus  
-    b) A historical overview for beginners  
-    c) A mathematical perspective on physics
+49. Which conjecture, also known as the $3n + 1$ problem, remains unsolved despite its elementary statement?  
+   a) Hodge Conjecture  
+   b) Twin Prime Conjecture  
+   c) Collatz Conjecture
 
-50. *Infinite Powers* emphasizes the role of …  
-    a) Algebra in geometry  
-    b) Calculus in understanding the universe  
-    c) Symbolic logic in modern math 
+50. What type of prime number of the form $2^p - 1$ is typically discovered by the GIMPS distributed computing project?  
+   a) Mersenne primes  
+   b) Fermat primes  
+   c) Palindromic primes

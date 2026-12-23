@@ -125,127 +125,127 @@
     b) Aluminum Sulfate  
     c) Aluminum Nitrate
 
-26. Slaked lime Ca(OH)₂ used in agriculture is...  
-    a) Calcium Oxide  
-    b) Calcium Hydroxide  
-    c) Calcium Carbonate
+26. Which element has the chemical symbol 'Fe', derived from the Latin word 'ferrum'?  
+   a) Iron  
+   b) Fluorine  
+   c) Fermium
 
-27. Refrigerant CH₂FCF₃ is...  
-    a) Difluoromethane  
-    b) Tetrafluoroethane  
-    c) Trichlorofluoromethane
+27. What is the common name for solid carbon dioxide ($CO_2$), which sublimates directly from solid to gas?  
+   a) Baking soda  
+   b) Dry ice  
+   c) Quicklime
 
-28. Toothpaste abrasive "hydrated silica" corresponds to...  
-    a) Calcium Carbonate  
-    b) Aluminum Oxide  
-    c) Hydrated Silica
+28. Which element is the lightest and most abundant in the universe, making up about 75% of all normal matter?  
+   a) Helium  
+   b) Oxygen  
+   c) Hydrogen
 
-29. Carbonated beverages rely on H₂CO₃ i.e.,...  
-    a) Hydrochloric Acid  
-    b) Carbonic Acid  
-    c) Sulfuric Acid
+29. What is the chemical formula for methane, the primary component of natural gas?  
+   a) $CH_4$  
+   b) $C_2H_6$  
+   c) $CO$
 
-30. Litmus test paper is a pH indicator made from...  
-    a) Methyl Orange  
-    b) Phenolphthalein  
-    c) Litmus Paper
+30. Which noble gas is commonly used in bright red-orange advertising signs?  
+   a) Argon  
+   b) Neon  
+   c) Krypton
 
-31. Quicklime used in cement is...  
-    a) Calcium Hydroxide  
-    b) Calcium Oxide  
-    c) Calcium Carbonate
+31. What compound, with formula $CaCO_3$, is the main component of limestone, marble, and seashells?  
+   a) Calcium oxide  
+   b) Calcium sulfate  
+   c) Calcium carbonate
 
-32. Glow‑stick chemiluminescence relies on...  
-    a) Oxalic acid  
-    b) Phenyl oxalate ester  
-    c) Acetic acid
+32. Which halogen element is a reddish-brown liquid at room temperature?  
+   a) Bromine  
+   b) Chlorine  
+   c) Iodine
 
-33. Grain alcohol C₂H₅OH is...  
-    a) Methanol  
-    b) Ethanol  
-    c) Isopropanol
+33. What is the chemical formula for ozone, the molecule that shields Earth from harmful ultraviolet radiation?  
+   a) $O_2$  
+   b) $O_3$  
+   c) $NO_2$
 
-34. Chalk/limestone CaCO₃ is...  
-    a) Calcium Oxide  
-    b) Calcium Hydroxide  
-    c) Calcium Carbonate
+34. Which alkali metal reacts vigorously with water and has the chemical symbol 'K'?  
+   a) Sodium  
+   b) Lithium  
+   c) Potassium
 
-35. Dry‑cleaning solvent C₂Cl₄ is...  
-    a) Trichloroethane  
-    b) Perchloroethylene  
-    c) Carbon Tetrachloride
+35. What is the name of the acid with formula $H_2SO_4$, widely used in car batteries and industrial manufacturing?  
+   a) Sulfuric acid  
+   b) Hydrochloric acid  
+   c) Nitric acid
 
-36. Citrus‑fruit sourness comes from C₆H₈O₇ i.e.,...  
-    a) Ascorbic Acid  
-    b) Citric Acid  
-    c) Tartaric Acid
+36. Which element is the basis of all organic chemistry due to its ability to form four covalent bonds and long chains?  
+   a) Silicon  
+   b) Carbon  
+   c) Phosphorus
 
-37. Greenhouse gas CO₂ is...  
-    a) Carbon Monoxide  
-    b) Carbon Dioxide  
-    c) Methane
+37. What is the common name for nitrous oxide ($N_2O$), used as a mild anesthetic in dentistry?  
+   a) Tear gas  
+   b) Mustard gas  
+   c) Laughing gas
 
-38. Rotten‑egg gas H₂S is...  
-    a) H₂SO₄  
-    b) H₂S  
-    c) SO₂
+38. Which transition metal is the best electrical conductor at room temperature among all elements?  
+   a) Silver  
+   b) Copper  
+   c) Gold
 
-39. Fertilizer NH₄NO₃ is...  
-    a) Ammonium Chloride  
-    b) Ammonium Nitrate  
-    c) Urea
+39. What compound is formed when iron reacts with oxygen and moisture, commonly known as rust?  
+   a) Iron(II) sulfide  
+   b) Iron(III) oxide  
+   c) Iron carbide
 
-40. Baking powder's leavening base often involves...  
-    a) Calcium Phosphate  
-    b) Potassium Bitartrate  
-    c) Sodium Bicarbonate
+40. Which metalloid is the primary material used to manufacture computer microchips and solar cells?  
+   a) Germanium  
+   b) Arsenic  
+   c) Silicon
 
-41. Fertilizer Ca(H₂PO₄)₂ is...  
-    a) Calcium Phosphate  
-    b) Magnesium Phosphate  
-    c) Potassium Phosphate
+41. What is the chemical name for $NH_4NO_3$, a compound widely used in agricultural fertilizers?  
+   a) Ammonium nitrate  
+   b) Potassium nitrite  
+   c) Sodium nitrate
 
-42. Common fertilizer (NH₂)₂CO is...  
-    a) Ammonium Nitrate  
-    b) Urea  
-    c) Ammonium Phosphate
+42. Which element has the atomic number 79 and has been prized for jewelry and currency for millennia?  
+   a) Platinum  
+   b) Gold  
+   c) Silver
 
-43. Liquid metal Hg corresponds to element...  
-    a) Silver  
-    b) Gold  
-    c) Mercury
+43. What is the formula for hydrochloric acid, the strong acid naturally present in human stomach juice?  
+   a) $HNO_3$  
+   b) $H_3PO_4$  
+   c) $HCl$
 
-44. Low‑density inert gas used in balloons is...  
-    a) Neon  
-    b) Argon  
-    c) Helium
+44. Which radioactive element, discovered by Marie and Pierre Curie, is named after Poland?  
+   a) Polonium  
+   b) Radium  
+   c) Uranium
 
-45. Solder‑coat metal Sn is...  
-    a) Silver  
-    b) Tin  
-    c) Iron
+45. What common mineral compound, $SiO_2$, makes up most of the sand on beaches and is used to make glass?  
+   a) Aluminum oxide  
+   b) Silicon dioxide  
+   c) Magnesium silicate
 
-46. Highly flammable light gas once used in airships is...  
-    a) Nitrogen  
-    b) Hydrogen  
-    c) Methane
+46. Which gas makes up roughly 21% of Earth's atmosphere and is essential for cellular respiration?  
+   a) Nitrogen  
+   b) Argon  
+   c) Oxygen
 
-47. Toxic plumbing metal Pb is...  
-    a) Iron  
-    b) Zinc  
-    c) Lead
+47. What is the chemical symbol for lead, derived from the Latin word 'plumbum'?  
+   a) Pb  
+   b) Pd  
+   c) Pt
 
-48. Corrosion‑resistant jewelry metal Au is...  
-    a) Silver  
-    b) Platinum  
-    c) Gold
+48. Which compound, $C_2H_5OH$, is the type of alcohol found in beverages and used as a biofuel?  
+   a) Methanol  
+   b) Ethanol  
+   c) Isopropanol
 
-49. Thyroid‑essential element I is...  
-    a) Iron  
-    b) Iodine  
-    c) Zinc
+49. What is the hardest naturally occurring mineral, composed of carbon atoms arranged in a crystal lattice?  
+   a) Graphite  
+   b) Corundum  
+   c) Diamond
 
-50. Chlorophyll‑central mineral Mg is...  
-    a) Manganese  
-    b) Magnesium  
-    c) Molybdenum 
+50. Which element, symbol 'Ti', is valued in aerospace and medical implants for its high strength-to-weight ratio and corrosion resistance?  
+   a) Titanium  
+   b) Tin  
+   c) Tantalum

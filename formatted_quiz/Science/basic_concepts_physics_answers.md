@@ -25,28 +25,28 @@
 23. b) The tilt of Earth's axis.
 24. b) Surface tension reduces their surface area.
 25. a) The water's density slows light down, causing it to speed up again in air.
-26. a) Escape Velocity
-27. c) Objects float if they displace a volume of fluid equal to their weight.
-28. b) Refraction
-29. b) Gamma Rays
-30. a) Conduction
-31. a) Due to gyroscopic effect
-32. a) Second Law of Thermodynamics
-33. b) Through refraction and dispersion
-34. b) Frictional Force
-35. a) Due to buoyancy
-36. b) Dielectric heating
-37. b) By converging light rays
-38. b) Orbital Velocity
-39. b) Due to magnetic forces
-40. a) Stimulated emission
-41. c) By converging light rays
-42. b) Potential Energy
-43. a) Due to air resistance
-44. b) Conversion of kinetic energy to electrical energy
-45. b) Due to magnetic forces
-46. a) Conduction
-47. b) Due to reflection
-48. a) Photovoltaic effect
-49. a) Due to gyroscopic effect
-50. b) Kinetic Energy 
+26. b) Ohm
+27. a) Second law of thermodynamics
+28. c) Convex lens
+29. b) Strong nuclear force
+30. a) $3 \times 10^8$ m/s
+31. c) Force
+32. b) Refraction
+33. a) Faraday's law
+34. c) Archimedes' principle
+35. b) Gamma rays
+36. a) Frequency
+37. c) Heisenberg uncertainty principle
+38. b) It decreases
+39. a) Neutrino
+40. c) Photoelectric effect
+41. b) Watt
+42. a) Elastic collision
+43. c) Rayleigh scattering
+44. b) Tesla
+45. a) Kelvin
+46. c) Capacitor
+47. b) Viscosity
+48. a) Event horizon
+49. c) Hooke's law
+50. b) Nuclear fusion

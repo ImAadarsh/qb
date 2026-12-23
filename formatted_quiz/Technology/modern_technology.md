@@ -225,129 +225,128 @@
    b) High‑Speed Photon Access Plus  
    c) High‑Speed Peripheral Access Plus
 
-46. SVG is a popular file format in web graphics today. What does SVG stand for?  
-   a) Scalable Vector Graphic  
-   b) Scalable Valet Graphic  
-   c) Scalable Viva Graphic
 
-47. OHA is an alliance of over 80 companies working on mobile standards and innovations. What does OHA stand for?  
-   a) Open Handset Alliance  
-   b) Open Helix Alliance  
-   c) Open History Alliance
+46. Which open-standard instruction set architecture, originated at UC Berkeley in 2010, is widely used in custom chips?  
+   a) SPARC  
+   b) MIPS  
+   c) RISC-V
 
-48. Texas Instruments was founded by its parent company Geophysical Service Incorporated to manufacture transistors in 1947. What industry did this revolutionize?  
-   a) Semiconductors  
-   b) Telecommunications  
-   c) Consumer Electronics
+47. Which Wi-Fi standard, finalized as IEEE 802.11be, introduces Multi-Link Operation (MLO) for higher throughput?  
+   a) Wi-Fi 7  
+   b) Wi-Fi 5  
+   c) Wi-Fi 4
 
-49. "For those who Do" became the tagline of which computer manufacturer known for its ThinkPad series?  
-   a) Lenovo  
-   b) HP  
-   c) Dell
+48. What technology allows electric vehicles to feed stored battery power back to a home or the electrical grid?  
+   a) Regenerative braking  
+   b) Vehicle-to-Grid (V2G)  
+   c) Wireless induction
 
-50. The first model of this device, the BlackBerry 850, debuted in Munich in 1999 as a two‑way pager. Which device was it?  
-   a) BlackBerry  
-   b) Motorola Pager  
-   c) Garmin GPS
+49. Which vertically stacked, high-speed memory type is essential for modern AI GPU accelerators?  
+   a) DDR3  
+   b) GDDR5  
+   c) High Bandwidth Memory (HBM)
 
-51. Which company started as Galvin Manufacturing Corporation before becoming one of the biggest names in telecommunications?  
-   a) Motorola  
-   b) Sony Ericsson  
-   c) Google
+50. What is the name of Apple's spatial computing headset launched in 2024 running visionOS?  
+   a) Apple Vision Pro  
+   b) Apple Glass  
+   c) Apple Holo
 
-52. Trip Hawkins founded this gaming company in 1982 under the name Amazin' Software before renaming it to what we know today. Which company is it?  
-   a) Electronic Arts  
-   b) Valve Corporation  
-   c) Amazon Games
+51. Which open-source smart-home connectivity standard, backed by Apple, Google, and Amazon, unifies IoT devices?  
+   a) Thread-Only  
+   b) Matter  
+   c) X10
 
-53. James Hughes suggested this name as a derivative of "Torvalds' Unix." What operating system does it refer to?  
-   a) Linux  
-   b) Tux OS  
-   c) NixOS
+52. What branch of cryptography develops algorithms designed to resist attacks from future large-scale quantum computers?  
+   a) Symmetric hashing  
+   b) Steganography  
+   c) Post-quantum cryptography
 
-54. Telecom companies originally referred to this device as "dataset." It converts digital data into analogue signals for phone‑line transmission. What is it called today?  
-   a) Modem  
-   b) Router  
-   c) Adapter
+53. Which EV and grid-storage battery chemistry avoids cobalt and nickel for improved thermal stability and cycle life?  
+   a) Lithium Iron Phosphate (LFP)  
+   b) Nickel Cadmium  
+   c) Lead-Acid
 
-55. The simplified version of what was patented in 1936 by Dr. August Dvorak and Dr. William Dealey?  
-   a) Keyboard Layout  
-   b) Morse Code  
-   c) Mobile Keypad Layout
+54. What does NPU stand for in modern laptop and smartphone chips designed for on-device AI?  
+   a) Network Packet Unit  
+   b) Neural Processing Unit  
+   c) Numeric Precision Unit
 
-56. NIC is the main science & technology organisation of the Indian government's information services. What is the full form of NIC?  
-   a) National Informatics Center  
-   b) National Ideation Center  
-   c) National Instrumentation Center
+55. Which 2024 European Union law established the world's first comprehensive risk-based legal framework for AI?  
+   a) Digital Markets Act  
+   b) GDPR  
+   c) EU AI Act
 
-57. John Bardeen, Walter Brattain, and William Shockley made significant contributions to the development of this technology. John Pierce coined the term.  
-   a) Transistor  
-   b) Resistor  
-   c) Amplifier
+56. What single-atom-thick sheet of carbon atoms is researched for ultra-fast transistors and advanced batteries?  
+   a) Graphene  
+   b) Silica  
+   c) Boron nitride
 
-58. What is the name of Yahoo! Mail's mascot?  
-   a) Liam  
-   b) Mial  
-   c) Mail
+57. Which chipmaking technique uses 13.5 nm light to pattern the smallest transistors on silicon wafers?  
+   a) Electron-beam welding  
+   b) Extreme Ultraviolet (EUV) lithography  
+   c) Laser sintering
 
-59. Founded in 1968 as Integrated Electronics Corporation, which company is now a leading semiconductor manufacturer?  
-   a) Intel  
-   b) EnOcean  
-   c) IEC
+58. What does RAG stand for in AI systems that ground language model responses in external documents?  
+   a) Random Attention Generation  
+   b) Recurrent Action Graph  
+   c) Retrieval-Augmented Generation
 
-60. What is the full form of .pdf, a widely used file format for documents?  
-   a) Printable Document Format  
-   b) Printable Document File  
-   c) Portable Document Format
+59. Which Dutch company is the world's sole manufacturer of extreme ultraviolet (EUV) lithography machines?  
+   a) ASML  
+   b) Infineon  
+   c) NXP
 
-61. Which Indian cricketer has been a prominent endorser of the digital‑camera giant Canon?  
-   a) Sachin Tendulkar  
-   b) Yuvraj Singh  
-   c) Sourav Ganguly
+60. What is the name of the decentralized social networking protocol created by Bluesky?  
+   a) Nostr  
+   b) AT Protocol  
+   c) RSS
 
-62. Eduardo Saverin, Dustin Moskovitz, and Chris Hughes were three of the four founders of this social‑media platform in 2004. What is it?  
-   a) Facebook  
-   b) Twitter  
-   c) LinkedIn
+61. Which open-source federated social networking protocol powers Mastodon?  
+   a) OAuth  
+   b) GraphQL  
+   c) ActivityPub
 
-63. In video resolutions like 1080p, 720p, and 480p, what does the 'p' stand for?  
-   a) Progressive Scan  
-   b) Progressive Swipe  
-   c) Progressive Seal
+62. What remote-sensing technology uses pulsed laser light to build 3D maps for autonomous vehicles and robotics?  
+   a) LiDAR  
+   b) Sonar  
+   c) RFID
 
-64. What is a semiconductor device used as a switch commonly known as?  
-   a) Transistor  
-   b) Processor  
-   c) Memistor
+63. Which W3C and FIDO Alliance web standard enables passwordless sign-in using passkeys?  
+   a) SAML 1.0  
+   b) WebAuthn  
+   c) Kerberos
 
-65. Which head of state was the first to issue a podcasted speech, marking a new era in digital communication?  
-   a) Barack Obama  
-   b) Lady Gaga  
-   c) Angela Merkel
+64. What does AR stand for when digital graphics are overlaid onto a live view of the physical world?  
+   a) Automated Rendering  
+   b) Analog Reality  
+   c) Augmented Reality
 
-66. The Shorty Awards, also known as the Shorties, honour top content creators on which social‑media platform?  
-   a) Twitter  
-   b) Facebook  
-   c) Tumblr
+65. Which high-speed interconnect developed by NVIDIA links multiple GPUs together at bandwidths far exceeding PCIe?  
+   a) NVLink  
+   b) CrossFire  
+   c) HyperTransport
 
-67. In 1999, *The Old Man and the Sea* became the first animated film to be released in what format?  
-   a) IMAX Animated  
-   b) 3D Film  
-   c) DTS
+66. What term describes processing data near its physical source rather than sending everything to a distant cloud center?  
+   a) Mainframe batching  
+   b) Edge computing  
+   c) Cold storage
 
-68. What is the abbreviated form of the Institute of Electrical & Electronic Engineers?  
-   a) IEEE  
-   b) INEE  
-   c) IEC
+67. Which open-source deep learning framework, originally developed by Meta AI, is widely used in Python research and production?  
+   a) Caffe2  
+   b) Theano  
+   c) PyTorch
 
-69. Simon, the first smartphone, was designed by BellSouth and which other company in 1992?  
-   a) IBM  
-   b) Oracle  
-   c) Microsoft
+68. What does MCP stand for in the open standard introduced by Anthropic in late 2024 for connecting AI models to tools and data?  
+   a) Model Context Protocol  
+   b) Managed Compute Pipeline  
+   c) Multi-Cloud Proxy
 
-70. What is the full form of PCB as in PCB Boards, commonly used in electronics manufacturing?  
-   a) Printed Circuit Board  
-   b) Printed Current Board  
-   c) Printed Camera Board
+69. Which satellite-based safety feature did Apple introduce starting with the iPhone 14?  
+   a) Starlink Direct  
+   b) Emergency SOS via satellite  
+   c) Iridium Voice
 
- 
+70. What is the name of the open industry standard for high-speed die-to-die chiplet interconnects?  
+   a) PCIe 1.0  
+   b) AGP  
+   c) UCIe

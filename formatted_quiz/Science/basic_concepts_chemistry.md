@@ -125,127 +125,127 @@
     b) Inorganic Chemistry  
     c) Physical Chemistry
 
-26. What is the term for the ability of an atom to attract electrons in a covalent bond, and how does this influence molecular structure?  
-    a) Electronegativity  
-    b) Electropositivity  
-    c) Ionization Energy
+26. What value on the pH scale represents a strictly neutral aqueous solution at 25 degrees Celsius?  
+   a) 0  
+   b) 7  
+   c) 14
 
-27. Which type of reaction involves the breaking of a chemical bond using light energy, and what are some applications of this process?  
-    a) Photolysis  
-    b) Electrolysis  
-    c) Catalysis
+27. Which subatomic particle determines the atomic number and identity of a chemical element?  
+   a) Proton  
+   b) Neutron  
+   c) Electron
 
-28. What is the process by which a solid changes directly to a liquid, and how does this differ from other phase transitions?  
-    a) Melting  
-    b) Boiling  
-    c) Sublimation
+28. What is the name of the number ($6.022 \times 10^{23}$) representing the count of particles in one mole of a substance?  
+   a) Planck's constant  
+   b) Faraday's constant  
+   c) Avogadro's number
 
-29. Which type of mixture has components that are uniformly distributed, and what are some examples of this type of mixture?  
-    a) Solution  
-    b) Suspension  
-    c) Colloid
+29. Which law states that at constant temperature, the pressure of a gas is inversely proportional to its volume?  
+   a) Charles's law  
+   b) Boyle's law  
+   c) Gay-Lussac's law
 
-30. What is the term for the study of the behavior of gases, and how does this relate to the kinetic theory of gases?  
-    a) Gas Laws  
-    b) Liquid Laws  
-    c) Solid Laws
+30. What term describes atoms of the same element that have different numbers of neutrons?  
+   a) Isotopes  
+   b) Isomers  
+   c) Allotropes
 
-31. Which type of compound is formed when a metal reacts with a nonmetal, and what are some common examples of these compounds?  
-    a) Ionic Compound  
-    b) Covalent Compound  
-    c) Molecular Compound
+31. In a redox reaction, what happens to a substance that undergoes oxidation?  
+   a) It gains protons  
+   b) It gains electrons  
+   c) It loses electrons
 
-32. What is the term for the energy required to break a chemical bond, and how does this relate to bond strength?  
-    a) Bond Energy  
-    b) Activation Energy  
-    c) Reaction Energy
+32. What is the term for a substance that speeds up a chemical reaction without being consumed in the process?  
+   a) Reactant  
+   b) Catalyst  
+   c) Inhibitor
 
-33. Which type of reaction involves the replacement of one element by another in a compound?  
-    a) Replacement Reaction  
-    b) Synthesis Reaction  
-    c) Decomposition Reaction
+33. Which type of intermolecular force is the weakest and occurs even between nonpolar molecules due to temporary dipoles?  
+   a) London dispersion forces  
+   b) Ionic bonding  
+   c) Covalent network bonding
 
-34. What is the process by which a liquid changes to a solid, and what factors affect this process?  
-    a) Freezing  
-    b) Boiling  
-    c) Condensation
+34. What is the name of the rule stating that main-group atoms tend to bond so they have eight valence electrons?  
+   a) Hund's rule  
+   b) Pauli exclusion principle  
+   c) Octet rule
 
-35. Which type of bond involves the sharing of electrons between two atoms of different electronegativities?  
-    a) Polar Covalent Bond  
-    b) Nonpolar Covalent Bond  
-    c) Ionic Bond
+35. Which property measures an atom's ability to attract shared electrons in a chemical bond?  
+   a) Ionization energy  
+   b) Electronegativity  
+   c) Atomic radius
 
-36. What is the term for the study of the structure of atoms and molecules, and how does this relate to quantum mechanics?  
-    a) Atomic Structure  
-    b) Molecular Structure  
-    c) Quantum Mechanics
+36. What do we call two or more compounds that have the same molecular formula but different structural arrangements?  
+   a) Isomers  
+   b) Polymers  
+   c) Isotopes
 
-37. Which type of compound is formed when two nonmetals react, and what are some common examples of these compounds?  
-    a) Ionic Compound  
-    b) Covalent Compound  
-    c) Molecular Compound
+37. Which principle states that if a system at equilibrium is disturbed, it shifts to counteract the disturbance?  
+   a) Hess's law  
+   b) Raoult's law  
+   c) Le Chatelier's principle
 
-38. What is the term for the energy released when a chemical bond is formed, and how does this relate to bond formation?  
-    a) Bond Energy  
-    b) Activation Energy  
-    c) Reaction Energy
+38. What is the name of a solution that resists changes in pH when small amounts of acid or base are added?  
+   a) Electrolyte  
+   b) Buffer  
+   c) Titration
 
-39. Which type of reaction involves the breaking down of a compound into simpler substances?  
-    a) Decomposition Reaction  
-    b) Synthesis Reaction  
-    c) Replacement Reaction
+39. Which group on the periodic table contains the noble gases, known for their very low chemical reactivity?  
+   a) Group 18  
+   b) Group 1  
+   c) Group 17
 
-40. What is the process by which a gas changes to a liquid, and what factors affect this process?  
-    a) Condensation  
-    b) Evaporation  
-    c) Boiling
+40. What type of reaction occurs when an acid and a base react to form water and a salt?  
+   a) Combustion  
+   b) Decomposition  
+   c) Neutralization
 
-41. Which type of mixture has components that are not chemically bonded, and what are some examples of this type of mixture?  
-    a) Solution  
-    b) Suspension  
-    c) Compound
+41. Which unit is used in the SI system to measure the amount of a chemical substance?  
+   a) Kilogram  
+   b) Mole  
+   c) Kelvin
 
-42. What is the term for the study of the properties of acids and bases, and how does this relate to chemical reactions?  
-    a) Acid‑Base Chemistry  
-    b) Redox Chemistry  
-    c) Equilibrium Chemistry
+42. What is the term for the point at which solid, liquid, and gas phases of a substance coexist in equilibrium?  
+   a) Triple point  
+   b) Critical point  
+   c) Boiling point
 
-43. Which type of bond involves the attraction between two atoms of different electronegativities?  
-    a) Polar Covalent Bond  
-    b) Nonpolar Covalent Bond  
-    c) Ionic Bond
+43. Which scientist arranged the periodic table by atomic mass and famously left gaps for undiscovered elements?  
+   a) John Dalton  
+   b) Antoine Lavoisier  
+   c) Dmitri Mendeleev
 
-44. What is the term for the energy required to initiate a chemical reaction, and how does this influence reaction rates?  
-    a) Activation Energy  
-    b) Reaction Energy  
-    c) Bond Energy
+44. What is the name of a chemical reaction that absorbs heat from its surroundings?  
+   a) Exothermic  
+   b) Endothermic  
+   c) Isothermal
 
-45. Which type of reaction involves the transfer of electrons from one species to another?  
-    a) Redox Reaction  
-    b) Acid‑Base Reaction  
-    c) Synthesis Reaction
+45. Which laboratory technique separates components of a mixture based on differences in their boiling points?  
+   a) Distillation  
+   b) Filtration  
+   c) Decantation
 
-46. What is the process by which a solid changes directly to a gas without going through the liquid phase?  
-    a) Sublimation  
-    b) Deposition  
-    c) Condensation
+46. What type of bond is formed by the head-on overlap of atomic orbitals along the internuclear axis?  
+   a) Pi bond  
+   b) Hydrogen bond  
+   c) Sigma bond
 
-47. Which type of compound is formed when a metal reacts with a polyatomic ion, and what are some examples of these compounds?  
-    a) Ionic Compound  
-    b) Covalent Compound  
-    c) Molecular Compound
+47. Which quantity measures the disorder or randomness of a thermodynamic system?  
+   a) Enthalpy  
+   b) Entropy  
+   c) Gibbs free energy
 
-48. What is the term for the study of the rates of chemical reactions, and how does this help us understand reaction mechanisms?  
-    a) Chemical Kinetics  
-    b) Chemical Thermodynamics  
-    c) Chemical Equilibrium
+48. What is the term for the reactant that is completely used up first in a chemical reaction, stopping further product formation?  
+   a) Limiting reactant  
+   b) Excess reactant  
+   c) Spectator ion
 
-49. Which type of bond involves the sharing of electrons between two atoms of the same electronegativity?  
-    a) Nonpolar Covalent Bond  
-    b) Polar Covalent Bond  
-    c) Ionic Bond
+49. Which phenomenon causes a beam of light to scatter when passing through a colloid, such as milk in water?  
+   a) Doppler effect  
+   b) Photoelectric effect  
+   c) Tyndall effect
 
-50. What is the term for the energy released or absorbed during a phase change, and how does this relate to latent heat?  
-    a) Latent Heat  
-    b) Specific Heat  
-    c) Heat of Reaction 
+50. What is the oxidation state of any pure, uncombined element?  
+   a) +1  
+   b) 0  
+   c) -1

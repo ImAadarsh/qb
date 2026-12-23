@@ -25,28 +25,28 @@
 23. a) Personification  
 24. a) Emily Dickinson  
 25. a) Jane Austen  
-26. a) Ballad  
-27. a) F. Scott Fitzgerald  
-28. a) T.S. Eliot  
-29. a) Onomatopoeia  
-30. a) Geoffrey Chaucer  
-31. a) J.D. Salinger  
-32. a) Ode  
-33. a) J.R.R. Tolkien  
-34. a) William Blake  
-35. a) Symbolism  
-36. a) William Wordsworth  
-37. a) Oscar Wilde  
-38. a) Elegy  
-39. a) Mark Twain  
-40. a) Alfred Lord Tennyson  
-41. a) Alliteration  
-42. a) T.S. Eliot  
-43. a) Nathaniel Hawthorne  
-44. a) Elegy  
-45. a) Alexandre Dumas  
-46. a) Alfred Noyes  
-47. a) Irony  
-48. a) Henry Wadsworth Longfellow  
-49. a) H.G. Wells  
-50. a) Ballad 
+26. b) Han Kang  
+27. c) Samantha Harvey  
+28. a) Gabriel Garcia Marquez  
+29. b) Geetanjali Shree  
+30. c) Victor  
+31. a) Haruki Murakami  
+32. b) Half of a Yellow Sun  
+33. c) Homer  
+34. a) Fyodor Dostoevsky  
+35. b) Jon Fosse  
+36. c) Rabindranath Tagore  
+37. a) Sherlock Holmes  
+38. b) James  
+39. c) Margaret Atwood  
+40. a) Salman Rushdie  
+41. b) Villanelle  
+42. c) Franz Kafka  
+43. a) Chinua Achebe  
+44. b) Toni Morrison  
+45. c) Moby-Dick  
+46. a) Kalidasa  
+47. b) Aldous Huxley  
+48. c) Interpreter of Maladies  
+49. a) J.R.R. Tolkien  
+50. b) Pablo Neruda  

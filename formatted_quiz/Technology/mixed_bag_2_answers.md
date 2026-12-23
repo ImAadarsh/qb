@@ -15,28 +15,29 @@
 13. b) Hewlett‑Packard's Mark Hurd
 14. b) Charles Phillips
 15. b) Research In Motion's touch‑screen tablet to compete with the iPad
-16. b) Canon
-17. b) AOL
-18. b) Slide
-19. b) Seadragon
-20. b) GivingPledge.org
-21. b) John McCarthy
-22. b) Tim Cook
-23. b) Playboy
-24. b) Sarah Palin
-25. b) Nokia Siemens
-26. b) Facebook
-27. b) Holding the iPhone 4 in a way that affected the antenna's performance.
-28. b) Hedy Lamarr
-29. b) Colossus
-30. b) Walter Bright
-31. b) Epic
-32. b) Intel
-33. b) Facebook.com
-34. b) IBM
-35. b) Mozilla Sniffer
-36. b) Sandy Bridge
-37. b) Hidden Reflex
-38. b) Vaseline
-39. b) US
-40. b) G 
+
+16. a) JavaScript
+17. b) Universal Serial Bus
+18. c) Microsoft
+19. a) Blockchain
+20. b) Macintosh
+21. c) Virtual Private Network
+22. a) PostgreSQL
+23. b) USB-C
+24. c) Linus Torvalds
+25. a) High-Definition Multimedia Interface
+26. b) Google
+27. c) A software flaw unknown to the vendor with no patch yet
+28. a) Apple
+29. b) JavaScript Object Notation
+30. c) Intel 4004
+31. a) Docker
+32. b) Software as a Service
+33. c) Amazon Web Services
+34. a) Object-oriented programming
+35. b) Google
+36. c) Light-Emitting Diode
+37. a) Amazon
+38. b) Cache memory
+39. c) DHCP
+40. a) Multi-Factor Authentication

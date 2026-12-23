@@ -125,127 +125,127 @@
     b) 4C2 = 12  
     c) 4C2 = 24
 
-26. Probability of drawing two red balls consecutively from 5 red,3 blue?  
-    a) (5/8) × (4/7)  
-    b) (5/8) + (4/7)  
-    c) (5/8) − (4/7)
+26. How many distinct ways can the letters of the word "BOOK" be arranged?  
+   a) 24  
+   b) 12  
+   c) 6
 
-27. Two coins flipped: probability of exactly one head?  
-    a) 1/2  
-    b) 1/4  
-    c) 1/3
+27. A committee of 3 people is to be chosen from 6 candidates. How many different committees are possible?  
+   a) 20  
+   b) 120  
+   c) 18
 
-28. Probability of drawing a jack from 52-card deck?  
-    a) 1/13  
-    b) 4/52  
-    c) 1/52
+28. If a fair die is rolled twice, what is the probability that both rolls show an even number?  
+   a) $1/2$  
+   b) $1/3$  
+   c) $1/4$
 
-29. How many ways to arrange letters in "DOG"?  
-    a) 3  
-    b) 6  
-    c) 9
+29. How many 4-digit PIN codes can be formed using digits $0$ through $9$ if repetition is allowed?  
+   a) 10000  
+   b) 5040  
+   c) 9000
 
-30. Bag with 2 red, 3 blue, 5 green: probability of blue?  
-    a) 3/10  
-    b) 3/5  
-    c) 1/2
+30. From a group of 5 men and 4 women, how many ways can a team of 2 men and 2 women be selected?  
+   a) 30  
+   b) 60  
+   c) 16
 
-31. Selecting random number 1-10: probability multiple of 3?  
-    a) 1/3  
-    b) 1/5  
-    c) 3/10
+31. If $P(A) = 0.6$, $P(B) = 0.5$, and $P(A \cap B) = 0.2$, what is $P(A \cup B)$?  
+   a) 1.1  
+   b) 0.8  
+   c) 0.9
 
-32. Probability of sum 5 on two dice?  
-    a) 1/9  
-    b) 1/12  
-    c) 4/36
+32. In how many ways can 5 people be seated in a row of 5 chairs?  
+   a) 120  
+   b) 25  
+   c) 60
 
-33. Cookie recipe ratio 3 cups flour : 2 cups sugar. Need 12 cups flour; sugar?  
-    a) 6 cups  
-    b) 8 cups  
-    c) 10 cups
+33. What is the probability of drawing a red queen from a standard 52-card deck?  
+   a) $1/13$  
+   b) $1/26$  
+   c) $1/52$
 
-34. How many permutations of 4 items taken 2 at a time?  
-    a) 4P2 = 12  
-    b) 4P2 = 24  
-    c) 4P2 = 6
+34. How many ways can 4 people sit around a circular table (up to rotation)?  
+   a) 24  
+   b) 12  
+   c) 6
 
-35. Probability of drawing a queen from 52 cards?  
-    a) 1/13  
-    b) 4/52  
-    c) 1/52
+35. A coin is biased so that heads appears with probability $0.7$. What is the probability of getting tails twice in a row?  
+   a) 0.09  
+   b) 0.49  
+   c) 0.21
 
-36. Two dice rolled: probability of sum 10?  
-    a) 1/12  
-    b) 1/18  
-    c) 3/36
+36. What is the value of $\binom{8}{2}$?  
+   a) 56  
+   b) 28  
+   c) 16
 
-37. Formula for probability of independent events?  
-    a) P(A and B) = P(A) + P(B)  
-    b) P(A and B) = P(A) × P(B)  
-    c) P(A and B) = P(A) − P(B)
+37. How many 3-letter sequences (with or without meaning) can be formed from the letters A, B, C, D, E without repetition?  
+   a) 125  
+   b) 10  
+   c) 60
 
-38. How many combinations of 3 items from 6 items?  
-    a) 6C3 = 20  
-    b) 6C3 = 15  
-    c) 6C3 = 30
+38. A jar contains 3 red, 5 blue, and 2 yellow marbles. If two marbles are drawn with replacement, what is the probability both are blue?  
+   a) $1/4$  
+   b) $2/9$  
+   c) $1/2$
 
-39. Probability of drawing two white balls consecutively (4 white,6 black)?  
-    a) (4/10) × (3/9)  
-    b) (4/10) + (3/9)  
-    c) (4/10) − (3/9)
+39. If two events $A$ and $B$ are mutually exclusive with $P(A) = 0.35$ and $P(B) = 0.40$, what is $P(A \text{ or } B)$?  
+   a) 0.14  
+   b) 0.75  
+   c) 0.61
 
-40. If A and B mutually exclusive with P(A)=0.4, P(B)=0.6, what is P(A or B)?  
-    a) 0.4 + 0.6  
-    b) 0.4 × 0.6  
-    c) 0.4 − 0.6
+40. In how many ways can a president, vice-president, and treasurer be chosen from 10 club members?  
+   a) 120  
+   b) 1000  
+   c) 720
 
-41. Probability of sum 6 on two dice?  
-    a) 1/12  
-    b) 1/9  
-    c) 5/36
+41. A fair six-sided die is rolled. Given that the outcome is even, what is the probability that it is a 6?  
+   a) $1/3$  
+   b) $1/6$  
+   c) $1/2$
 
-42. Cake ratio 2 cups flour : 3 cups sugar. Need 6 cups flour; sugar?  
-    a) 6 cups  
-    b) 9 cups  
-    c) 12 cups
+42. How many subsets (including the empty set and the set itself) does a set with 5 elements have?  
+   a) 25  
+   b) 32  
+   c) 31
 
-43. Ways to arrange letters in "CATS"?  
-    a) 12  
-    b) 24  
-    c) 36
+43. What is the coefficient of $x^3$ in the expansion of $(x + 1)^5$?  
+   a) 5  
+   b) 15  
+   c) 10
 
-44. Probability of drawing a blue ball (5 red,3 blue)?  
-    a) 3/8  
-    b) 5/8  
-    c) 1/2
+44. A family has 3 children. Assuming boys and girls are equally likely, what is the probability of having exactly 2 girls and 1 boy?  
+   a) $3/8$  
+   b) $1/4$  
+   c) $1/2$
 
-45. Two coins flipped: probability of no heads?  
-    a) 1/4  
-    b) 1/2  
-    c) 3/4
+45. How many distinct arrangements can be made using all the letters of the word "LEVEL"?  
+   a) 120  
+   b) 30  
+   c) 60
 
-46. Probability of drawing a king from 52 cards?  
-    a) 1/13  
-    b) 4/52  
-    c) 1/52
+46. If $P(A) = 0.4$ and $P(B \mid A) = 0.5$, what is $P(A \cap B)$?  
+   a) 0.9  
+   b) 0.8  
+   c) 0.2
 
-47. Combinations of 4 items chosen from 6 items?  
-    a) 6C4 = 15  
-    b) 6C4 = 20  
-    c) 6C4 = 30
+47. A standard 52-card deck is shuffled. What is the probability that the top card is either an Ace or a Heart?  
+   a) $4/13$  
+   b) $17/52$  
+   c) $1/4$
 
-48. Bag with 2 red,3 blue,5 green: probability red?  
-    a) 2/10  
-    b) 3/10  
-    c) 5/10
+48. In a race with 8 runners, how many ways can the gold, silver, and bronze medals be awarded?  
+   a) 56  
+   b) 336  
+   c) 512
 
-49. Selecting from first 20 natural numbers, probability multiple of 4?  
-    a) 1/4  
-    b) 1/5  
-    c) 1/10
+49. If a fair coin is flipped 4 times, what is the probability of getting at least one tail?  
+   a) $1/16$  
+   b) $3/4$  
+   c) $15/16$
 
-50. Probability of drawing a non-face card from 52-card deck?  
-    a) 10/13  
-    b) 12/52  
-    c) 40/52 
+50. How many handshakes occur if 10 people at a meeting each shake hands with every other person once?  
+   a) 45  
+   b) 90  
+   c) 50

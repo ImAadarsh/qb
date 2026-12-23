@@ -15,28 +15,29 @@
 13. b) Bada
 14. b) Alienware
 15. b) ITA Software
-16. b) Cataclysm
-17. b) IBM
-18. b) Gingerbread
-19. b) Browser speed
-20. b) LimeWire
-21. b) Joseph Gordon‑Levitt
-22. b) .xxx
-23. b) MeeGo
-24. b) Ethernet card
-25. a) Performance‑Optimized With Enhanced RISC — Performance Computing
-26. b) Adobe
-27. b) One billion
-28. b) Eggplant and Strawberries
-29. b) HTC
-30. b) RuneScape
-31. b) The Social Network (film)
-32. b) EMIEW
-33. b) Kinect
-34. b) ColdFusion Markup Language
-35. b) LA Lakers retaining the NBA crown
-36. b) Ubisoft
-37. b) Windows Embedded Handheld
-38. b) Toshiba and Fujitsu
-39. b) The Wizard of Oz
-40. b) IBM Watson 
+
+16. b) Linux
+17. c) Uniform Resource Locator
+18. a) Microsoft
+19. b) Minimally processed data straight from the camera sensor
+20. c) Mosaic
+21. a) TLS
+22. b) Mozilla
+23. c) Central Processing Unit
+24. a) Commodore 64
+25. b) Document Object Model
+26. c) Thunderbolt
+27. a) Kubernetes
+28. b) Microsoft
+29. c) Organic Light-Emitting Diode
+30. a) Apple I
+31. b) Map arbitrary-size input data to a fixed-size output
+32. c) Sony
+33. a) Internet of Things
+34. b) Nginx
+35. c) Moore's Law
+36. a) Napster
+37. b) Graphical User Interface
+38. c) JetBrains
+39. a) Media Access Control
+40. b) iPad

@@ -55,28 +55,28 @@
 53. a) Mpemba Effect
 54. a) Arthur Ashkin
 55. a) Olympus Mons
-56. b) Antimony
-57. a) Halley's Comet
-58. c) Triple Point
-59. a) Willard F. Libby
-60. c) Thermosphere
-61. a) Google
-62. a) Echolocation
-63. a) Joseph Charles Farman
-64. b) Argon
-65. b) Malaria
-66. c) Semiconductors
-67. a) Wilhelm Conrad Röntgen
-68. a) The Great Barrier Reef
-69. a) Top Quark
-70. a) Phagocytosis
-71. a) Reusable Rockets
-72. b) Albert Einstein
-73. b) Drag
-74. b) Perseverance
-75. c) Elastic Potential Energy
-76. b) Covalent Bond
-77. c) Transpiration
-78. b) Tungsten
-79. b) Tesla
-80. b) Nuclear Fusion 
+56. b) James Webb Space Telescope
+57. a) Sagittarius A*
+58. c) Leukocytes (white blood cells)
+59. b) Tooth enamel
+60. a) Uranus
+61. c) K-Pg (Cretaceous-Paleogene) boundary
+62. b) Vitamin D
+63. a) Barometer
+64. c) Challenger Deep (Mariana Trench)
+65. b) Supernova
+66. a) Keratin
+67. c) Mohs scale
+68. b) Carbon dioxide
+69. a) Kuiper Belt
+70. c) Liver
+71. b) Cumulonimbus
+72. a) Electron
+73. c) DART
+74. b) Methane
+75. a) Hypertension
+76. c) Infrared
+77. b) Coral bleaching
+78. a) Diaphragm
+79. c) Mycology
+80. b) Coriolis effect

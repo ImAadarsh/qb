@@ -25,28 +25,28 @@
 23. b) Santa Maria delle Grazie  
 24. a) Henri Matisse  
 25. b) Madhubani  
-26. b) Preacher  
-27. b) Depiction of court life  
-28. b) Johannes Vermeer  
-29. b) Realism  
-30. b) Landscape and scenery  
-31. a) Abstract Expressionism  
-32. b) By painting daily life  
-33. c) Phad  
-34. a) Futurism  
-35. b) Expressionism  
-36. b) France  
-37. b) He often abandoned projects mid‑way  
-38. b) Tempera  
-39. a) Warli  
-40. b) They pioneered Pop Art  
-41. b) Gustav Klimt  
-42. b) Landscapes  
-43. c) Jamini Roy and Zainul Abedin  
-44. c) Greek style  
-45. a) Marcel Duchamp  
-46. b) Monet  
-47. c) Matisse  
-48. c) Black painting  
-49. a) Mosaics  
-50. c) Images challenging viewers' perception of reality 
+26. b) Edvard Munch  
+27. c) Johannes Vermeer  
+28. a) Gustav Klimt  
+29. b) M.F. Husain  
+30. c) Warli painting  
+31. a) Katsushika Hokusai  
+32. b) Jackson Pollock  
+33. c) Grant Wood  
+34. a) S.H. Raza  
+35. b) Edward Hopper  
+36. c) Diego Velazquez  
+37. a) Pattachitra  
+38. b) Marcel Duchamp  
+39. c) Paul Cezanne  
+40. a) Jamini Roy  
+41. b) Rene Magritte  
+42. c) Eugene Delacroix  
+43. a) Georgia O'Keeffe  
+44. b) Rajasthan  
+45. c) Caravaggio  
+46. a) Edgar Degas  
+47. b) Ajanta Caves  
+48. c) Banksy  
+49. a) Hieronymus Bosch  
+50. b) Tanjore painting  

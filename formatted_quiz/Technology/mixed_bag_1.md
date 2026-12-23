@@ -75,127 +75,128 @@
     b) Galaxy 4  
     c) Windows 8
 
-16. Darrius, Mokap and Reiko are characters from which fighting‑game series?  
-    a) Mortal Kombat  
-    b) Raiden  
-    c) Scorpion
 
-17. Andy Grove, former Intel CEO, wrote "Only the Paranoid Survive." Who also authored "High Output Management"?  
-    a) Andrew Grove  
-    b) Vinod Dham  
-    c) Fred Terman
+16. What does HTTP stand for in web communications?  
+   a) High Transmission Text Protocol  
+   b) Hyperlink Terminal Transport Process  
+   c) Hypertext Transfer Protocol
 
-18. Spotlight, Apple's desktop‑search technology, debuted in which version of macOS (then Mac OS X)?  
-    a) Leopard  
-    b) Tiger  
-    c) Panther
+17. Which programming language, created by Guido van Rossum in 1991, is named after a British comedy troupe?  
+   a) Python  
+   b) Ruby  
+   c) Perl
 
-19. Entrepreneurs Niklas Zennström and Janus Friis—after founding Kazaa—also created which Internet telephony app?  
-    a) Jajah  
-    b) Lycos  
-    c) Skype
+18. What 1972 table-tennis arcade video game by Atari helped launch the commercial video game industry?  
+   a) Spacewar!  
+   b) Pong  
+   c) Breakout
 
-20. If Intel's home‑entertainment PCs were branded "Viiv," whose competing product was called "Live"?  
-    a) AMD  
-    b) Samsung  
-    c) IBM
+19. In computer storage, what does RAID stand for?  
+   a) Rapid Access Integrated Disk  
+   b) Random Array of Internal Drives  
+   c) Redundant Array of Independent Disks
 
-21. Marvel Enterprises inked a deal for its characters to feature in which gaming console?  
-    a) PlayStation 4  
-    b) Wii  
-    c) Xbox 360
+20. Which keyboard shortcut on Windows opens the Task Manager directly?  
+   a) Ctrl + Shift + Esc  
+   b) Alt + F4  
+   c) Win + R
 
-22. Gollum is a browser designed for speedy, eye‑friendly browsing of which free encyclopedia?  
-    a) Wikipedia  
-    b) Britannica  
-    c) Infoplease
+21. What is the smallest unit of digital information in classical computing, representing a 0 or 1?  
+   a) Byte  
+   b) Bit  
+   c) Nibble
 
-23. Napster's brand and logos were acquired at a bankruptcy auction by which company, who re‑branded Pressplay as Napster 2.0?  
-    a) Microsoft  
-    b) Roxio  
-    c) Mozilla
+22. Which document file format, introduced by Adobe in 1993, preserves layout consistently across devices?  
+   a) RTF  
+   b) DOCX  
+   c) PDF
 
-24. Coined by O'Reilly Media in 2003 and popularised in 2004, what buzz‑word are we talking about?  
-    a) Web 2.0  
-    b) Beta Version  
-    c) Y2K
+23. In software engineering, what does API stand for?  
+   a) Application Programming Interface  
+   b) Automated Process Integration  
+   c) Advanced Protocol Index
 
-25. Because of the craze for a particular 1990s game, first‑person shooters were once called what?  
-    a) Half‑Life  
-    b) Doom  
-    c) Doom Clones
+24. Which 1981 computer, weighing about 24 pounds, is considered the first commercially successful portable microcomputer?  
+   a) Compaq Portable  
+   b) Osborne 1  
+   c) Kaypro II
 
-26. The New Oxford American Dictionary defined which term as "a digital recording of a radio broadcast ... made available on the Internet for downloading"?  
-    a) Blogging  
-    b) Image Boards  
-    c) Podcasting
+25. What is the name of the distributed version control system created by Linus Torvalds in 2005?  
+   a) Mercurial  
+   b) Subversion  
+   c) Git
 
-27. If Toshiba makes Satellite laptops, which company makes the Inspiron range?  
-    a) Lenovo  
-    b) Dell  
-    c) Sony
+26. Which Japanese electronics company introduced the Walkman portable cassette player in 1979?  
+   a) Sony  
+   b) Panasonic  
+   c) Sharp
 
-28. Which entity—originating from podcasting firm Odeo—eventually became known as what?  
-    a) Twitter  
-    b) Orkut  
-    c) Ibibo
+27. What does SSD stand for in modern computer storage?  
+   a) System Storage Disk  
+   b) Solid State Drive  
+   c) Serial Synchronous Drive
 
-29. What is Apple's iSight?  
-    a) Screen  
-    b) Webcam  
-    c) Projector
+28. In web development, which language is primarily used to style the visual presentation of HTML pages?  
+   a) XML  
+   b) SQL  
+   c) CSS
 
-30. LibreOffice was created by which software major?  
-    a) Oracle  
-    b) Apple  
-    c) Microsoft
+29. Which 1977 personal computer by Apple featured color graphics and expansion slots, becoming a huge commercial success?  
+   a) Apple II  
+   b) Apple III  
+   c) Lisa
 
-31. Z‑RAM is a memory technology—what does the "Z" stand for?  
-    a) Zero Control RAM  
-    b) Zero Capacitor RAM  
-    c) Zillion Capacitor RAM
+30. What is the binary representation of the decimal number 10?  
+   a) 1100  
+   b) 1010  
+   c) 1001
 
-32. Expand POP in email terminology.  
-    a) Personal Office Protocol  
-    b) Post Office Protocol  
-    c) Premium Office Protocol
+31. Which cybersecurity attack tricks users into revealing credentials by impersonating a trusted entity?  
+   a) DDoS  
+   b) SQL injection  
+   c) Phishing
 
-33. Electrically erasable, re‑programmable non‑volatile memory widely used in USB drives is called what?  
-    a) Flash Memory  
-    b) Random Memory  
-    c) Cache Memory
+32. What does GPU stand for in computer hardware?  
+   a) Graphics Processing Unit  
+   b) General Purpose Unit  
+   c) Grid Power Unit
 
-34. Who coined the term "Software"?  
-    a) Tim Berners‑Lee  
-    b) John Tukey  
-    c) Charles Babbage
+33. Which 1995 programming language, created by James Gosling at Sun Microsystems, used the slogan Write once, run anywhere?  
+   a) C#  
+   b) Java  
+   c) PHP
 
-35. In Dishnet DSL what does DSL stand for?  
-    a) Data Subscriber Line  
-    b) Digital Subscriber Line  
-    c) Duplicate Subscriber Line
+34. How many characters are defined in the standard 7-bit ASCII character set?  
+   a) 64  
+   b) 256  
+   c) 128
 
-36. Which company's former logo was nick‑named "Larry the Bird"?  
-    a) X (formerly Twitter)  
-    b) Oracle  
-    c) Facebook
+35. Which British company originally developed the ARM processor architecture in the 1980s?  
+   a) Acorn Computers  
+   b) Sinclair Research  
+   c) Amstrad
 
-37. What famous Microsoft game was developed by Wes Cherry?  
-    a) Solitaire  
-    b) Hearts  
-    c) Minesweeper
+36. What does BIOS stand for in personal computer firmware?  
+   a) Binary Integrated Operating System  
+   b) Basic Input/Output System  
+   c) Boot Interface Operation Service
 
-38. Name the laptop inspired by Japanese Bento boxes.  
-    a) ThinkPad  
-    b) IdeaPad  
-    c) PlayBook
+37. Which database query language was originally developed at IBM in the 1970s under the name SEQUEL?  
+   a) NoSQL  
+   b) GraphQL  
+   c) SQL
 
-39. How do we know the ARPA‑funded 1969 wide‑area network?  
-    a) ARPANET  
-    b) CDAC  
-    c) CIA
+38. Which volatile memory component holds data and instructions currently in active use by the CPU?  
+   a) RAM  
+   b) ROM  
+   c) EEPROM
 
-40. India is mulling its own payment X, code‑named "Lakshmi," to enable anonymous yet valid transactions. Identify X.  
-    a) Cryptocurrency  
-    b) AI  
-    c) UPI 
+39. Which 1989 invention by Tim Berners-Lee at CERN used hypertext to link documents across the internet?  
+   a) Gopher  
+   b) World Wide Web  
+   c) WAIS
+
+40. What does OCR stand for when converting scanned images of text into editable text?  
+   a) Online Content Reader  
+   b) Output Code Rendering  
+   c) Optical Character Recognition

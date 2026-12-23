@@ -25,28 +25,28 @@
 23. a) Ionic Bond
 24. a) Heat of Reaction
 25. b) Inorganic Chemistry
-26. a) Electronegativity
-27. a) Photolysis
-28. a) Melting
-29. a) Solution
-30. a) Gas Laws
-31. a) Ionic Compound
-32. a) Bond Energy
-33. a) Replacement Reaction
-34. a) Freezing
-35. a) Polar Covalent Bond
-36. b) Molecular Structure
-37. b) Covalent Compound
-38. a) Bond Energy
-39. a) Decomposition Reaction
-40. a) Condensation
-41. b) Suspension
-42. a) Acid‑Base Chemistry
-43. a) Polar Covalent Bond
-44. a) Activation Energy
-45. a) Redox Reaction
-46. a) Sublimation
-47. a) Ionic Compound
-48. a) Chemical Kinetics
-49. a) Nonpolar Covalent Bond
-50. a) Latent Heat 
+26. b) 7
+27. a) Proton
+28. c) Avogadro's number
+29. b) Boyle's law
+30. a) Isotopes
+31. c) It loses electrons
+32. b) Catalyst
+33. a) London dispersion forces
+34. c) Octet rule
+35. b) Electronegativity
+36. a) Isomers
+37. c) Le Chatelier's principle
+38. b) Buffer
+39. a) Group 18
+40. c) Neutralization
+41. b) Mole
+42. a) Triple point
+43. c) Dmitri Mendeleev
+44. b) Endothermic
+45. a) Distillation
+46. c) Sigma bond
+47. b) Entropy
+48. a) Limiting reactant
+49. c) Tyndall effect
+50. b) 0

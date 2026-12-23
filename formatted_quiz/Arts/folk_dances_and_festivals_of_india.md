@@ -125,127 +125,127 @@
     b) Rukmini Devi Arundale  
     c) Vempati Chinna Satyam
 
-26. Who is a renowned dancer known for her contributions to the Mohiniattam dance form?  
-    a) Kalamandalam Kalyanikutty Amma  
-    b) Rukmini Devi Arundale  
-    c) Balasaraswati
+26. Which vibrant harvest festival of Kerala is celebrated over ten days with Pookalam floral carpets and Vallam Kali snake boat races?  
+   a) Vishu  
+   b) Onam  
+   c) Thrissur Pooram
 
-27. What is the name of the folk dance from Haryana that involves energetic movements?  
-    a) Jhumar  
-    b) Phag  
-    c) Daph
+27. The energetic 'Kalbelia' folk dance of Rajasthan, inscribed on UNESCO's Intangible Cultural Heritage list, is traditionally performed by which community?  
+   a) Potters  
+   b) Weavers  
+   c) Snake charmers
 
-28. Which festival in India is celebrated with the traditional dance of Bihu?  
-    a) Bihu Festival  
-    b) Navratri  
-    c) Diwali
+28. Which harvest festival of Tamil Nadu spans four days, including Bhogi, Thai Pongal, Mattu Pongal, and Kaanum Pongal?  
+   a) Pongal  
+   b) Puthandu  
+   c) Karthigai Deepam
 
-29. What is the name of the folk dance from Sikkim known for its graceful movements?  
-    a) Singhi Chaam  
-    b) Denzong Ney  
-    c) Rechung Pho
+29. 'Cheraw', often called the bamboo dance, in which dancers step nimbly between pairs of clashing bamboo staves, is a traditional dance of which state?  
+   a) Tripura  
+   b) Mizoram  
+   c) Meghalaya
 
-30. Which artist is credited with popularising the Odissi dance form?  
-    a) Sonal Mansingh  
-    b) Rukmini Devi Arundale  
-    c) Vempati Chinna Satyam
+30. Which folk dance of Himachal Pradesh, listed in the Guinness World Records for the largest folk dance performance in 2015, is performed in colourful traditional attire?  
+   a) Chham  
+   b) Dangi  
+   c) Nati
 
-31. Who is a notable dancer known for her contributions to the Kuchipudi dance form?  
-    a) Vempati Chinna Satyam  
-    b) Rukmini Devi Arundale  
-    c) Balasaraswati
+31. The 'Losar' festival, marking the New Year with masked dances and prayers, is widely celebrated in Ladakh, Sikkim, and which other Himalayan state?  
+   a) Arunachal Pradesh  
+   b) Uttarakhand  
+   c) Jharkhand
 
-32. What is the name of the folk dance from Uttarakhand that involves energetic movements?  
-    a) Jhora  
-    b) Chancheri  
-    c) Langvir Nritya
+32. Which martial folk dance from eastern India (Purulia, Seraikela, and Mayurbhanj) blends tribal, folk, and classical elements?  
+   a) Paika  
+   b) Chhau  
+   c) Gotipua
 
-33. Which folk dance from Bihar is known for its storytelling through dance?  
-    a) Jhijhri  
-    b) Bidesia  
-    c) Paika
+33. 'Theyyam', a ritualistic dance-worship form featuring towering colourful headgear and painted faces, is native to northern districts of which state?  
+   a) Tamil Nadu  
+   b) Karnataka  
+   c) Kerala
 
-34. What is the name of the traditional folk dance from Himachal Pradesh performed during festivals?  
-    a) Nati  
-    b) Shangri  
-    c) Bhangra
+34. Which festival in Maharashtra and Goa celebrates the birth of Lord Ganesha with clay idols and community processions?  
+   a) Ganesh Chaturthi  
+   b) Gudi Padwa  
+   c) Makar Sankranti
 
-35. Which artist is credited with preserving the Bharatanatyam dance form?  
-    a) Rukmini Devi Arundale  
-    b) Balasaraswati  
-    c) Vempati Chinna Satyam
+35. The 'Rauf' folk dance, performed by women in two facing rows during spring and Eid celebrations, originates from which region?  
+   a) Ladakh  
+   b) Kashmir  
+   c) Himachal Pradesh
 
-36. Who is a renowned dancer known for his performances in the Kathak dance form?  
-    a) Birju Maharaj  
-    b) Rukmini Devi Arundale  
-    c) Vempati Chinna Satyam
+36. Which spring festival of Goa is celebrated by the Hindu community with folk dances like Ghode Modni and colourful street processions around Holi?  
+   a) Sao Joao  
+   b) Bonderam  
+   c) Shigmo
 
-37. What is the name of the folk dance from Arunachal Pradesh that involves intricate footwork?  
-    a) Aji Lamu  
-    b) Ponung  
-    c) Wancho
+37. 'Dandiya Raas', performed with decorated wooden sticks during Navratri, is a traditional folk dance from which state?  
+   a) Gujarat  
+   b) Rajasthan  
+   c) Madhya Pradesh
 
-38. Which festival in India is celebrated with the traditional dance of Dandiya Raas?  
-    a) Navratri  
-    b) Diwali  
-    c) Holi
+38. Which festival of Assam is celebrated three times a year: Bohag (Rongali), Kati (Kongali), and Magh (Bhogali)?  
+   a) Ambubachi Mela  
+   b) Bihu  
+   c) Majuli Raas
 
-39. What is the name of the folk dance from Nagaland known for its energetic movements?  
-    a) Chang Lo  
-    b) Aghuna  
-    c) Kuki
+39. 'Hojagiri', in which women balance earthen pitchers and bottles on their heads while dancing on earthen pots, is performed by the Reang (Bru) community of which state?  
+   a) Manipur  
+   b) Nagaland  
+   c) Tripura
 
-40. Which artist is credited with popularising the Manipuri dance form?  
-    a) Guru Bipin Singh  
-    b) Rukmini Devi Arundale  
-    c) Vempati Chinna Satyam
+40. Which temple festival in Kerala is famous for its grand elephant procession, percussion ensembles (Panchavadyam), and colourful umbrellas?  
+   a) Thrissur Pooram  
+   b) Sabarimala Makaravilakku  
+   c) Attukal Pongala
 
-41. Who is a notable dancer known for her contributions to the Kathakali dance form?  
-    a) Kalamandalam Gopi  
-    b) Rukmini Devi Arundale  
-    c) Balasaraswati
+41. 'Giddha', characterized by rhythmic clapping and witty boliyaan couplets, is a traditional women's folk dance from which state?  
+   a) Haryana  
+   b) Punjab  
+   c) Himachal Pradesh
 
-42. What is the name of the folk dance from Mizoram that involves graceful movements?  
-    a) Cheraw  
-    b) Sarlamkai  
-    c) Khuallam
+42. Which harvest festival in Punjab and Haryana is celebrated in mid-April, marking the Sikh New Year and the founding of the Khalsa?  
+   a) Lohri  
+   b) Maghi  
+   c) Vaisakhi
 
-43. Which folk dance from Tripura is known for its storytelling through dance?  
-    a) Hozagiri  
-    b) Lebang Boomani  
-    c) Garia
+43. 'Dollu Kunitha', a vigorous drum dance accompanied by singing, is performed by the Kuruba community in which state?  
+   a) Karnataka  
+   b) Telangana  
+   c) Tamil Nadu
 
-44. What is the name of the traditional folk dance from Meghalaya performed during festivals?  
-    a) Shad Suk Mynsiem  
-    b) Nongkrem  
-    c) Behdienkhlam
+44. Which tribal festival of Jharkhand, celebrated in spring when Sal trees bloom, involves worshipping nature and performing traditional dances?  
+   a) Karma  
+   b) Sarhul  
+   c) Sohrai
 
-45. Which artist is credited with preserving the Chhau dance form?  
-    a) Kelucharan Mohapatra  
-    b) Rukmini Devi Arundale  
-    c) Vempati Chinna Satyam
+45. 'Chholiya', a traditional sword dance performed during weddings and religious processions in the Kumaon region, belongs to which state?  
+   a) Himachal Pradesh  
+   b) Uttar Pradesh  
+   c) Uttarakhand
 
-46. Who is a renowned dancer known for her performances in the Bharatanatyam dance form?  
-    a) Rukmini Devi Arundale  
-    b) Balasaraswati  
-    c) Yamini Krishnamurthy
+46. Which festival in Manipur features a week-long celebration of Holi with traditional Thabal Chongba ('dancing in the moonlight')?  
+   a) Yaoshang  
+   b) Cheiraoba  
+   c) Ningol Chakouba
 
-47. What is the name of the folk dance from Andaman and Nicobar Islands that involves energetic movements?  
-    a) Nicobarese  
-    b) Andamanese  
-    c) Jarawa
+47. 'Gotipua', performed by young boys dressed in female attire executing acrobatic poses, is a precursor to which classical dance?  
+   a) Kathak  
+   b) Odissi  
+   c) Sattriya
 
-48. Which festival in India is celebrated with the traditional dance of Bhangra?  
-    a) Baisakhi  
-    b) Navratri  
-    c) Diwali
+48. Which festival in Rajasthan, celebrated by women during the monsoon month of Shravan, features swings, mehendi, and folk songs?  
+   a) Gangaur  
+   b) Pushkar Fair  
+   c) Teej
 
-49. What is the name of the folk dance from Lakshadweep known for its graceful movements?  
-    a) Lava  
-    b) Kolkali  
-    c) Parichakali
+49. 'Bhortal Nritya', in which dancers use large cymbals while performing energetic steps, was developed by Narahari Burha Bhakat in which state?  
+   a) Assam  
+   b) West Bengal  
+   c) Odisha
 
-50. Which artist is credited with popularising the Kuchipudi dance form?  
-    a) Vempati Chinna Satyam  
-    b) Rukmini Devi Arundale  
-    c) Balasaraswati 
+50. Which festival of Bihar, Jharkhand, and eastern Uttar Pradesh is dedicated to the Sun God (Surya) and Chhathi Maiya, observed with river-bank offerings?  
+   a) Teej  
+   b) Chhath Puja  
+   c) Sama Chakeva

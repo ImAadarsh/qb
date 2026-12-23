@@ -45,28 +45,29 @@
 43. a) BlackBerry
 44. a) IMDb
 45. a) High‑Speed Packet Access Plus
-46. a) Scalable Vector Graphic
-47. a) Open Handset Alliance
-48. a) Semiconductors
-49. a) Lenovo
-50. a) BlackBerry
-51. a) Motorola
-52. a) Electronic Arts
-53. a) Linux
-54. a) Modem
-55. a) Keyboard Layout
-56. a) National Informatics Center
-57. a) Transistor
-58. a) Liam
-59. a) Intel
-60. c) Portable Document Format
-61. a) Sachin Tendulkar
-62. a) Facebook
-63. a) Progressive Scan
-64. a) Transistor
-65. a) Barack Obama
-66. a) Twitter
-67. a) IMAX Animated
-68. a) IEEE
-69. a) IBM
-70. a) Printed Circuit Board 
+
+46. c) RISC-V
+47. a) Wi-Fi 7
+48. b) Vehicle-to-Grid (V2G)
+49. c) High Bandwidth Memory (HBM)
+50. a) Apple Vision Pro
+51. b) Matter
+52. c) Post-quantum cryptography
+53. a) Lithium Iron Phosphate (LFP)
+54. b) Neural Processing Unit
+55. c) EU AI Act
+56. a) Graphene
+57. b) Extreme Ultraviolet (EUV) lithography
+58. c) Retrieval-Augmented Generation
+59. a) ASML
+60. b) AT Protocol
+61. c) ActivityPub
+62. a) LiDAR
+63. b) WebAuthn
+64. c) Augmented Reality
+65. a) NVLink
+66. b) Edge computing
+67. c) PyTorch
+68. a) Model Context Protocol
+69. b) Emergency SOS via satellite
+70. c) UCIe

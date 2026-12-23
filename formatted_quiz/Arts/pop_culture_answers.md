@@ -25,28 +25,28 @@
 23. a) Nagrath  
 24. b) Priyanka Chopra  
 25. a) Zoya Akhtar  
-26. b) Taekwondo  
-27. c) Cop  
-28. a) Shah Rukh Khan  
-29. a) Ofelia  
-30. a) Ellen DeGeneres  
-31. a) Louis Armstrong  
-32. a) Farrokh Bulsara  
-33. a) Mark Hamill  
-34. a) "Shallow"  
-35. a) "Becoming"  
-36. b) Carl Sagan  
-37. a) David Duchovny  
-38. b) Japan  
-39. b) Roy Lichtenstein  
-40. b) "Slumber Party"  
-41. b) Jonathan Bailey  
-42. a) Beyoncé  
-43. b) The Declaration of Independence  
-44. b) "One Time"  
-45. b) Scarface  
-46. a) Drake  
-47. b) Coachella Valley Festival  
-48. c) Creed Bratton  
-49. a) Winifred  
-50. a) France 
+26. b) The Tortured Poets Department  
+27. c) BTS  
+28. a) Doja Cat  
+29. b) Brat  
+30. c) Taylor Swift  
+31. a) Diljit Dosanjh  
+32. b) Springfield  
+33. c) Espresso  
+34. a) Jenna Ortega  
+35. b) The Last of Us  
+36. c) Cowboy Carter  
+37. a) Dunder Mifflin  
+38. b) One Piece  
+39. c) Chappell Roan  
+40. a) Mindy Kaling  
+41. b) Quidditch  
+42. c) Deadpool & Wolverine  
+43. a) Blackpink  
+44. b) Pikachu  
+45. c) Met Gala  
+46. a) Tyla  
+47. b) Friends  
+48. c) Ali Sethi  
+49. a) Yoda  
+50. b) Not Like Us  

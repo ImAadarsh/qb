@@ -25,28 +25,28 @@
 23. b) Jhumur  
 24. a) Matki  
 25. a) Kalamandalam Gopi  
-26. a) Kalamandalam Kalyanikutty Amma  
-27. a) Jhumar  
-28. a) Bihu Festival  
-29. a) Singhi Chaam  
-30. a) Sonal Mansingh  
-31. a) Vempati Chinna Satyam  
-32. a) Jhora  
-33. b) Bidesia  
-34. a) Nati  
-35. a) Rukmini Devi Arundale  
-36. a) Birju Maharaj  
-37. a) Aji Lamu  
-38. a) Navratri  
-39. a) Chang Lo  
-40. a) Guru Bipin Singh  
-41. a) Kalamandalam Gopi  
-42. a) Cheraw  
-43. a) Hozagiri  
-44. a) Shad Suk Mynsiem  
-45. a) Kelucharan Mohapatra  
-46. a) Rukmini Devi Arundale  
-47. a) Nicobarese  
-48. a) Baisakhi  
-49. a) Lava  
-50. a) Vempati Chinna Satyam 
+26. b) Onam  
+27. c) Snake charmers  
+28. a) Pongal  
+29. b) Mizoram  
+30. c) Nati  
+31. a) Arunachal Pradesh  
+32. b) Chhau  
+33. c) Kerala  
+34. a) Ganesh Chaturthi  
+35. b) Kashmir  
+36. c) Shigmo  
+37. a) Gujarat  
+38. b) Bihu  
+39. c) Tripura  
+40. a) Thrissur Pooram  
+41. b) Punjab  
+42. c) Vaisakhi  
+43. a) Karnataka  
+44. b) Sarhul  
+45. c) Uttarakhand  
+46. a) Yaoshang  
+47. b) Odissi  
+48. c) Teej  
+49. a) Assam  
+50. b) Chhath Puja  

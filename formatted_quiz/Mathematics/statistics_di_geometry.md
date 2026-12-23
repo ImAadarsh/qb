@@ -125,127 +125,127 @@
     B) Factor analysis  
     C) Principal component analysis
 
-26. How does data analytics improve educational outcomes by analyzing student performance?  
-    A) By identifying learning gaps  
-    B) By predicting student success  
-    C) Both A and B
+26. In a normal distribution, approximately what percentage of data falls within one standard deviation of the mean?  
+   A) $50\%$  
+   B) $68\%$  
+   C) $95\%$
 
-27. In golf, what statistical measure evaluates a player's overall performance?  
-    A) Stroke average  
-    B) Greens in regulation  
-    C) Scrambling percentage
+27. Which measure of spread is equal to the difference between the third quartile ($Q_3$) and the first quartile ($Q_1$)?  
+   A) Interquartile range (IQR)  
+   B) Variance  
+   C) Standard deviation
 
-28. What is the formula for the surface area of a sphere?  
-    A) 4πr²  
-    B) 2πr²  
-    C) πr²
+28. What is the slope-intercept form of a straight line in coordinate geometry?  
+   A) $ax + by = c$  
+   B) $y - y_1 = m(x - x_1)$  
+   C) $y = mx + b$
 
-29. Which geometric shape has all internal angles equal to 90°?  
-    A) Square  
-    B) Rectangle  
-    C) Rhombus
+29. Which type of chart is best suited for displaying trends over continuous time intervals?  
+   A) Line chart  
+   B) Pie chart  
+   C) Box plot
 
-30. What is the term for a line that intersects two parallel lines?  
-    A) Transversal  
-    B) Perpendicular  
-    C) Bisector
+30. In a right circular cone of radius $r$ and height $h$, what is the formula for its volume?  
+   A) $\pi r^2 h$  
+   B) $\frac{1}{3}\pi r^2 h$  
+   C) $\frac{4}{3}\pi r^2 h$
 
-31. How does data mining help in marketing strategies?  
-    A) By identifying customer segments  
-    B) By predicting consumer behavior  
-    C) Both A and B
+31. What is the Pearson correlation coefficient $r$ when two variables have a perfect negative linear relationship?  
+   A) $0$  
+   B) $1$  
+   C) $-1$
 
-32. In volleyball, what statistical measure evaluates a team's blocking performance?  
-    A) Blocks per set  
-    B) Hitting percentage  
-    C) Digs per set
+32. In a box plot (box-and-whisker plot), what does the line inside the box represent?  
+   A) The median  
+   B) The mean  
+   C) The mode
 
-33. Which statistical model is used in climate science to predict future temperature changes?  
-    A) Linear regression  
-    B) Generalized linear model  
-    C) General circulation model
+33. What is the surface area of a sphere of radius $r$?  
+   A) $2\pi r^2$  
+   B) $4\pi r^2$  
+   C) $\frac{4}{3}\pi r^2$
 
-34. What is the formula for the area of a triangle with base b and height h?  
-    A) (1/2)bh  
-    B) bh  
-    C) (2/3)bh
+34. Which statistical error occurs when a true null hypothesis is incorrectly rejected?  
+   A) Type II error  
+   B) Sampling bias  
+   C) Type I error
 
-35. Which geometric technique is used in computer graphics to create realistic models?  
-    A) Ray tracing  
-    B) Polygon meshing  
-    C) Texture mapping
+35. Two non-vertical lines in a plane are perpendicular if the product of their slopes is equal to what?  
+   A) $-1$  
+   B) $0$  
+   C) $1$
 
-36. How does geometry influence the design of electronic circuits?  
-    A) By optimizing component placement  
-    B) By minimizing signal delay  
-    C) Both A and B
+36. In hypothesis testing, what does a $p$-value less than $\alpha = 0.05$ typically indicate?  
+   A) The null hypothesis is proven true  
+   B) The result is statistically significant at the $5\%$ level  
+   C) There is no correlation between variables
 
-37. In rugby, what statistical measure evaluates a team's defensive performance?  
-    A) Tackles made  
-    B) Turnovers won  
-    C) Defensive efficiency
+37. What is the area of a trapezoid with parallel bases $b_1, b_2$ and height $h$?  
+   A) $(b_1 + b_2)h$  
+   B) $b_1 b_2 h$  
+   C) $\frac{1}{2}(b_1 + b_2)h$
 
-38. What is the formula for the volume of a rectangular prism with dimensions l, w, h?  
-    A) lwh  
-    B) l + w + h  
-    C) l² + w² + h²
+38. Which statistical test is used to compare the means of three or more independent groups?  
+   A) One-way ANOVA  
+   B) Paired $t$-test  
+   C) Mann-Whitney $U$ test
 
-39. Which geometric concept is used in urban planning to optimize traffic flow?  
-    A) Network theory  
-    B) Graph theory  
-    C) Topology
+39. If a data set is positively skewed (right-skewed), how do the mean and median typically compare?  
+   A) Mean $<$ Median  
+   B) Mean $>$ Median  
+   C) Mean $=$ Median
 
-40. What is the purpose of cross‑validation in machine learning models?  
-    A) To evaluate model performance  
-    B) To select model parameters  
-    C) To reduce overfitting
+40. What is the sum of the exterior angles of any convex polygon, taking one at each vertex?  
+   A) $180^\circ$  
+   B) $540^\circ$  
+   C) $360^\circ$
 
-41. How does data analytics contribute to financial decision‑making?  
-    A) By predicting stock prices  
-    B) By analyzing market trends  
-    C) Both A and B
+41. In linear regression, what does the coefficient of determination $R^2$ measure?  
+   A) The proportion of variance in the dependent variable explained by the model  
+   B) The slope of the regression line  
+   C) The number of outliers in the sample
 
-42. In hockey, what statistical measure evaluates a goalie's performance?  
-    A) Save percentage  
-    B) Goals against average  
-    C) Shutouts
+42. A cylinder has radius $5\text{ cm}$ and height $8\text{ cm}$. What is its lateral (curved) surface area?  
+   A) $40\pi\text{ cm}^2$  
+   B) $80\pi\text{ cm}^2$  
+   C) $130\pi\text{ cm}^2$
 
-43. Which statistical method analyzes the relationship between a dependent variable and one or more independent variables?  
-    A) Regression analysis  
-    B) Correlation analysis  
-    C) Time‑series analysis
+43. Which sampling method gives every member of the population an equal, independent chance of being selected?  
+   A) Convenience sampling  
+   B) Cluster sampling  
+   C) Simple random sampling
 
-44. What is the formula for the perimeter of a square with side length s?  
-    A) 4s  
-    B) 2s  
-    C) s²
+44. According to the Pythagorean theorem in 3D, what is the space diagonal of a rectangular box with edges $a, b, c$?  
+   A) $\sqrt{a^2 + b^2 + c^2}$  
+   B) $a + b + c$  
+   C) $\sqrt{a^2 + b^2}$
 
-45. Which geometric shape is often used in the design of satellite dishes?  
-    A) Parabola  
-    B) Ellipse  
-    C) Hyperbola
+45. If the variance of a dataset is $36$, what is its standard deviation?  
+   A) $18$  
+   B) $6$  
+   C) $1296$
 
-46. How does geometry influence the design of wind turbines for efficiency?  
-    A) By optimizing blade shape  
-    B) By minimizing drag  
-    C) Both A and B
+46. What is the central angle of a sector in a pie chart that represents $25\%$ of the total data?  
+   A) $45^\circ$  
+   B) $72^\circ$  
+   C) $90^\circ$
 
-47. In cycling, what statistical measure evaluates a rider's performance?  
-    A) Average speed  
-    B) Power output  
-    C) Time‑trial performance
+47. Which theorem states that the distribution of sample means approaches a normal distribution as sample size grows large?  
+   A) Central Limit Theorem  
+   B) Law of Large Numbers  
+   C) Bayes' Theorem
 
-48. What is the term for the bias introduced by non‑response in surveys?  
-    A) Selection bias  
-    B) Information bias  
-    C) Non‑response bias
+48. In a triangle, what is the point where all three medians intersect called?  
+   A) Orthocenter  
+   B) Centroid  
+   C) Circumcenter
 
-49. Which statistical technique analyzes the relationship between two categorical variables?  
-    A) Chi‑square test  
-    B) T‑test  
-    C) ANOVA
+49. Which metric is defined as $\frac{\text{True Positives}}{\text{True Positives} + \text{False Positives}}$ in binary classification?  
+   A) Recall  
+   B) Specificity  
+   C) Precision
 
-50. How does data analytics help in optimizing supply‑chain logistics?  
-    A) By predicting demand fluctuations  
-    B) By optimizing routes  
-    C) Both A and B 
+50. What is the $z$-score of a value $x = 85$ in a distribution with mean $\mu = 75$ and standard deviation $\sigma = 5$?  
+   A) $2.0$  
+   B) $1.5$  
+   C) $-2.0$

@@ -125,127 +125,127 @@
     b) A guide solving a murder  
     c) A guide on a holy road
 
-26. Avani Chaturvedi was the first solo pilot in the Indian Air Force. What was her role?  
-    a) Transport of ammunition to a different base  
-    b) Fighter pilot  
-    c) Surveillance pilot
+26. Which UNESCO World Heritage Site in Karnataka is famous for its 12th-13th century Hoysala temples at Belur, Halebidu, and Somanathapura?  
+   a) Group of Monuments at Hampi  
+   b) Sacred Ensembles of the Hoysalas  
+   c) Pattadakal Temple Complex
 
-27. What is the meaning of the word "Shakti" in context with India and France?  
-    a) A military pact against enemies  
-    b) Power through solidarity  
-    c) The army strength
+27. Who composed the iconic patriotic song 'Sare Jahan Se Accha', first published in 1904?  
+   a) Muhammad Iqbal  
+   b) Rabindranath Tagore  
+   c) Josh Malihabadi
 
-28. Who was the first to conceptualize the Indian space program?  
-    a) C.V. Raman  
-    b) Vikram Sarabhai  
-    c) Homi Bhabha
+28. Which Indian state is home to the Sangeet Natak Akademi-recognized classical dance form Sattriya, introduced by Srimanta Sankardev?  
+   a) Manipur  
+   b) Tripura  
+   c) Assam
 
-29. Why was the INS Arihant a turning point in the Indian Navy?  
-    a) It was the biggest ship made by the Navy till then  
-    b) It was the first submarine that was run by nuclear energy  
-    c) It had stealth technology and could not be detected by enemy radar
+29. What is the traditional Kashmiri communal tea, brewed with green tea leaves, saffron, cardamom, and almonds in a samovar?  
+   a) Noon Chai  
+   b) Kahwa  
+   c) Sulaimani
 
-30. Why is Kerala known as the "spice garden of India"?  
-    a) Its spices are mostly exported to various places in India  
-    b) It is the only place in India where spices are grown  
-    c) The rich soil is very conducive for growing spices
+30. Which 16th-century Vijayanagara Empire monument in Hampi features stone pillars that produce musical notes when tapped?  
+   a) Vittala Temple  
+   b) Virupaksha Temple  
+   c) Hazara Rama Temple
 
-31. Bangalore is known as the "Silicon Valley of India" because...  
-    a) It is the biggest manufacturer of silicon microchips  
-    b) It is the hub for all software technology companies  
-    c) It is closest to the equator
+31. Who is the Indian playback singer honoured with the Bharat Ratna in 2001, widely revered across generations of Indian cinema?  
+   a) Asha Bhosle  
+   b) M.S. Subbulakshmi  
+   c) Lata Mangeshkar
 
-32. "The land of five rivers" is also the place that the holiest site for Sikhs is. Which state are we speaking about?  
-    a) Haryana  
-    b) Punjab  
-    c) Himachal Pradesh
+32. The traditional Bidriware metalwork, featuring silver inlay on a blackened zinc-copper alloy, originated in which Indian city?  
+   a) Bijapur  
+   b) Bidar  
+   c) Warangal
 
-33. What happens to the lives of the main characters in "A Suitable Boy"?  
-    a) They all have tragic endings  
-    b) They all end up wealthy  
-    c) Their lives are intertwined and they all find some sort of fulfilment
+33. Which museum in Kolkata, founded in 1814, is the oldest and largest multipurpose museum in India?  
+   a) Indian Museum  
+   b) Victoria Memorial  
+   c) Salar Jung Museum
 
-34. What instrument was Ustad Bismillah Khan most famous for playing?  
-    a) The Sitar  
-    b) The Tabla  
-    c) The Shehnai
+34. In 2024, India's Union Cabinet approved Classical Language status for five languages: Marathi, Pali, Prakrit, Assamese, and which other language?  
+   a) Maithili  
+   b) Konkani  
+   c) Bengali
 
-35. Which is the highest mountain peak completely within the Indian border?  
-    a) Mt. K2  
-    b) Kanchenjunga  
-    c) Nanda Devi
+35. Which classical raga is traditionally performed in the early morning hours and is associated with serenity and devotion?  
+   a) Raga Yaman  
+   b) Raga Bhairav  
+   c) Raga Darbari Kanada
 
-36. What makes Jim Corbett National Park so suitable for Bengal Tigers?  
-    a) Its location in the Himalayas ensures that the weather suits their fur and appetite  
-    b) It has a diverse population of various animals who serve as prey for the tigers  
-    c) It is the only dense forest in India
+36. The Surajkund International Crafts Mela, held annually in February, takes place in which Indian state?  
+   a) Haryana  
+   b) Punjab  
+   c) Uttar Pradesh
 
-37. What is the main industry for which the "City of Joy" is known?  
-    a) Leather tanneries  
-    b) Software companies  
-    c) Film
+37. Who designed the iconic Victoria Memorial in Kolkata, opened to the public in 1921?  
+   a) Edwin Lutyens  
+   b) Herbert Baker  
+   c) William Emerson
 
-38. How does the story of "Shakuntala" end?  
-    a) She dies because of heartbreak  
-    b) She is reunited with her husband  
-    c) She starts a revolution against her husband
+38. Which Indian percussionist collaborated with Mickey Hart on 'Planet Drum' (1991), winning the first-ever Grammy for Best World Music Album?  
+   a) Vikku Vinayakram  
+   b) Zakir Hussain  
+   c) Alla Rakha
 
-39. Andhra Pradesh has good land and abundant water because...  
-    a) There are many lakes  
-    b) There are good monsoons and a river delta  
-    c) The black cotton soil retains water easily
+39. The Ajrakh block-printing tradition, using natural indigo and madder dyes, is practised prominently in Kutch and which neighbouring region?  
+   a) Sindh  
+   b) Malwa  
+   c) Bastar
 
-40. How is ISRO planning to use the data that they get from the satellites?  
-    a) Use it for space exploration  
-    b) Use the data for helping the country with agriculture and disaster relief  
-    c) Use the data to spy on other countries
+40. Which architectural monument in New Delhi was designed by Fariborz Sahba in the shape of a blooming flower with 27 marble petals?  
+   a) Akshardham Temple  
+   b) Birla Mandir  
+   c) Lotus Temple
 
-41. Why is the city of Jaipur so pink?  
-    a) It's the favourite colour of the royalty  
-    b) All the buildings and structures were painted pink by order of the King  
-    c) Pink is the cheapest paint in the region
+41. Who wrote the famous Hindi novel 'Godaan' (1936), depicting the struggles of rural Indian peasants?  
+   a) Phanishwar Nath Renu  
+   b) Munshi Premchand  
+   c) Jaishankar Prasad
 
-42. What exactly were the "Wings of Fire" that Dr. A.P.J. Abdul Kalam was talking about?  
-    a) The wings of a commercial jetliner that he used to fly in often  
-    b) The project that he contributed to with DRDO  
-    c) The nuclear missiles that were developed
+42. The Kalighat style of painting, known for bold sweeping brush lines and social satire, developed in the 19th century around a temple in which city?  
+   a) Kolkata  
+   b) Varanasi  
+   c) Puri
 
-43. How does the Damodar River cause sorrow to the state?  
-    a) It causes frequent landslides  
-    b) It causes frequent floods  
-    c) It causes the water table to drop in the state
+43. Which Indian classical vocalist was the first musician ever to be awarded the Bharat Ratna in 1998?  
+   a) Pandit Ravi Shankar  
+   b) Ustad Bismillah Khan  
+   c) M.S. Subbulakshmi
 
-44. Is the Indian Parliament bicameral or unicameral?  
-    a) Bicameral  
-    b) Unicameral  
-    c) There is no parliament in India
+44. What is the name of the traditional bamboo-and-gourd mouth organ played by tribes in Northeast India, especially in Mizoram?  
+   a) Pena  
+   b) Rosem  
+   c) Gogona
 
-45. Why is Himachal Pradesh so suitable for orchards?  
-    a) Its proximity to the ocean keeps the weather humid  
-    b) Its high altitude and favourable climate is suitable for growing fruits  
-    c) There is a variety of bees that keep the flowering plants pollinated
+45. Which stepwell in Abhaneri, Rajasthan, built in the 8th-9th century, is famous for its 3,500 symmetrical narrow steps over 13 storeys?  
+   a) Chand Baori  
+   b) Agrasen ki Baoli  
+   c) Adalaj Stepwell
 
-46. Is there a specific thing that Arundhati Roy wanted to highlight in "The God of Small Things"?  
-    a) It discusses the issue of forbidden love  
-    b) It talks about child abuse  
-    c) It shows the impact of war on small children
+46. Who directed the 1957 Hindi film classic 'Mother India', the first Indian film nominated for the Academy Award for Best International Feature Film?  
+   a) Bimal Roy  
+   b) Guru Dutt  
+   c) Mehboob Khan
 
-47. Which of the leather cities of India has a river flowing through it?  
-    a) Kanpur  
-    b) Agra  
-    c) Chennai
+47. Which UNESCO-recognized Intangible Cultural Heritage from Kerala is a centuries-old Sanskrit theatre tradition?  
+   a) Theyyam  
+   b) Kutiyattam  
+   c) Krishnanattam
 
-48. Which colour of the Indian national flag is on top and is the strongest symbol of the flag?  
-    a) White  
-    b) Green  
-    c) Saffron
+48. The Pashmina shawl is woven from the fine undercoat wool of the Changthangi goat, native to which high-altitude region?  
+   a) Ladakh  
+   b) Sikkim  
+   c) Nilgiris
 
-49. What does "Arunachal Pradesh" mean, when literally translated?  
-    a) The land of the rising sun  
-    b) The land that has a lot of mountains  
-    c) The land where a lot of rain falls
+49. Who wrote and illustrated 'Corridor' (2004), widely regarded as one of India's earliest modern graphic novels?  
+   a) Vishwajyoti Ghosh  
+   b) Orijit Sen  
+   c) Sarnath Banerjee
 
-50. The story "Train to Pakistan" is about...  
-    a) A person taking a train to a cricket match  
-    b) The impact of partition on the lives of ordinary people  
-    c) Someone who has to travel for work by train very often 
+50. Which festival in Ladakh is famous for the Cham masked dances performed by Buddhist monks in monastery courtyards?  
+   a) Losar  
+   b) Hemis Festival  
+   c) Sindhu Darshan

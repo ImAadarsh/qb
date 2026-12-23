@@ -15,28 +15,29 @@
 13. b) Boolean
 14. a) IBM
 15. c) Windows 8
-16. a) Mortal Kombat
-17. a) Andrew Grove
-18. b) Tiger
-19. c) Skype
-20. a) AMD
-21. c) Xbox 360
-22. a) Wikipedia
-23. b) Roxio
-24. a) Web 2.0
-25. c) Doom Clones
-26. c) Podcasting
-27. b) Dell
-28. a) Twitter
-29. b) Webcam
-30. a) Oracle
-31. b) Zero Capacitor RAM
-32. b) Post Office Protocol
-33. a) Flash Memory
-34. b) John Tukey
-35. b) Digital Subscriber Line
-36. a) X (Twitter)
-37. a) Solitaire
-38. a) ThinkPad
-39. a) ARPANET
-40. a) Cryptocurrency 
+
+16. c) Hypertext Transfer Protocol
+17. a) Python
+18. b) Pong
+19. c) Redundant Array of Independent Disks
+20. a) Ctrl + Shift + Esc
+21. b) Bit
+22. c) PDF
+23. a) Application Programming Interface
+24. b) Osborne 1
+25. c) Git
+26. a) Sony
+27. b) Solid State Drive
+28. c) CSS
+29. a) Apple II
+30. b) 1010
+31. c) Phishing
+32. a) Graphics Processing Unit
+33. b) Java
+34. c) 128
+35. a) Acorn Computers
+36. b) Basic Input/Output System
+37. c) SQL
+38. a) RAM
+39. b) World Wide Web
+40. c) Optical Character Recognition

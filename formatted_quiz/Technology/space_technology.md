@@ -75,127 +75,128 @@
     b) Chandrayaan‑2  
     c) Vikram Orbiter
 
-16. Who was the first American astronaut to orbit Earth in 1962?  
-    a) Alan Shepard  
-    b) John Glenn  
-    c) Gus Grissom
 
-17. Which spacecraft sent back the first images of Jupiter's moons in 1979?  
-    a) Pioneer 10  
-    b) Voyager 1  
-    c) Galileo
+16. Which infrared space telescope, launched in December 2021, operates at the Sun-Earth L2 point?  
+   a) James Webb Space Telescope  
+   b) Spitzer Space Telescope  
+   c) Chandra X-ray Observatory
 
-18. What is Blue Origin's main focus as a private space company founded by Jeff Bezos?  
-    a) Developing reusable rockets for commercial space tourism  
-    b) Colonizing Mars  
-    c) Building lunar bases
+17. What is the name of NASA's program to return humans to the Moon and build a sustainable lunar presence?  
+   a) Constellation  
+   b) Artemis  
+   c) Gemini
 
-19. What was the purpose of NASA's Voyager 1 mission launched in 1977?  
-    a) To explore Mars  
-    b) To study the outer Solar System and beyond  
-    c) To land on Jupiter's moons
+18. Which fully reusable super-heavy-lift launch system is being developed by SpaceX?  
+   a) Falcon Heavy  
+   b) Delta IV Heavy  
+   c) Starship
 
-20. Which space agency launched the Gaia spacecraft to create a precise 3D map of the Milky Way?  
-    a) NASA  
-    b) ESA (European Space Agency)  
-    c) ISRO
+19. In October 2024, which SpaceX test flight caught the Super Heavy booster mid-air using the launch tower arms?  
+   a) Starship Flight 5  
+   b) Starship Flight 1  
+   c) Falcon 9 Demo-2
 
-21. Who is credited with developing the concept of the geostationary satellite?  
-    a) Arthur C. Clarke  
-    b) Konstantin Tsiolkovsky  
-    c) Sergei Korolev
+20. Which NASA probe became the first human-made object to enter interstellar space in 2012?  
+   a) Pioneer 10  
+   b) Voyager 1  
+   c) New Horizons
 
-22. What was the name of the first commercial satellite launched into space?  
-    a) Intelsat 1  
-    b) Telstar 1  
-    c) Syncom 2
+21. Which 2022 NASA mission intentionally impacted the asteroid Dimorphos to test planetary defense?  
+   a) NEAR Shoemaker  
+   b) Lucy  
+   c) DART
 
-23. Which space mission is known for discovering water on Mars?  
-    a) NASA's Curiosity Rover  
-    b) NASA's Perseverance Rover  
-    c) ESA's Mars Express
+22. What is the name of China's modular space station operating in low-Earth orbit?  
+   a) Tiangong  
+   b) Mir  
+   c) Skylab
 
-24. What is the primary purpose of SpaceX's Starlink project?  
-    a) To provide global satellite internet coverage  
-    b) To develop reusable rockets for space tourism  
-    c) To establish a lunar base
+23. Which small autonomous helicopter flew on Mars alongside NASA's Perseverance rover?  
+   a) Sojourner  
+   b) Ingenuity  
+   c) Opportunity
 
-25. Who was the first person to spend over a year in space continuously?  
-    a) Scott Kelly  
-    b) Gennady Padalka  
-    c) Valeri Polyakov
+24. Which European Space Agency mission launched in 2023 to study Jupiter's icy moons?  
+   a) Rosetta  
+   b) BepiColombo  
+   c) JUICE
 
-26. Which spacecraft is the farthest human‑made object from Earth?  
-    a) Voyager 1  
-    b) Pioneer 10  
-    c) New Horizons
+25. Which NASA spacecraft launched in October 2024 to investigate the habitability of Jupiter's moon Europa?  
+   a) Europa Clipper  
+   b) Juno  
+   c) Galileo
 
-27. What is the name of China's space station launched in 2020?  
-    a) Tiangong‑1  
-    b) Tiangong‑2  
-    c) Tiangong Space Station (TSS)
+26. What is the name of NASA's super-heavy-lift rocket built for the Artemis lunar missions?  
+   a) Saturn IB  
+   b) Space Launch System (SLS)  
+   c) Atlas V
 
-28. Who founded Virgin Galactic, a company focused on commercial spaceflight?  
-    a) Richard Branson  
-    b) Elon Musk  
-    c) Jeff Bezos
+27. Which US company achieved the first commercial soft landing on the Moon in February 2024 with Odysseus?  
+   a) Astrobotic  
+   b) Rocket Lab  
+   c) Intuitive Machines
 
-29. What was the purpose of NASA's Skylab space station launched in 1973?  
-    a) To conduct long‑duration spaceflight experiments  
-    b) To study the Sun and its effects on Earth  
-    c) To develop reusable spacecraft
+28. Which Chinese lunar mission became the first to return samples from the far side of the Moon in 2024?  
+   a) Chang'e 6  
+   b) Chang'e 3  
+   c) Yutu-1
 
-30. Which space agency launched the Rosetta mission to study Comet 67P/Churyumov‑Gerasimenko?  
-    a) NASA  
-    b) ESA (European Space Agency)  
-    c) ISRO
+29. What propulsion concept uses sunlight pressure on large, thin reflective sheets to accelerate a spacecraft?  
+   a) Ion thruster  
+   b) Solar sail  
+   c) Solid booster
 
-31. Who was the first person to walk in space?  
-    a) Alexei Leonov  
-    b) Ed White  
-    c) Neil Armstrong
+30. Which heavy-lift orbital rocket developed by Blue Origin made its inaugural flight in January 2025?  
+   a) New Shepard  
+   b) Vulcan Centaur  
+   c) New Glenn
 
-32. What is the name of NASA's Artemis program aimed at returning humans to the Moon by 2025?  
-    a) Artemis  
-    b) Apollo  
-    c) Orion
+31. At which Sun-Earth Lagrange point is the James Webb Space Telescope stationed?  
+   a) L2  
+   b) L1  
+   c) L4
 
-33. Which private space company developed the Falcon 9 rocket?  
-    a) SpaceX  
-    b) Blue Origin  
-    c) Virgin Galactic
+32. Which SpaceX rocket became the world's most frequently launched orbital vehicle with a reusable first stage?  
+   a) Falcon 1  
+   b) Falcon 9  
+   c) Electron
 
-34. What was the primary objective of the Mars Curiosity Rover launched in 2011?  
-    a) To search for signs of life on Mars  
-    b) To study the geology of Mars  
-    c) To prepare for human missions to Mars
+33. What is the name of ISRO's human spaceflight program?  
+   a) Chandrayaan  
+   b) Shukrayaan  
+   c) Gaganyaan
 
-35. Who is credited with developing the first liquid‑fueled rocket?  
-    a) Robert Goddard  
-    b) Konstantin Tsiolkovsky  
-    c) Sergei Korolev
+34. Which NASA mission collected samples from asteroid Bennu and returned them to Earth in September 2023?  
+   a) OSIRIS-REx  
+   b) Hayabusa2  
+   c) Stardust
 
-36. Which spacecraft is known for being the first to visit Pluto?  
-    a) New Horizons  
-    b) Voyager 1  
-    c) Pioneer 10
+35. What is the name of the 100 km altitude boundary commonly recognized as the edge of space?  
+   a) Roche limit  
+   b) Karman line  
+   c) Van Allen belt
 
-37. What is the name of ISRO's 2023 mission to study the solar atmosphere?  
-    a) Chandrayaan‑1  
-    b) ADITYA‑L1  
-    c) ANTRIX
+36. Which 1977 twin-spacecraft NASA mission explored the outer planets and carries the Golden Record?  
+   a) Viking  
+   b) Magellan  
+   c) Voyager
 
-38. Who was the first astronaut to spend over 500 days in space?  
-    a) Gennady Padalka  
-    b) Scott Kelly  
-    c) Valeri Polyakov
+37. What is the name of the joint NASA-ISRO Earth-observing dual-frequency radar satellite mission?  
+   a) NISAR  
+   b) Landsat 9  
+   c) Sentinel-1
 
-39. Which space agency launched the Cassini‑Huygens mission to explore Saturn and its moons?  
-    a) NASA  
-    b) ESA (European Space Agency)  
-    c) NASA and ESA collaboration
+38. Which European Space Agency heavy-lift rocket completed its maiden flight in July 2024?  
+   a) Vega-C  
+   b) Ariane 6  
+   c) Soyuz-2
 
-40. What is the primary goal of NASA's Europa Clipper mission?  
-    a) To explore Jupiter's moon Europa for signs of life  
-    b) To study the geology of Mars  
-    c) To develop reusable spacecraft for lunar missions 
+39. What propellant combination is used by Raptor engines on Starship and BE-4 engines on New Glenn?  
+   a) Hydrazine and nitrogen tetroxide  
+   b) Solid ammonium perchlorate  
+   c) Liquid methane and liquid oxygen
+
+40. Which ESA space telescope, launched in 2023, is mapping billions of galaxies to study dark energy and dark matter?  
+   a) Euclid  
+   b) Gaia  
+   c) Planck

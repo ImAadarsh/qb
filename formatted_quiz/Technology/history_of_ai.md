@@ -75,127 +75,128 @@
     b) René Descartes  
     c) Immanuel Kant
 
-16. The Perceptron, an early neural network model developed by Frank Rosenblatt in 1958, was designed to perform what task?  
-    a) Recognize patterns in visual data  
-    b) Simulate human conversation  
-    c) Solve mathematical equations
 
-17. What major advancement occurred in AI during the 1980s that reignited interest after the "AI Winter"?  
-    a) Development of expert systems for real‑world applications  
-    b) Introduction of generative adversarial networks (GANs)  
-    c) Creation of humanoid robots capable of emotion recognition
+16. Which early neural network architecture, introduced by Frank Rosenblatt in 1958, functioned as a binary classifier?  
+   a) Perceptron  
+   b) Transformer  
+   c) Autoencoder
 
-18. Why is Norbert Wiener's work on cybernetics considered foundational for modern AI?  
-    a) He introduced feedback loops for control systems that inspired machine learning models  
-    b) He created the first computer capable of reasoning logically  
-    c) He developed algorithms for natural language processing
+17. Which 1969 book by Marvin Minsky and Seymour Papert highlighted the limits of single-layer perceptrons, contributing to the first AI winter?  
+   a) The Society of Mind  
+   b) Perceptrons  
+   c) Godel, Escher, Bach
 
-19. In what year did Alan Turing propose his theoretical concept of "machine intelligence"?  
-    a) 1943  
-    b) 1950  
-    c) 1965
+18. Which algorithm, popularized in a 1986 paper by Rumelhart, Hinton, and Williams, enabled training multi-layer neural networks?  
+   a) K-means clustering  
+   b) Simulated annealing  
+   c) Backpropagation
 
-20. The Japanese Fifth Generation Computer Systems project (1982‑1992) focused primarily on:  
-    a) Developing parallel computing systems and logic programming languages like Prolog  
-    b) Building humanoid robots for industrial use  
-    c) Creating neural networks capable of deep learning
+19. In 2011, which IBM AI system defeated champions Ken Jennings and Brad Rutter on the quiz show Jeopardy!?  
+   a) Watson  
+   b) Deep Blue  
+   c) Blue Gene
 
-21. What was the primary contribution of AI pioneer John McCarthy to the field?  
-    a) Developing the Lisp programming language  
-    b) Creating the first AI‑powered robot  
-    c) Proposing the concept of machine learning
+20. Which 2012 convolutional neural network, designed by Krizhevsky, Sutskever, and Hinton, won the ImageNet challenge by a wide margin?  
+   a) ResNet  
+   b) AlexNet  
+   c) VGG-16
 
-22. The first AI program, Logical Theorist, was developed by whom in 1956?  
-    a) Allen Newell and Herbert Simon  
-    b) Marvin Minsky and Seymour Papert  
-    c) John McCarthy and Nathaniel Rochester
+21. What 1997 recurrent neural network architecture, created by Hochreiter and Schmidhuber, addressed the vanishing gradient problem?  
+   a) GRU  
+   b) Hopfield network  
+   c) LSTM
 
-23. What was the main goal of the Logical Theorist program?  
-    a) To solve logical problems using reasoning  
-    b) To recognize visual patterns  
-    c) To simulate human conversation
+22. In 2016, which DeepMind program defeated world Go champion Lee Sedol?  
+   a) AlphaGo  
+   b) AlphaZero  
+   c) MuZero
 
-24. Which AI system, developed in the 1970s, was designed to diagnose bacterial infections?  
-    a) MYCIN  
-    b) DENDRAL  
-    c) ELIZA
+23. What 2017 Google Brain paper introduced the Transformer architecture that reshaped natural language processing?  
+   a) Deep Residual Learning  
+   b) Attention Is All You Need  
+   c) Playing Atari with Deep RL
 
-25. What was the primary function of the DENDRAL expert system developed in the 1960s?  
-    a) Diagnose diseases  
-    b) Identify organic compounds  
-    c) Play chess
+24. Which 2014 generative modeling framework, invented by Ian Goodfellow and colleagues, pits a generator against a discriminator?  
+   a) Variational Autoencoder  
+   b) Normalizing Flow  
+   c) GAN
 
-26. The AI Winter occurred due to which of the following reasons?  
-    a) Lack of funding  
-    b) Overpromised results that failed to materialize  
-    c) Technological limitations
+25. Which DeepMind AI system, unveiled in 2020, achieved a breakthrough in predicting 3D protein structures?  
+   a) AlphaFold  
+   b) AlphaStar  
+   c) Gato
 
-27. Who is credited with developing the first computer game, "Tic‑Tac‑Toe," in 1951?  
-    a) Alan Turing  
-    b) Alexander Douglas  
-    c) Marvin Minsky
+26. Who won the 2024 Nobel Prize in Physics for foundational discoveries enabling machine learning with artificial neural networks?  
+   a) Yoshua Bengio and Yann LeCun  
+   b) John Hopfield and Geoffrey Hinton  
+   c) Andrew Ng and Fei-Fei Li
 
-28. What was the main contribution of AI pioneer Marvin Minsky to the field?  
-    a) Developing the first neural network  
-    b) Creating the first AI‑powered robot  
-    c) Proposing the concept of machine learning
+27. Which two DeepMind leaders shared half of the 2024 Nobel Prize in Chemistry for protein structure prediction?  
+   a) Mustafa Suleyman and Shane Legg  
+   b) Ilya Sutskever and Dario Amodei  
+   c) Demis Hassabis and John Jumper
 
-29. The first AI‑powered robot, Shakey, was developed at which institution?  
-    a) Stanford Research Institute (SRI)  
-    b) Massachusetts Institute of Technology (MIT)  
-    c) Carnegie Mellon University
+28. Which 1989 reinforcement learning algorithm, introduced by Chris Watkins, learns action values without a model of the environment?  
+   a) Q-learning  
+   b) Expectation-Maximization  
+   c) Random Forest
 
-30. What was the primary goal of the Shakey robot project?  
-    a) Create a humanoid robot  
-    b) Develop a robot that could reason and navigate autonomously  
-    c) Build a robot for industrial use
+29. Which 1995 supervised learning method, developed by Vapnik and Cortes, finds an optimal separating hyperplane between classes?  
+   a) Naive Bayes  
+   b) Support Vector Machine  
+   c) Decision Tree
 
-31. Which philosopher's work on logic and reasoning influenced early ideas about machine intelligence?  
-    a) Aristotle  
-    b) René Descartes  
-    c) Immanuel Kant
+30. Which 2018 language model from Google introduced bidirectional pre-training using masked language modeling?  
+   a) Word2Vec  
+   b) ELMo  
+   c) BERT
 
-32. The Perceptron, developed by Frank Rosenblatt, was an early model of what type of AI system?  
-    a) Neural Network  
-    b) Expert System  
-    c) Decision Tree
+31. Which AI research organization released the 175-billion-parameter GPT-3 language model in 2020?  
+   a) OpenAI  
+   b) Anthropic  
+   c) Cohere
 
-33. What was the main limitation of the Perceptron model?  
-    a) It could not recognize patterns in visual data  
-    b) It could not learn from its mistakes  
-    c) It could not handle complex problems due to the XOR problem
+32. In 2022, which open-source text-to-image diffusion model was released by Stability AI, Runway, and LMU Munich?  
+   a) Midjourney  
+   b) Stable Diffusion  
+   c) DALL-E 2
 
-34. Who introduced the concept of the "AI Winter"?  
-    a) Marvin Minsky  
-    b) John McCarthy  
-    c) James Lighthill
+33. What is the name of the classic 1990s dataset of handwritten digits curated by Yann LeCun and colleagues?  
+   a) CIFAR-10  
+   b) Penn Treebank  
+   c) MNIST
 
-35. What was the impact of the "AI Winter" on AI research?  
-    a) Increased funding and interest  
-    b) Reduced funding and skepticism  
-    c) No significant impact on AI research
+34. Which 2009 large-scale labeled image dataset, spearheaded by Fei-Fei Li, catalyzed the deep learning vision boom?  
+   a) ImageNet  
+   b) COCO  
+   c) Pascal VOC
 
-36. The Japanese Fifth Generation Computer Systems project aimed to develop what type of computing systems?  
-    a) Parallel computing systems  
-    b) Neural network‑based systems  
-    c) Expert systems for real‑world applications
+35. Who coined the term machine learning in 1959 while developing a checkers-playing program at IBM?  
+   a) Claude Shannon  
+   b) Arthur Samuel  
+   c) Herbert Simon
 
-37. What was the primary goal of the Japanese Fifth Generation Computer Systems project?  
-    a) Develop AI systems for industrial use  
-    b) Create expert systems for real‑world applications  
-    c) Build humanoid robots
+36. Which 1980s Japanese government initiative aimed to build massively parallel logic-programming computers for AI?  
+   a) Project CyberSyn  
+   b) ALVEY Program  
+   c) Fifth Generation Computer Systems
 
-38. Who developed the first expert system, DENDRAL, in AI?  
-    a) Edward Feigenbaum and Joshua Lederberg  
-    b) Marvin Minsky and Seymour Papert  
-    c) Allen Newell and Herbert Simon
+37. What type of neural network, inspired by the visual cortex and used in LeNet-5, excels at image recognition?  
+   a) Convolutional Neural Network  
+   b) Radial Basis Network  
+   c) Boltzmann Machine
 
-39. What was the main contribution of the DENDRAL expert system?  
-    a) Diagnose diseases  
-    b) Identify organic compounds  
-    c) Play chess
+38. Which open-weight family of large language models was first released by Meta AI in 2023?  
+   a) Claude  
+   b) LLaMA  
+   c) Gemini
 
-40. Which AI pioneer is credited with coining the term "Artificial Intelligence"?  
-    a) John McCarthy  
-    b) Marvin Minsky  
-    c) Alan Turing 
+39. What technique aligns large language models with human preferences using a reward model and reinforcement learning?  
+   a) Quantization  
+   b) Pruning  
+   c) RLHF
+
+40. Which Chinese AI lab released the open-weight reasoning model DeepSeek-R1 in January 2025?  
+   a) DeepSeek  
+   b) SenseTime  
+   c) iFlytek

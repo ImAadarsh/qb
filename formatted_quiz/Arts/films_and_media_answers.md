@@ -25,28 +25,28 @@
 23. a) James Gandolfini  
 24. a) Morpheus  
 25. a) Johnny Depp  
-26. a) James Cameron  
-27. a) Gilmore Girls  
-28. a) Heath Ledger  
-29. a) Home Improvement  
-30. a) Clarice Starling  
-31. a) Peter Jackson  
-32. a) Jennifer Lawrence  
-33. c) Broad City  
-34. a) James Gandolfini  
-35. a) Neo  
-36. a) Johnny Depp  
-37. a) James Cameron  
-38. a) Gilmore Girls  
-39. a) Heath Ledger  
-40. a) Home Improvement  
-41. a) Clarice Starling  
-42. a) Joss Whedon  
-43. a) Lena Headey  
-44. a) Westeros  
-45. a) Tom Hardy  
-46. a) Mark Hamill  
-47. a) Friends  
-48. a) Peter Jackson  
-49. a) Jennifer Lawrence  
-50. c) Broad City 
+26. b) Parasite  
+27. a) Christopher Nolan  
+28. c) All We Imagine as Light  
+29. b) The Boy and the Heron  
+30. a) Arrakis  
+31. c) Michelle Yeoh  
+32. b) The Elephant Whisperers  
+33. a) Waystar Royco  
+34. c) Margot Robbie  
+35. b) Shogun  
+36. a) Hans Zimmer  
+37. c) Manjummel Boys  
+38. b) Anxiety  
+39. a) Sean Baker  
+40. c) Allu Arjun  
+41. b) Work memories and personal memories  
+42. a) Pulp Fiction  
+43. c) Jeremy Allen White  
+44. b) Laapataa Ladies  
+45. a) Godzilla  
+46. c) Akira Kurosawa  
+47. b) Vi and Jinx  
+48. a) The Substance  
+49. c) Dev Patel  
+50. b) Squid Game  

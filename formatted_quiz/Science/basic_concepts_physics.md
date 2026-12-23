@@ -125,127 +125,127 @@
     b) Water refracts light more significantly than air does.  
     c) Light tends to travel in straight lines only when in air.
 
-26. What is the term for the minimum amount of energy required for a particle to escape the gravitational pull of a celestial body?  
-    a) Escape Velocity  
-    b) Orbital Velocity  
-    c) Terminal Velocity
+26. What is the SI unit of electrical resistance?  
+   a) Volt  
+   b) Ohm  
+   c) Ampere
 
-27. How does the principle of buoyancy explain why objects float or sink in fluids?  
-    a) Objects float if they are denser than the fluid.  
-    b) Objects sink if they are less dense than the fluid.  
-    c) Objects float if they displace a volume of fluid equal to their weight.
+27. Which law of thermodynamics states that heat cannot spontaneously flow from a colder body to a hotter body?  
+   a) Second law of thermodynamics  
+   b) Zeroth law of thermodynamics  
+   c) Third law of thermodynamics
 
-28. What phenomenon occurs when light passes from one medium to another and changes direction?  
-    a) Reflection  
-    b) Refraction  
-    c) Diffraction
+28. What type of lens is thicker in the center than at the edges and converges parallel light rays to a focal point?  
+   a) Concave lens  
+   b) Plano lens  
+   c) Convex lens
 
-29. Which type of electromagnetic wave has the highest frequency and shortest wavelength?  
-    a) Radio Waves  
-    b) Gamma Rays  
-    c) Infrared Waves
+29. Which fundamental force is responsible for holding protons and neutrons together inside an atomic nucleus?  
+   a) Gravitational force  
+   b) Strong nuclear force  
+   c) Electromagnetic force
 
-30. What is the term for the energy transferred between objects due to a temperature difference?  
-    a) Conduction  
-    b) Convection  
-    c) Radiation
+30. What is the approximate speed of light in a vacuum?  
+   a) $3 \times 10^8$ m/s  
+   b) $3 \times 10^6$ m/s  
+   c) $3 \times 10^{10}$ m/s
 
-31. Why does a bicycle remain upright when moving at a steady speed?  
-    a) Due to gyroscopic effect  
-    b) Due to frictional forces  
-    c) Due to angular momentum
+31. Which physical quantity is defined as the rate of change of momentum of an object?  
+   a) Work  
+   b) Power  
+   c) Force
 
-32. What is the principle behind the operation of a refrigerator?  
-    a) Second Law of Thermodynamics  
-    b) First Law of Thermodynamics  
-    c) Heat Transfer
+32. What phenomenon causes a straw in a glass of water to appear bent at the water's surface?  
+   a) Diffraction  
+   b) Refraction  
+   c) Polarization
 
-33. How does a prism separate white light into its component colors?  
-    a) Through reflection  
-    b) Through refraction and dispersion  
-    c) Through diffraction
+33. Which law states that the induced electromotive force in a closed circuit is proportional to the rate of change of magnetic flux?  
+   a) Faraday's law  
+   b) Coulomb's law  
+   c) Hooke's law
 
-34. What is the term for the force that opposes motion between two surfaces in contact?  
-    a) Normal Force  
-    b) Frictional Force  
-    c) Gravitational Force
+34. What is the name of the upward buoyant force on a submerged object, equal to the weight of the fluid it displaces?  
+   a) Bernoulli's principle  
+   b) Pascal's principle  
+   c) Archimedes' principle
 
-35. Why does a hot air balloon rise into the air?  
-    a) Due to buoyancy  
-    b) Due to air pressure  
-    c) Due to wind currents
+35. Which type of electromagnetic wave has the shortest wavelength and highest photon energy?  
+   a) Ultraviolet rays  
+   b) Gamma rays  
+   c) Infrared rays
 
-36. What is the principle behind the operation of a microwave oven?  
-    a) Electromagnetic induction  
-    b) Dielectric heating  
-    c) Convection heating
+36. What property of a wave is measured by the number of complete cycles passing a point per second?  
+   a) Frequency  
+   b) Amplitude  
+   c) Wavelength
 
-37. How does a concave mirror focus light?  
-    a) By diverging light rays  
-    b) By converging light rays  
-    c) By reflecting light back to its source
+37. Which principle states that it is impossible to simultaneously know both the exact position and exact momentum of a particle?  
+   a) Pauli exclusion principle  
+   b) Mach's principle  
+   c) Heisenberg uncertainty principle
 
-38. What is the term for the minimum speed required for an object to orbit the Earth?  
-    a) Escape Velocity  
-    b) Orbital Velocity  
-    c) Terminal Velocity
+38. What happens to the total resistance when resistors are connected in parallel rather than in series?  
+   a) It stays the same  
+   b) It decreases  
+   c) It increases
 
-39. Why does a compass needle align itself with the Earth's magnetic field?  
-    a) Due to gravitational forces  
-    b) Due to magnetic forces  
-    c) Due to electromagnetic induction
+39. Which particle has no electric charge and travels at nearly the speed of light, barely interacting with ordinary matter?  
+   a) Neutrino  
+   b) Positron  
+   c) Muon
 
-40. What is the principle behind the operation of a laser?  
-    a) Stimulated emission  
-    b) Spontaneous emission  
-    c) Absorption of light
+40. What is the name of the effect in which electrons are ejected from a metal surface when light of sufficient frequency shines on it?  
+   a) Compton effect  
+   b) Zeeman effect  
+   c) Photoelectric effect
 
-41. How does a telescope magnify distant objects?  
-    a) By reflecting light  
-    b) By refracting light  
-    c) By converging light rays
+41. Which unit is equivalent to one joule per second?  
+   a) Newton  
+   b) Watt  
+   c) Pascal
 
-42. What is the term for the energy stored in an object due to its position or configuration?  
-    a) Kinetic Energy  
-    b) Potential Energy  
-    c) Thermal Energy
+42. What type of collision conserves both total momentum and total kinetic energy?  
+   a) Elastic collision  
+   b) Inelastic collision  
+   c) Explosive separation
 
-43. Why does a parachute slow down the fall of an object?  
-    a) Due to air resistance  
-    b) Due to gravity  
-    c) Due to buoyancy
+43. Which phenomenon explains why the sky appears blue during the day?  
+   a) Mie scattering  
+   b) Tyndall refraction  
+   c) Rayleigh scattering
 
-44. What is the principle behind the operation of a wind turbine?  
-    a) Conservation of Energy  
-    b) Conversion of kinetic energy to electrical energy  
-    c) Bernoulli's Principle
+44. What is the SI unit of magnetic flux density (magnetic field strength)?  
+   a) Weber  
+   b) Tesla  
+   c) Henry
 
-45. How does a magnet attract certain metals?  
-    a) Due to gravitational forces  
-    b) Due to magnetic forces  
-    c) Due to electromagnetic induction
+45. Which temperature scale has absolute zero as 0, with no negative values?  
+   a) Kelvin  
+   b) Celsius  
+   c) Fahrenheit
 
-46. What is the term for the process by which heat is transferred through direct contact?  
-    a) Conduction  
-    b) Convection  
-    c) Radiation
+46. What device stores electrical energy in an electric field between two conductive plates?  
+   a) Inductor  
+   b) Resistor  
+   c) Capacitor
 
-47. Why does a mirror reflect light?  
-    a) Due to refraction  
-    b) Due to reflection  
-    c) Due to diffraction
+47. Which property of a fluid measures its internal resistance to flow?  
+   a) Density  
+   b) Viscosity  
+   c) Compressibility
 
-48. What is the principle behind the operation of a solar panel?  
-    a) Photovoltaic effect  
-    b) Thermoelectric effect  
-    c) Electromagnetic induction
+48. What is the name of the hypothetical boundary around a black hole beyond which nothing, not even light, can escape?  
+   a) Event horizon  
+   b) Roche limit  
+   c) Photon sphere
 
-49. How does a bicycle wheel maintain its stability when moving?  
-    a) Due to gyroscopic effect  
-    b) Due to frictional forces  
-    c) Due to angular momentum
+49. Which law relates the force needed to stretch or compress a spring to the distance it is displaced?  
+   a) Snell's law  
+   b) Ohm's law  
+   c) Hooke's law
 
-50. What is the term for the energy associated with the motion of an object?  
-    a) Potential Energy  
-    b) Kinetic Energy  
-    c) Thermal Energy 
+50. What type of nuclear reaction powers the Sun by combining light atomic nuclei into heavier ones?  
+   a) Nuclear fission  
+   b) Nuclear fusion  
+   c) Beta decay

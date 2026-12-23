@@ -25,28 +25,28 @@
 23. a) Georg Cantor
 24. a) Karl Weierstrass
 25. b) Mikhail V. Ostrogradsky
-26. c) He partially proved the Abel‑Ruffini Theorem
-27. a) Abraham de Moivre
-28. c) Euler's general solution
-29. a) Bernhard Riemann
-30. a) He developed complex analysis
-31. a) George Boole
-32. a) Augustin‑Louis Cauchy
-33. a) Jean le Rond d'Alembert
-34. a) He developed probability theory
-35. a) August Ferdinand Möbius
-36. a) Abel‑Ruffini Theorem
-37. a) Blaise Pascal and Pierre de Fermat
-38. a) He developed hyperbolic geometry
-39. a) Seki Takakazu
-40. c) Charles Hermite
-41. a) William Hamilton
-42. a) He developed celestial mechanics
-43. a) Abraham de Moivre
-44. b) Bolzano's Theorem
-45. a) Augustin‑Louis Cauchy
-46. a) He developed Green's theorem
-47. a) August Ferdinand Möbius
-48. a) Évariste Galois
-49. a) Blaise Pascal and Pierre de Fermat
-50. a) He developed the theory of uniform convergence 
+26. b) Archimedes
+27. a) Leonhard Euler
+28. c) Muhammad ibn Musa al-Khwarizmi
+29. b) Brahmagupta
+30. a) Ferdinand von Lindemann
+31. c) Leonhard Euler
+32. a) Jacques Hadamard
+33. b) Charles Hermite
+34. c) David Hilbert
+35. a) Kurt Godel
+36. b) Emmy Noether
+37. a) Henri Poincare
+38. c) Grigori Perelman
+39. a) Madhava of Sangamagrama
+40. b) John Wallis
+41. a) Thomas Bayes
+42. c) Eratosthenes
+43. b) Brook Taylor
+44. a) Alan Turing
+45. c) Ada Lovelace
+46. a) Omar Khayyam
+47. b) Leonhard Euler
+48. a) Andrew Wiles
+49. c) Maryam Mirzakhani
+50. a) Maryna Viazovska

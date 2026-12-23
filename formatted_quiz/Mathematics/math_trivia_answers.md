@@ -25,28 +25,28 @@
 23. a) *Liber Abaci*
 24. b) Classical mechanics
 25. a) Carl Friedrich Gauss
-26. b) Cartesian coordinates
-27. b) Symbolic logic
-28. a) *Mathematische Grundlagen der Quantenmechanik*
-29. b) *Theory of Games and Economic Behavior*
-30. a) *Grundbegriffe der Wahrscheinlichkeitsrechnung*
-31. b) *On Formally Undecidable Propositions*
-32. a) *A History of Mathematics*
-33. b) William Dunham
-34. b) Fermat's Last Theorem
-35. b) Beginner‑friendly history of mathematics
-36. a) Calculus and its impact on science
-37. b) Lighthearted exploration of math in everyday life
-38. a) Applications of math in daily decision‑making
-39. b) Advanced students and professionals
-40. b) A fictional two‑dimensional world
-41. b) The rabbit problem
-42. a) *Flatland*
-43. b) Modern mathematics across disciplines
-44. a) Famous mathematical breakthroughs
-45. b) *Mathematische Grundlagen der Quantenmechanik*
-46. a) John von Neumann and Oskar Morgenstern
-47. b) Syncopated algebraic notation
-48. b) Formal mathematical systems
-49. b) A historical overview for beginners
-50. b) Calculus in understanding the universe 
+26. a) 1729
+27. b) 2
+28. c) The Golden Ratio
+29. a) A perfect number
+30. b) The Four Color Theorem
+31. c) Cycloid
+32. a) Catenary
+33. b) 666
+34. c) Catalan numbers
+35. a) A Sophie Germain prime
+36. b) Pierre de Fermat
+37. c) Dodecahedron
+38. a) 5
+39. b) Pierre-Simon Laplace
+40. c) Cantor set
+41. a) The Fields Medal
+42. b) The Abel Prize
+43. c) 101
+44. a) Benoit Mandelbrot
+45. b) 5
+46. c) Banach-Tarski Paradox
+47. a) Plato's Academy
+48. b) Goldbach's Conjecture
+49. c) Collatz Conjecture
+50. a) Mersenne primes

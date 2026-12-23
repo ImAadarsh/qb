@@ -1,101 +1,101 @@
 **INVENTIONS**
 
-1. He was sued in 1455 by his business partners and ended up losing the lawsuit, which resulted in him being forced to give up on his business. He died in 1468 as a poor man. The pioneer of the printing revolution who started the first printing press in 1439. Who?  
-   a) Isaac Newton  
-   b) Johannes Gutenberg  
-   c) James Maxwell
+1. Which Scottish engineer improved the steam engine in the 1760s by adding a separate condenser, fueling the Industrial Revolution?  
+   a) James Watt  
+   b) George Stephenson  
+   c) Richard Trevithick
 
-2. Who was known as England's Da Vinci, a polymath who coined the term "Cell" to define the compartments in the structure of a cork using a self‑designed compound microscope?  
-   a) Carl Linnaeus  
-   b) Antonie van Leeuwenhoek  
-   c) Robert Hooke
+2. Who invented the first practical incandescent light bulb system and established the Menlo Park research laboratory?  
+   a) Nikola Tesla  
+   b) Thomas Edison  
+   c) Michael Faraday
 
-3. Alfred Nobel, recognized for his link to prestigious global awards, developed which explosive compound frequently used in construction and mining?  
-   a) Gunpowder  
-   b) Dynamite  
-   c) TNT
+3. Which Scottish scientist discovered penicillin in 1928 after noticing mold inhibiting bacterial growth on a Petri dish?  
+   a) Louis Pasteur  
+   b) Edward Jenner  
+   c) Alexander Fleming
 
-4. Who is recognized for inventing the first motion‑picture camera, which laid the groundwork for modern cinema? He's also remembered with a Hollywood Walk‑of‑Fame star.  
-   a) Louis Lumière  
-   b) Georges Méliès  
-   c) Thomas Edison
+4. Who is credited with inventing the World Wide Web in 1989 while working at CERN?  
+   a) Tim Berners-Lee  
+   b) Vint Cerf  
+   c) Alan Turing
 
-5. Schindler, KONE, Fujitech are leading manufacturers of the machine invented by Elisha Otis—a safety mechanism that made it possible to build tall structures. What machine?  
-   a) Escalator  
-   b) Fire sprinkler system  
-   c) Elevator
+5. Which American inventor patented the cotton gin in 1794, dramatically speeding up cotton fiber separation?  
+   a) Cyrus McCormick  
+   b) Eli Whitney  
+   c) Samuel Morse
 
-6. He would lend money to his brother Michelangelo regularly for his musical endeavours and excursions. One of the most important figures of the Renaissance, his discoveries enabled humanity to view distant celestial objects using a telescope which was enhanced and brought into public usage by him. Who?  
-   a) Johannes Kepler  
-   b) Galileo Galilei  
-   c) Tycho Brahe
+6. Who built the first working liquid-fueled rocket, launching it in Auburn, Massachusetts in 1926?  
+   a) Wernher von Braun  
+   b) Konstantin Tsiolkovsky  
+   c) Robert H. Goddard
 
-7. In the early 20th century, this scientist put forth the concept of continental drift, which later developed into the theory of plate tectonics. Who was he?  
-   a) Alfred Wegener  
-   b) Harry Hess  
-   c) Charles Lyell
+7. Which French chemist and microbiologist invented the process of heating liquids to kill harmful bacteria, now called pasteurization?  
+   a) Louis Pasteur  
+   b) Antoine Lavoisier  
+   c) Robert Koch
 
-8. The first successful test of this device was completed on 6 May 1960. Its invention was announced on 7 July 1960 by Theodore Maiman. Since then, it has been used for multiple purposes like light emission, dyeing, and cosmetic surgeries. What device?  
-   a) LASER  
-   b) UV Spectrometer  
-   c) Chromatograph
+8. Who invented the first practical telephone and received its landmark US patent in 1876?  
+   a) Guglielmo Marconi  
+   b) Alexander Graham Bell  
+   c) Heinrich Hertz
 
-9. Who enabled the most important adjustment to the modern periodic table in the 20th century—ordering elements by atomic number rather than atomic mass—and was killed in the Battle of Gallipoli?  
-   a) Ernest Rutherford  
-   b) Dmitri Mendeleev  
+9. Which brothers achieved the first powered, controlled, sustained heavier-than-air flight at Kitty Hawk in 1903?  
+   a) Montgolfier brothers  
+   b) Lumiere brothers  
+   c) Wright brothers
+
+10. Who invented the periodic table of elements in 1869, organizing known elements by atomic weight and chemical properties?  
+   a) Dmitri Mendeleev  
+   b) John Newlands  
    c) Henry Moseley
 
-10. Which scientific achievement in 1928 made way for the first effective anti‑tuberculosis vaccine?  
-    a) Rabies vaccine by Louis Pasteur  
-    b) Smallpox vaccine by Edward Jenner  
-    c) BCG vaccine by Calmette and Guérin
+11. Which Italian inventor pioneered long-distance radio telegraphy and shared the 1909 Nobel Prize in Physics?  
+   a) Alessandro Volta  
+   b) Guglielmo Marconi  
+   c) Galileo Galilei
 
-11. The concept of Velcro®, inspired by how burrs cling to fabric, was patented in 1955 by which Swiss inventor?  
-    a) George de Mestral  
-    b) Rudolf Diesel  
-    c) Karl Benz
+12. Who invented the first electric battery, the voltaic pile, in 1800?  
+   a) Luigi Galvani  
+   b) Andre-Marie Ampere  
+   c) Alessandro Volta
 
-12. The Z3, recognized as the first modern programmable computer, was designed and constructed in 1941 by which German engineer?  
-    a) Alan Turing  
-    b) Konrad Zuse  
-    c) John Atanasoff
+13. Which American physicist and engineer invented the first working integrated circuit (microchip) in 1958, earning a Nobel Prize?  
+   a) Jack Kilby  
+   b) Gordon Moore  
+   c) William Shockley
 
-13. The microwave oven, which revolutionized cooking technology, was inadvertently discovered in 1945 by a scientist involved in radar technology. What was his name?  
-    a) Percy Spencer  
-    b) James Clerk Maxwell  
-    c) Edwin Hubble
+14. Who invented the stethoscope in 1816 in France to listen to internal heart and lung sounds?  
+   a) Wilhelm Rontgen  
+   b) Rene Laennec  
+   c) Ignaz Semmelweis
 
-14. The invention of the battery in 1800 provided the first source of continuous electrical energy. Which Italian scientist was responsible for this invention?  
-    a) André‑Marie Ampère  
-    b) Alessandro Volta  
-    c) Michael Faraday
+15. Which English physician pioneered the smallpox vaccine in 1796 using cowpox matter, founding immunology?  
+   a) Jonas Salk  
+   b) Joseph Lister  
+   c) Edward Jenner
 
-15. The Hubble Space Telescope, launched in 1990, has yielded groundbreaking visuals of far‑off galaxies. Who is it named after?  
-    a) Carl Sagan  
-    b) Galileo Galilei  
-    c) Edwin Hubble
+16. Who invented the alternating current (AC) induction motor and polyphase power distribution system?  
+   a) Nikola Tesla  
+   b) George Westinghouse  
+   c) Charles Steinmetz
 
-16. William Gilbert, author of *De Magnete* (1600), coined which everyday scientific term, now also the unit of magnetomotive force?  
-    a) Thermodynamics  
-    b) Electricity  
-    c) Radiation
+17. Which Dutch lensmaker is known as the 'Father of Microbiology' for crafting single-lens microscopes to observe single-celled organisms?  
+   a) Robert Hooke  
+   b) Antonie van Leeuwenhoek  
+   c) Zacharias Janssen
 
-17. George Beauchamp invented a famous instrument in 1931 that is a staple of rock bands. Notable players include Jimmy Page, Slash, and Jimi Hendrix. Name the instrument.  
-    a) Bass Guitar  
-    b) Drums  
-    c) Electric Guitar
+18. Who invented the dynamical process of vulcanizing rubber in 1839, making rubber durable across temperatures?  
+   a) John Boyd Dunlop  
+   b) Henry Ford  
+   c) Charles Goodyear
 
-18. The invention of X is attributed to various people. An early prototype was built in 1828 by Hungarian priest Ányos Jedlik; 1890‑1910 was its "golden age," 1920‑1950 its "dark age," and interest revived later in the 20th century—now it's a household name. What product?  
-    a) Steam Engine  
-    b) Electric Vehicles  
-    c) Microwave
+19. Which Hungarian-American physicist and engineer conceived the stored-program computer architecture still used in modern computers?  
+   a) John von Neumann  
+   b) Charles Babbage  
+   c) Herman Hollerith
 
-19. Robert Noyce, co‑founder of Intel and Fairchild Semiconductors, invented the first X—central to all modern electronics. What is X?  
-    a) Transistor  
-    b) Diode  
-    c) IC Chip (Integrated Circuit)
-
-20. Recently released Google's Willow, Amazon's Majorana, and IBM Mumbai are all types of what cutting‑edge devices?  
-    a) Quantum processors  
-    b) Superconductors  
-    c) GPUs 
+20. Who invented the safety razor with disposable blades in the early 1900s?  
+   a) Isaac Singer  
+   b) King C. Gillette  
+   c) Elias Howe

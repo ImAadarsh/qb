@@ -275,127 +275,127 @@
    b) Mount Everest  
    c) Mauna Kea
 
-56. Antimony, derived from the Latin 'stibium', is an element used in flame retardants and semiconductors. Which element is this?  
-   a) Arsenic  
-   b) Antimony  
-   c) Tellurium
+56. Which space telescope, launched in December 2021, observes the universe primarily in infrared light from the Sun-Earth L2 point?  
+   a) Hubble Space Telescope  
+   b) James Webb Space Telescope  
+   c) Chandra X-ray Observatory
 
-57. Halley's Comet is one of the most famous comets, visible from Earth once every 76 years. What is the name of this periodic comet?  
-   a) Halley's Comet  
-   b) Comet Shoemaker-Levy 9  
-   c) Hale-Bopp
+57. What is the name of the supermassive black hole at the center of our Milky Way galaxy, imaged by the Event Horizon Telescope in 2022?  
+   a) Sagittarius A*  
+   b) M87*  
+   c) Cygnus X-1
 
-58. The triple point is a specific temperature and pressure at which water, ice, and steam coexist in equilibrium. What is the term for this unique state?  
-   a) Sublimation Point  
-   b) Condensation Point  
-   c) Triple Point
+58. Which type of blood cells are primarily responsible for fighting infections and defending the body against pathogens?  
+   a) Erythrocytes (red blood cells)  
+   b) Platelets  
+   c) Leukocytes (white blood cells)
 
-59. Willard F. Libby developed the carbon-14 dating technique, which revolutionized archaeology by allowing the dating of organic materials. Who developed this technique?  
-   a) Willard F. Libby  
-   b) Marie Curie  
-   c) Albert Einstein
+59. What is the hardest substance in the human body, forming the outer protective layer of teeth?  
+   a) Dentin  
+   b) Tooth enamel  
+   c) Femur bone
 
-60. Auroras occur in the thermosphere, a layer of the atmosphere where charged particles from the solar wind interact with atmospheric gases. What is the name of this atmospheric layer?  
-   a) Troposphere  
-   b) Stratosphere  
-   c) Thermosphere
+60. Which planet in our solar system rotates on its side with an axial tilt of about 98 degrees?  
+   a) Uranus  
+   b) Neptune  
+   c) Venus
 
-61. Google has been at the forefront of quantum computing, launching processors like 'Willow' to advance quantum technology. Which organization launched this quantum processor?  
-   a) Google  
-   b) Amazon  
-   c) Meta
+61. What is the name of the geological boundary layer rich in iridium that marks the asteroid impact linked to the extinction of non-avian dinosaurs?  
+   a) Cambrian explosion  
+   b) Holocene boundary  
+   c) K-Pg (Cretaceous-Paleogene) boundary
 
-62. Echolocation is a biological sonar system used by animals like bats and dolphins to navigate and locate objects in their environment. What is the term for this process?  
-   a) Echolocation  
-   b) Sonar  
-   c) Radar
+62. Which vitamin is synthesized by human skin when exposed to ultraviolet B (UVB) sunlight?  
+   a) Vitamin C  
+   b) Vitamin D  
+   c) Vitamin K
 
-63. The discovery of the "hole" in the ozone layer was a pivotal moment in environmental science, highlighting the impact of human activities on the atmosphere. Who discovered this phenomenon?  
-   a) Joseph Charles Farman  
-   b) James Lovelock  
-   c) Paul Crutzen
+63. What instrument is used to measure atmospheric pressure and help forecast weather changes?  
+   a) Barometer  
+   b) Anemometer  
+   c) Hygrometer
 
-64. Argon was the first noble gas to be discovered, isolated from air in 1894. What is the name of this noble gas?  
-   a) Helium  
-   b) Argon  
+64. Which deep-sea region is the deepest known point in Earth's oceans, reaching nearly 11,000 meters below sea level?  
+   a) Tonga Trench  
+   b) Puerto Rico Trench  
+   c) Challenger Deep (Mariana Trench)
+
+65. What phenomenon occurs when a star's core collapses at the end of its life, resulting in a massive luminous explosion?  
+   a) Solar flare  
+   b) Supernova  
+   c) Aurora borealis
+
+66. Which protein in hair, nails, and the outer layer of skin provides structural strength and waterproofing?  
+   a) Keratin  
+   b) Collagen  
+   c) Elastin
+
+67. What is the name of the scale used by geologists to rank the relative scratch resistance of minerals from 1 (talc) to 10 (diamond)?  
+   a) Richter scale  
+   b) Beaufort scale  
+   c) Mohs scale
+
+68. Which gas is primarily responsible for the greenhouse effect's human-driven warming when released from burning fossil fuels?  
+   a) Argon  
+   b) Carbon dioxide  
    c) Neon
 
-65. Malaria has been a major global health challenge for centuries. Which disease saw significant advancements in vaccine development in recent years?  
-   a) COVID-19  
-   b) Malaria  
-   c) Tuberculosis
+69. What is the name of the region beyond Neptune's orbit populated by icy bodies, including Pluto?  
+   a) Kuiper Belt  
+   b) Asteroid Belt  
+   c) Van Allen Belt
 
-66. Semiconductors are materials that can conduct electricity but not as well as metals, playing a crucial role in modern electronics. What is the term for these materials?  
-   a) Conductors  
-   b) Insulators  
-   c) Semiconductors
+70. Which organ in the human body produces bile to help emulsify and digest fats?  
+   a) Pancreas  
+   b) Spleen  
+   c) Liver
 
-67. Wilhelm Conrad Röntgen discovered X-rays in 1895, revolutionizing medical imaging. Who is credited with this discovery?  
-   a) Wilhelm Conrad Röntgen  
-   b) Marie Curie  
-   c) Albert Einstein
+71. What type of cloud is tall, dense, and associated with thunderstorms, heavy rain, and lightning?  
+   a) Cirrus  
+   b) Cumulonimbus  
+   c) Stratus
 
-68. The Great Barrier Reef is the largest living structure on Earth, spanning over 2,300 kilometers off the coast of Australia. What is the name of this ecosystem?  
-   a) The Great Barrier Reef  
-   b) The Amazon Rainforest  
-   c) The Grand Canyon
+72. Which subatomic particle carries a negative electric charge and orbits the atomic nucleus?  
+   a) Electron  
+   b) Proton  
+   c) Neutron
 
-69. The top quark is the heaviest known quark, discovered in 1995 at Fermilab. Which type of quark is the heaviest?  
-   a) Top Quark  
-   b) Bottom Quark  
-   c) Charm Quark
+73. What is the name of the NASA spacecraft that intentionally collided with the asteroid Dimorphos in 2022 to test planetary defense?  
+   a) OSIRIS-REx  
+   b) Juno  
+   c) DART
 
-70. Phagocytosis is the process by which cells engulf and digest solid particles, playing a key role in immune defense. What is the term for this process?  
-   a) Phagocytosis  
-   b) Pinocytosis  
-   c) Endocytosis
+74. Which gas gives Uranus and Neptune their distinctive blue color by absorbing red light?  
+   a) Hydrogen sulfide  
+   b) Methane  
+   c) Ammonia
 
-71. Reusable rockets have significantly reduced the cost of space travel by allowing multiple launches from the same vehicle. What technology has made space travel cheaper?  
-   a) Reusable Rockets  
-   b) Solar Sails  
-   c) Nuclear Propulsion
+75. What is the medical term for high blood pressure?  
+   a) Hypertension  
+   b) Hypotension  
+   c) Anemia
 
-72. Albert Einstein developed the theory of general relativity, which fundamentally changed our understanding of gravity and space-time. Who developed this theory?  
-   a) Galileo Galilei  
-   b) Albert Einstein  
-   c) Isaac Newton
+76. Which type of electromagnetic radiation is used by night-vision thermal cameras to detect heat emitted by objects?  
+   a) Ultraviolet  
+   b) X-rays  
+   c) Infrared
 
-73. Drag is the force that opposes the motion of an object through a fluid, such as air or water. What is the term for this force?  
-   a) Friction  
-   b) Drag  
-   c) Gravity
+77. What is the name of the process by which coral reefs lose their vibrant colors due to expelling symbiotic algae under stress?  
+   a) Eutrophication  
+   b) Coral bleaching  
+   c) Ocean acidification
 
-74. NASA's Perseverance rover was sent to Mars to search for signs of past life and study the planet's geology. What is the name of this rover?  
-   a) Curiosity  
-   b) Perseverance  
-   c) Opportunity
+78. Which muscle separates the chest cavity from the abdominal cavity and plays the main role in breathing?  
+   a) Diaphragm  
+   b) Trapezius  
+   c) Sternocleidomastoid
 
-75. Elastic potential energy is stored in a stretched or compressed spring, which can be released as kinetic energy when the spring returns to its original shape. What type of energy is this?  
-   a) Kinetic Energy  
-   b) Potential Energy  
-   c) Elastic Potential Energy
+79. What is the study of fungi called?  
+   a) Entomology  
+   b) Botany  
+   c) Mycology
 
-76. Covalent bonds are formed when atoms share electrons, a common type of chemical bond found in molecules. What is the term for this type of bond?  
-   a) Ionic Bond  
-   b) Covalent Bond  
-   c) Hydrogen Bond
-
-77. Transpiration is the process by which water moves from the ground to the atmosphere through plants, playing a crucial role in the water cycle. What is the term for this process?  
-   a) Respiration  
-   b) Photosynthesis  
-   c) Transpiration
-
-78. Tungsten is used in light bulb filaments due to its high melting point and conductivity. Which element is used in these filaments?  
-   a) Silicon  
-   b) Tungsten  
-   c) Platinum
-
-79. The Tesla is the SI unit of magnetic field strength, named after Nikola Tesla, a pioneer in electrical engineering. What is the SI unit of magnetic field strength?  
-   a) Ampere  
-   b) Tesla  
-   c) Ohm
-
-80. Nuclear fusion is the process by which atomic nuclei combine to form a heavier nucleus, releasing a significant amount of energy in the process. What is the term for this process?  
-   a) Nuclear Fission  
-   b) Nuclear Fusion  
-   c) Radioactive Decay
+80. Which phenomenon causes moving air and ocean currents to deflect to the right in the Northern Hemisphere due to Earth's rotation?  
+   a) Doppler effect  
+   b) Coriolis effect  
+   c) Venturi effect

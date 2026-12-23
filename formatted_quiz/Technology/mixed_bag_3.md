@@ -75,129 +75,128 @@
     b) ITA Software  
     c) Travelocity
 
-16. What is the third expansion set of the MMORPG World of Warcraft called?  
-    a) Wrath of the Lich King  
-    b) Cataclysm  
-    c) Mists of Pandaria
 
-17. Which pioneering cyber‑giant decided to use Firefox as the default browser for nearly 400,000 employees?  
-    a) Google  
-    b) IBM  
-    c) Microsoft
+16. Which operating system kernel does Android use at its core?  
+   a) Windows NT  
+   b) Linux  
+   c) Solaris
 
-18. What was Google's Android 3.0 OS codename at the time?  
-    a) Honeycomb  
-    b) Gingerbread  
-    c) Ice Cream Sandwich
+17. What does URL stand for in web addresses?  
+   a) Universal Reference Link  
+   b) Unified Routing Layer  
+   c) Uniform Resource Locator
 
-19. Suites like SunSpider, Celtic Kane's JSBenchmark and Futuremark Peacekeeper are used to test what?  
-    a) Graphics‑card performance  
-    b) Speed of browsers  
-    c) CPU processing power
+18. Which company developed TypeScript, adding optional static typing to JavaScript?  
+   a) Microsoft  
+   b) Google  
+   c) Meta
 
-20. Which popular P2P engine was founded by Mark Gorton?  
-    a) BitTorrent  
-    b) LimeWire  
-    c) Napster
+19. In digital photography, what does a RAW image file contain?  
+   a) A compressed JPEG thumbnail  
+   b) Minimally processed data straight from the camera sensor  
+   c) Vector outlines of objects
 
-21. Which actor is behind HitRecord.org, letting artists collaborate on films and share profits?  
-    a) Leonardo DiCaprio  
-    b) Joseph Gordon‑Levitt  
-    c) James Franco
+20. Which 1993 web browser popularized displaying images inline with text on web pages?  
+   a) Lynx  
+   b) Opera  
+   c) Mosaic
 
-22. To which domain name did ICANN give conditional approval?  
-    a) .web  
-    b) .xxx  
-    c) .shop
+21. Which cryptographic protocol replaced SSL for securing internet communications?  
+   a) TLS  
+   b) WEP  
+   c) PPTP
 
-23. After the N8, Nokia planned to replace Symbian OS with which system on smartphones?  
-    a) Windows Phone  
-    b) MeeGo  
-    c) Android
+22. Which organization originally sponsored the development of the Rust programming language?  
+   a) IBM  
+   b) Mozilla  
+   c) Red Hat
 
-24. "Etherlink", released by 3Com, was the first what?  
-    a) Modem  
-    b) Ethernet card  
-    c) Router
+23. What does CPU stand for in computer architecture?  
+   a) Core Program Utility  
+   b) Control Panel Unit  
+   c) Central Processing Unit
 
-25. Expand PowerPC.  
-    a) Performance‑Optimized With Enhanced RISC — Performance Computing  
-    b) Power Performance Computing  
-    c) Processing‑Optimized With Enhanced RISC — Personal Computing
+24. Which 1982 home computer holds the Guinness World Record as the best-selling single computer model of all time?  
+   a) Commodore 64  
+   b) ZX Spectrum  
+   c) Atari 800
 
-26. Which company was named after a creek running behind a co‑founder's Los Altos home?  
-    a) Apple  
-    b) Adobe  
-    c) Oracle
+25. In web development, what does DOM stand for?  
+   a) Digital Output Module  
+   b) Document Object Model  
+   c) Data Object Mapping
 
-27. How many terabytes are there in a zettabyte?  
-    a) One million  
-    b) One billion  
-    c) One trillion
+26. Which high-speed hardware interface, co-developed by Intel and Apple, shares the USB-C connector?  
+   a) FireWire 400  
+   b) eSATA  
+   c) Thunderbolt
 
-28. In FarmVille, what crops are initially grown on the two fully grown plots?  
-    a) Corn and Wheat  
-    b) Eggplant and Strawberries  
-    c) Pumpkins and Sunflowers
+27. What is the name of the open-source container orchestration system originally designed at Google?  
+   a) Kubernetes  
+   b) Terraform  
+   c) Jenkins
 
-29. Whose tagline is "quietly brilliant"?  
-    a) Apple  
-    b) HTC  
-    c) Samsung
+28. Which company acquired the professional networking site LinkedIn for $26.2 billion in 2016?  
+   a) Salesforce  
+   b) Microsoft  
+   c) Oracle
 
-30. Which game is recognised by Guinness World Records as the world's most popular free MMORPG?  
-    a) World of Warcraft  
-    b) RuneScape  
-    c) League of Legends
+29. What does OLED stand for in modern smartphone and television displays?  
+   a) Optical Lens Emitting Display  
+   b) Output Light Energy Device  
+   c) Organic Light-Emitting Diode
 
-31. "You don't get to 500 million friends without making a few enemies" was the tagline for what?  
-    a) A new social‑media platform  
-    b) The Social Network (film)  
-    c) A privacy documentary
+30. Which 1976 Apple computer was hand-built by Steve Wozniak and sold as a bare circuit board?  
+   a) Apple I  
+   b) Macintosh 128K  
+   c) PowerBook 100
 
-32. If Honda has ASIMO, what humanoid robot does Hitachi have?  
-    a) QRIO  
-    b) EMIEW  
-    c) NAO
+31. In cryptography, what is a hash function designed to do?  
+   a) Compress video streams losslessly  
+   b) Map arbitrary-size input data to a fixed-size output  
+   c) Assign IPv6 addresses
 
-33. Microsoft's Project Natal motion‑control system for Xbox 360 was renamed what?  
-    a) Xbox Motion  
-    b) Kinect  
-    c) HoloLens
+32. Which company launched the original PlayStation console in Japan in 1994?  
+   a) Sega  
+   b) Nintendo  
+   c) Sony
 
-34. Expand CFML.  
-    a) Computer Forms Markup Language  
-    b) ColdFusion Markup Language  
-    c) Cross‑platform Media Language
+33. What does IoT stand for in connected hardware systems?  
+   a) Internet of Things  
+   b) Interface of Terminals  
+   c) Integrated Optical Technology
 
-35. A record tweets‑per‑second burst on Twitter occurred due to which sporting event?  
-    a) Football World Cup final  
-    b) LA Lakers retaining the NBA crown  
-    c) Super Bowl
+34. Which open-source web server and reverse proxy was created by Igor Sysoev in 2004?  
+   a) Lighttpd  
+   b) Nginx  
+   c) Caddy
 
-36. Which game‑maker was producing a video game based on Michael Jackson's life?  
-    a) Activision  
-    b) Ubisoft  
-    c) Electronic Arts
+35. What is the name of the observation that the number of transistors on a microchip doubles roughly every two years?  
+   a) Amdahl's Law  
+   b) Metcalfe's Law  
+   c) Moore's Law
 
-37. Microsoft's new OS for rugged handhelds used by package handlers was called what?  
-    a) Windows CE  
-    b) Windows Embedded Handheld  
-    c) Windows Mobile
+36. Which peer-to-peer file-sharing service disrupted the music industry in 1999 before shutting down in 2001?  
+   a) Napster  
+   b) Spotify  
+   c) iTunes
 
-38. Which two Japanese majors agreed to merge their mobile‑phone divisions to become the #1 provider of phones in Japan?  
-    a) Sony and Panasonic  
-    b) Toshiba and Fujitsu  
-    c) NEC and Sharp
+37. What does GUI stand for in operating system design?  
+   a) General Utility Interface  
+   b) Graphical User Interface  
+   c) Global User Index
 
-39. The acronym PNATTMBTC ("Pay No Attention To The Man Behind The Curtain") refers to which classic film?  
-    a) Citizen Kane  
-    b) The Wizard of Oz  
-    c) Casablanca
+38. Which software company developed the Kotlin programming language, widely used for Android apps?  
+   a) Atlassian  
+   b) HashiCorp  
+   c) JetBrains
 
-40. Which IBM supercomputer was scheduled to face human contestants on Jeopardy!?  
-    a) Deep Blue  
-    b) IBM Watson  
-    c) Blue Gene
+39. In networking, what does MAC stand for in MAC address?  
+   a) Media Access Control  
+   b) Machine Allocation Code  
+   c) Memory Address Cache
 
- 
+40. Which 2010 tablet device by Apple popularized multi-touch slate computing?  
+   a) Surface RT  
+   b) iPad  
+   c) Nexus 7

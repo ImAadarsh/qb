@@ -15,28 +15,29 @@
 13. b) 2009 – It allowed free cross‑platform messaging over the internet
 14. a) First country to launch nationwide 5G networks
 15. a) Tim Berners‑Lee – 1993
-16. a) It was the first smartphone with touchscreen capabilities
-17. a) 1994 – Short‑range wireless data exchange between devices
-18. b) Archie
-19. c) Skype Technologies (later acquired by Microsoft)
-20. b) Wireless local‑area networking (WLAN)
-21. a) Ray Tomlinson – 1971
-22. a) Nokia 9000 Communicator
-23. a) Apple
-24. a) It enabled faster mobile internet speeds
-25. a) Tim Berners‑Lee – WorldWideWeb
-26. a) Facebook
-27. a) Samsung
-28. a) To connect devices for smart‑home automation
-29. c) Magellan Systems Corporation
-30. a) GLONASS
-31. a) Hughes Network Systems
-32. a) It enabled faster data transmission over long distances
-33. c) VocalTec
-34. a) Enhanced portrait‑mode photography
-35. a) Apple
-36. a) To provide faster mobile internet speeds
-37. a) Palmer Luckey
-38. a) ICQ
-39. a) Vivo
-40. a) It enabled faster processing of complex data 
+
+16. b) Bluetooth
+17. a) Wi-Fi Alliance
+18. c) DNS
+19. a) Total internal reflection
+20. a) WebRTC
+21. b) Rich Communication Services
+22. c) Starlink
+23. a) 10 Mbps
+24. b) Ray Tomlinson
+25. c) 6 GHz
+26. a) Voice over Long-Term Evolution
+27. b) TAT-8
+28. c) eSIM
+29. a) XMPP
+30. b) Amplitude Modulation
+31. c) ICANN
+32. a) Encrypting web traffic using TLS
+33. b) ARPANET
+34. c) 443
+35. a) NFC
+36. b) Quality of Service
+37. c) HEVC
+38. a) Directional antenna
+39. b) UPI
+40. c) LoRaWAN

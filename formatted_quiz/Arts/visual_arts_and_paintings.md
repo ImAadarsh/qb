@@ -125,127 +125,127 @@
     b) Madhubani  
     c) Pahari
 
-26. Vincent van Gogh was not always an artist—which occupation preceded his art career?  
-    a) Teacher  
-    b) Preacher  
-    c) Doctor
+26. Who painted 'The Scream' (1893), an iconic Expressionist work depicting an agonized figure against a blood-red sky?  
+   a) Egon Schiele  
+   b) Edvard Munch  
+   c) Gustav Klimt
 
-27. Mughal paintings are especially known for what primary trait?  
-    a) Use of vibrant colour  
-    b) Depiction of court life  
-    c) Intricate brushwork
+27. Which Dutch Golden Age master painted 'Girl with a Pearl Earring' (c. 1665), often called the 'Mona Lisa of the North'?  
+   a) Frans Hals  
+   b) Jan Steen  
+   c) Johannes Vermeer
 
-28. Who painted "Girl with a Pearl Earring"?  
-    a) Rembrandt  
-    b) Johannes Vermeer  
-    c) Leonardo da Vinci
+28. 'The Kiss' (1907-1908), celebrated for its shimmering gold leaf patterns, is the best-known work of which Austrian Symbolist painter?  
+   a) Gustav Klimt  
+   b) Oskar Kokoschka  
+   c) Wassily Kandinsky
 
-29. Which art movement aimed to depict the world as it is—eschewing romanticism?  
-    a) Dadaism  
-    b) Realism  
-    c) Surrealism
+29. Which Indian modernist painter, known for bold colours, horses, and his 'Mother Teresa' series, was a founding member of the Progressive Artists' Group?  
+   a) F.N. Souza  
+   b) M.F. Husain  
+   c) S.H. Raza
 
-30. What is the primary subject of "The Starry Night"?  
-    a) Van Gogh's self‑portrait  
-    b) Landscape and scenery  
-    c) His family
+30. Which tribal painting tradition of Maharashtra uses simple white geometric shapes (circles, triangles, squares) painted with rice paste on mud walls?  
+   a) Gond painting  
+   b) Pithora painting  
+   c) Warli painting
 
-31. Which style was pioneered by Jackson Pollock?  
-    a) Abstract Expressionism  
-    b) Cubism  
-    c) Surrealism
+31. 'The Great Wave off Kanagawa', one of the most reproduced woodblock prints in the world, was created by which Japanese ukiyo-e artist?  
+   a) Katsushika Hokusai  
+   b) Utagawa Hiroshige  
+   c) Kitagawa Utamaro
 
-32. How did Diego Rivera highlight Mexican values in his art?  
-    a) By painting war scenes  
-    b) By painting daily life  
-    c) By painting portraits
+32. Which American artist pioneered 'drip painting' in Abstract Expressionism, creating large-scale works like 'No. 5, 1948'?  
+   a) Mark Rothko  
+   b) Jackson Pollock  
+   c) Willem de Kooning
 
-33. Which Indian painting form is traditionally done on cloth?  
-    a) Tanjore  
-    b) Warli  
-    c) Phad
+33. Who painted 'American Gothic' (1930), showing a farmer holding a pitchfork beside a woman in front of a white house?  
+   a) Edward Hopper  
+   b) Norman Rockwell  
+   c) Grant Wood
 
-34. Which movement is best known for its focus on motion and movement?  
-    a) Futurism  
-    b) Cubism  
-    c) Dadaism
+34. Which Indian artist's work is famous for the geometric 'Bindu' motif, symbolizing the point of creation and cosmic energy?  
+   a) S.H. Raza  
+   b) Tyeb Mehta  
+   c) Akbar Padamsee
 
-35. "The Scream" by Edvard Munch belongs to which style?  
-    a) Surrealism  
-    b) Expressionism  
-    c) Cubism
+35. 'Nighthawks' (1942), depicting four people in a downtown diner late at night, was painted by which American Realist?  
+   a) Andrew Wyeth  
+   b) Edward Hopper  
+   c) Georgia O'Keeffe
 
-36. Which country is considered the birthplace of Impressionism?  
-    a) Italy  
-    b) France  
-    c) Spain
+36. Which Spanish Baroque master painted 'Las Meninas' (1656), a complex group portrait of the Spanish royal court?  
+   a) Bartolome Esteban Murillo  
+   b) El Greco  
+   c) Diego Velazquez
 
-37. Leonardo da Vinci produced few attributed paintings—why?  
-    a) He always signed "Anonymous"  
-    b) He often abandoned projects mid‑way  
-    c) He couldn't paint at all
+37. Which traditional scroll-painting art of Odisha and West Bengal is known for mythological narratives painted on cloth?  
+   a) Pattachitra  
+   b) Pichwai  
+   c) Thangka
 
-38. Which technique allows appreciation of Indian miniature paintings?  
-    a) Fresco  
-    b) Tempera  
-    c) Oil
+38. Who created the 1917 Dadaist readymade sculpture 'Fountain', a porcelain urinal signed 'R. Mutt'?  
+   a) Man Ray  
+   b) Marcel Duchamp  
+   c) Jean Arp
 
-39. Which Indian folk art uses geometric patterns and shapes?  
-    a) Warli  
-    b) Madhubani  
-    c) Kerala Mural
+39. Which French Post-Impressionist artist painted 'The Card Players' and numerous views of Mont Sainte-Victoire?  
+   a) Paul Gauguin  
+   b) Henri de Toulouse-Lautrec  
+   c) Paul Cezanne
 
-40. What connects Andy Warhol and Roy Lichtenstein?  
-    a) They inspired one another  
-    b) They pioneered Pop Art  
-    c) They hated each other
+40. Which Indian modernist artist, inspired by Bengali folk patuas, painted stylized figures with bold sweeping lines in works like 'Three Pujarins'?  
+   a) Jamini Roy  
+   b) Nandalal Bose  
+   c) Ramkinkar Baij
 
-41. Known for symbolic use of colour and simplified forms, which artist painted "The Kiss," an Art‑Nouveau masterpiece?  
-    a) Edvard Munch  
-    b) Gustav Klimt  
-    c) Egon Schiele
+41. 'The Treachery of Images' (1929), featuring a pipe with the caption 'Ceci n'est pas une pipe', was painted by which Belgian Surrealist?  
+   a) Paul Delvaux  
+   b) Rene Magritte  
+   c) Joan Miro
 
-42. The Hudson River School focused on which scenery type, capturing American grandeur?  
-    a) Cityscapes  
-    b) Landscapes  
-    c) Portraits
+42. Which 19th-century French artist painted 'Liberty Leading the People' (1830), commemorating the July Revolution?  
+   a) Theodore Gericault  
+   b) Jacques-Louis David  
+   c) Eugene Delacroix
 
-43. Bengal School artists Jamini Roy and Zainul Abedin are known for depicting what?  
-    a) Vincent van Gogh  
-    b) Chughtai and Abanindranath  
-    c) Jamini Roy and Zainul Abedin
+43. Which American artist is renowned for her large-scale paintings of desert flowers, New Mexico landscapes, and animal skulls?  
+   a) Georgia O'Keeffe  
+   b) Mary Cassatt  
+   c) Helen Frankenthaler
 
-44. Which ancient painting style is associated with geometric shapes and patterns?  
-    a) Egyptian style  
-    b) Roman style  
-    c) Greek style
+44. The 'Phad' scroll paintings, depicting the folk epics of Pabuji and Devnarayan on long cloth, originate from which Indian state?  
+   a) Gujarat  
+   b) Rajasthan  
+   c) Bihar
 
-45. Dadaism rejected logic and embraced nonsense—which artist epitomised the movement?  
-    a) Marcel Duchamp  
-    b) Monet  
-    c) Raphael
+45. Which Italian Baroque painter is celebrated for dramatic tenebrism (strong contrast of light and shadow) in 'The Calling of Saint Matthew'?  
+   a) Titian  
+   b) Tintoretto  
+   c) Caravaggio
 
-46. Which artist was an Impressionist master?  
-    a) Leonardo da Vinci  
-    b) Monet  
-    c) Michelangelo
+46. Which French Impressionist artist is famous for his paintings and sculptures of ballet dancers, such as 'The Ballet Class'?  
+   a) Edgar Degas  
+   b) Pierre-Auguste Renoir  
+   c) Camille Pissarro
 
-47. The style employing bold colours to represent subjects was pioneered by whom?  
-    a) Raphael  
-    b) Da Vinci  
-    c) Matisse
+47. Which ancient cave complex in Maharashtra is famous for its Buddhist mural paintings, including the 'Padmapani' Bodhisattva?  
+   a) Kanheri Caves  
+   b) Ajanta Caves  
+   c) Karla Caves
 
-48. Francisco Goya's "Saturn Devouring His Son" is associated with which painting style?  
-    a) Gothic  
-    b) Romanticism  
-    c) Black painting
+48. Which contemporary British street artist is known for stenciled political works like 'Girl with Balloon' and 'Devolved Parliament'?  
+   a) Shepard Fairey  
+   b) Keith Haring  
+   c) Banksy
 
-49. Ancient Byzantine art is best known for which medium?  
-    a) Mosaics  
-    b) Fresco  
-    c) Miniatures
+49. 'The Garden of Earthly Delights', a fantastical triptych packed with surreal imagery, was painted by which Early Netherlandish master?  
+   a) Hieronymus Bosch  
+   b) Pieter Bruegel the Elder  
+   c) Albrecht Durer
 
-50. Surrealist René Magritte is best known for what?  
-    a) Still‑life  
-    b) Portraits  
-    c) Images challenging viewers' perception of reality 
+50. Which South Indian painting tradition from Tamil Nadu is characterized by rich colours, surface relief work, and 22-karat gold foil?  
+   a) Mysore painting  
+   b) Tanjore painting  
+   c) Kalamkari

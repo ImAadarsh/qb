@@ -125,127 +125,127 @@
     b) 97  
     c) 99
 
-26. What is the least common multiple (LCM) of 12 and 18?  
-    a) 36  
-    b) 6  
-    c) 72
+26. What is the sum of the interior angles of a regular octagon?  
+   a) $900^\circ$  
+   b) $1080^\circ$  
+   c) $1260^\circ$
 
-27. What is the greatest common divisor (GCD) of 48 and 60?  
-    a) 12  
-    b) 6  
-    c) 24
+27. A clock reads 3:15. What is the acute angle between the hour hand and the minute hand?  
+   a) $7.5^\circ$  
+   b) $0^\circ$  
+   c) $15^\circ$
 
-28. In how many ways can 5 different books be arranged on a shelf?  
-    a) 60  
-    b) 120  
-    c) 20
+28. How many trailing zeros does $25!$ ($25$ factorial) have?  
+   a) 5  
+   b) 7  
+   c) 6
 
-29. What is the area of a triangle with sides of length 5, 12, and 13?  
-    a) 30 square units  
-    b) 60 square units  
-    c) 26 square units
+29. If $x + \frac{1}{x} = 5$, what is the value of $x^2 + \frac{1}{x^2}$?  
+   a) 25  
+   b) 23  
+   c) 27
 
-30. What is the equation of a line that passes through the points (2, 3) and (4, 7)?  
-    a) y = 2x - 1  
-    b) y = 2x - 2  
-    c) y = 2x + 3
+30. A snail is at the bottom of a 30-meter well. Each day it climbs 3 meters, and each night it slips down 2 meters. On which day does it reach the top?  
+   a) Day 28  
+   b) Day 29  
+   c) Day 30
 
-31. If sin θ = 3/5, what is cos θ?  
-    a) 4/5  
-    b) 5/3  
-    c) 3/4
+31. What is the units digit of $7^{2027}$?  
+   a) 1  
+   b) 9  
+   c) 3
 
-32. What is the value of log₂ (32)?  
-    a) 4  
-    b) 5  
-    c) 6
+32. A train 150 meters long passes a pole in 10 seconds. What is its speed in km/h?  
+   a) 45 km/h  
+   b) 54 km/h  
+   c) 60 km/h
 
-33. How many distinct ways can the letters of the word "MISSISSIPPI" be arranged?  
-    a) 11!  
-    b) 11!/4!4!2!  
-    c) 11!/4!
+33. In a group of 40 students, 25 like math, 20 like physics, and 10 like both. How many like neither?  
+   a) 5  
+   b) 10  
+   c) 15
 
-34. If a fair coin is flipped 3 times, what is the probability of getting exactly 2 heads?  
-    a) 1/8  
-    b) 3/8  
-    c) 1/4
+34. What is the smallest positive integer that leaves a remainder of 1 when divided by 2, 3, 4, 5, and 6?  
+   a) 31  
+   b) 121  
+   c) 61
 
-35. What is the slope of a line perpendicular to the line with the equation y = 2x + 1?  
-    a) -1/2  
-    b) 2  
-    c) 1/2
+35. If 5 machines take 5 minutes to make 5 widgets, how long would 100 machines take to make 100 widgets?  
+   a) 100 minutes  
+   b) 5 minutes  
+   c) 20 minutes
 
-36. A rectangular garden has a perimeter of 30 m and an area of 56 m². What are the dimensions of the garden?  
-    a) 7 m × 8 m  
-    b) 5 m × 10 m  
-    c) 4 m × 11 m
+36. What is the area of a triangle with side lengths 13, 14, and 15?  
+   a) 84  
+   b) 78  
+   c) 91
 
-37. If 2^x = 8, what is the value of x?  
-    a) 1.5  
-    b) 3  
-    c) 6
+37. A bat and a ball cost \$1.10 in total. The bat costs \$1.00 more than the ball. How much does the ball cost?  
+   a) \$0.10  
+   b) \$0.05  
+   c) \$0.15
 
-38. What is the 10th term of the arithmetic sequence: 3, 7, 11, 15, …?  
-    a) 39  
-    b) 43  
-    c) 47
+38. How many diagonals does a regular decagon (10-sided polygon) have?  
+   a) 30  
+   b) 40  
+   c) 35
 
-39. If a quadrilateral has diagonals that bisect each other, it must be a:  
-    a) Rhombus  
-    b) Parallelogram  
-    c) Rectangle
+39. What is the sum of the infinite geometric series $1 + \frac{1}{3} + \frac{1}{9} + \frac{1}{27} + \dots$?  
+   a) $3/2$  
+   b) $2$  
+   c) $4/3$
 
-40. What is the distance between the points (3, 4) and (6, 8)?  
-    a) 5  
-    b) 7  
-    c) 4
+40. A lily pad doubles in size every day. If it takes 48 days to cover the entire lake, how many days does it take to cover half the lake?  
+   a) 24 days  
+   b) 47 days  
+   c) 46 days
 
-41. What is the value of 7! (7 factorial)?  
-    a) 5040  
-    b) 720  
-    c) 2520
+41. What is the remainder when $2^{100}$ is divided by 3?  
+   a) 0  
+   b) 2  
+   c) 1
 
-42. In a right-angled triangle, if one angle is 30°, what is the other acute angle?  
-    a) 60°  
-    b) 45°  
-    c) 30°
+42. Three consecutive integers sum to 72. What is the largest of the three integers?  
+   a) 25  
+   b) 24  
+   c) 26
 
-43. What is the solution to the inequality 2x - 5 > 3?  
-    a) x > 4  
-    b) x > 3  
-    c) x > 2
+43. A cube is painted red on all faces and then cut into 27 smaller identical cubes. How many small cubes have exactly two faces painted red?  
+   a) 8  
+   b) 12  
+   c) 6
 
-44. If a circle has a circumference of 20π units, what is its radius?  
-    a) 10 units  
-    b) 20 units  
-    c) 5 units
+44. If $\log_2(x) + \log_2(x - 2) = 3$, what is $x$?  
+   a) 4  
+   b) 2  
+   c) 6
 
-45. What is the value of √(16 + 9)?  
-    a) 5  
-    b) √25  
-    c) 7
+45. Two trains 120 km apart travel toward each other at 40 km/h and 20 km/h. A fly flies back and forth between them at 60 km/h until they collide. What total distance does the fly travel?  
+   a) 60 km  
+   b) 90 km  
+   c) 120 km
 
-46. How many different 4-digit numbers can be formed using the digits 1, 2, 3, 4, 5 without repetition?  
-    a) 120  
-    b) 24  
-    c) 96
+46. What is the value of $\sqrt{6 + \sqrt{6 + \sqrt{6 + \dots}}}$?  
+   a) 3  
+   b) 2  
+   c) 4
 
-47. If the ratio of boys to girls in a class is 3:5 and there are 24 boys, how many students are in the class?  
-    a) 64  
-    b) 40  
-    c) 56
+47. How many positive divisors does 72 have?  
+   a) 10  
+   b) 12  
+   c) 14
 
-48. What is the solution to the equation |x - 3| = 5?  
-    a) x = -2 or x = 8  
-    b) x = 2 or x = 8  
-    c) x = -2 or x = -8
+48. A rectangular garden is twice as long as it is wide. If its area is 128 square meters, what is its perimeter?  
+   a) 48 meters  
+   b) 32 meters  
+   c) 64 meters
 
-49. If the sides of a square are increased by 20%, by what percentage does the area increase?  
-    a) 20%  
-    b) 40%  
-    c) 44%
+49. What is the missing number in the sequence: 2, 3, 5, 8, 13, 21, \_\_?  
+   a) 32  
+   b) 35  
+   c) 34
 
-50. A regular hexagon with sides of length 4 cm has what perimeter?  
-    a) 24 cm  
-    b) 12 cm  
-    c) 16 cm 
+50. If you flip a fair coin 3 times, what is the probability of getting at least two heads?  
+   a) $1/2$  
+   b) $3/8$  
+   c) $5/8$

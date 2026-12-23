@@ -125,127 +125,128 @@
     b) Razorpay  
     c) Perfios
 
-26. Which Indian company is renowned for its cybersecurity solutions and services?  
-    a) Infosys  
-    b) TCS  
-    c) Wipro
 
-27. Which Indian startup is using AI and computer vision to improve road safety and traffic management?  
-    a) Bosch India  
-    b) Intel India  
-    c) Staqu Technologies
+26. Which Indian-born computer architect co-invented the USB standard while working at Intel in the 1990s?  
+   a) Vinod Dham  
+   b) Ajay Bhatt  
+   c) Pradeep Sindhu
 
-28. Which Indian company is investing in sustainable packaging solutions to reduce plastic waste?  
-    a) Reliance Industries  
-    b) ITC Limited  
-    c) Tata Chemicals
+27. Who co-founded Infosys in 1981 in Pune alongside six other engineers?  
+   a) Azim Premji  
+   b) Shiv Nadar  
+   c) N. R. Narayana Murthy
 
-29. Which Indian startup is using AI to provide personalised mental‑health support and counselling?  
-    a) Practo  
-    b) Lybrate  
-    c) Wysa
+28. Which Indian physicist demonstrated millimeter-wave wireless radio transmission in Kolkata in 1895?  
+   a) Jagadish Chandra Bose  
+   b) C. V. Raman  
+   c) Satyendra Nath Bose
 
-30. Which Indian company is focusing on developing solutions for smart and sustainable cities?  
-    a) Larsen & Toubro  
-    b) Adani Group  
-    c) Tata Projects
+29. What was the name of India's first indigenous supercomputer, developed by C-DAC in 1991 under Vijay Bhatkar?  
+   a) Anupam  
+   b) PARAM 8000  
+   c) Pratyush
 
-31. Which Indian startup is building electric tractors and other agricultural machinery?  
-    a) Mahindra & Mahindra  
-    b) Sonalika Tractors  
-    c) Cellestial E‑Mobility
+30. Which Indian-born technologist became CEO of Microsoft in 2014?  
+   a) Shantanu Narayen  
+   b) Arvind Krishna  
+   c) Satya Nadella
 
-32. Which Indian company is investing in renewable‑energy projects such as solar and wind power?  
-    a) Tata Power  
-    b) Adani Green Energy  
-    c) Reliance Power
+31. Which Indian-born executive became CEO of Google in 2015 and Alphabet in 2019?  
+   a) Sundar Pichai  
+   b) Nikesh Arora  
+   c) Neal Mohan
 
-33. Which Indian startup is developing technologies for water conservation and management?  
-    a) EKI Energy Services  
-    b) Smart Water Technologies  
-    c) Kritsnam Technologies
+32. What is the 12-digit biometric and demographic identity number system issued by UIDAI in India?  
+   a) PAN  
+   b) Aadhaar  
+   c) EPIC
 
-34. Which Indian company offers digital‑banking services via its Paytm Payments Bank?  
-    a) HDFC Bank  
-    b) ICICI Bank  
-    c) One97 Communications
+33. Which Indian-born entrepreneur co-founded the pioneering webmail service Hotmail in 1996?  
+   a) Vinod Khosla  
+   b) Kanwal Rekhi  
+   c) Sabeer Bhatia
 
-35. Which Indian startup is building microsatellites for Earth observation and remote sensing?  
-    a) Pixxel  
-    b) Skyroot Aerospace  
-    c) Agnikul Cosmos
+34. Which open, interoperable digital commerce network was launched by the Indian government to democratize e-commerce?  
+   a) ONDC  
+   b) GeM  
+   c) eNAM
 
-36. Which Indian company is investing in advanced materials for aerospace and defence applications?  
-    a) Tata Steel  
-    b) Bharat Forge  
-    c) Adani Defence & Aerospace
+35. What is the name of India's national optical-fiber project aimed at connecting Gram Panchayats with high-speed broadband?  
+   a) Digital Saksharta  
+   b) BharatNet  
+   c) SWAN
 
-37. Which Indian startup is using AI to improve supply‑chain efficiency and logistics management?  
-    a) Delhivery  
-    b) Ecom Express  
-    c) Rivigo
+36. Which Hyderabad-based space startup launched India's first privately developed rocket, Vikram-S, in November 2022?  
+   a) Pixxel  
+   b) Dhruva Space  
+   c) Skyroot Aerospace
 
-38. Which Indian company is developing solutions for smart‑grid management and energy distribution?  
-    a) Tata Power  
-    b) Adani Electricity  
-    c) Reliance Infrastructure
+37. Which Chennai-based space startup launched Agnibaan SOrTeD with a single-piece 3D-printed rocket engine in 2024?  
+   a) Agnikul Cosmos  
+   b) Bellatrix Aerospace  
+   c) Digantara
 
-39. Which Indian startup is using AI and IoT to improve waste‑management and recycling processes?  
-    a) BinClean Solutions  
-    b) Waste Ventures  
-    c) Dalmia Bharat Group
+38. What is the operational name of India's indigenous regional navigation satellite system (IRNSS)?  
+   a) GAGAN  
+   b) NavIC  
+   c) Bhuvan
 
-40. Which Indian company is investing in virtual‑reality (VR) and augmented‑reality (AR) technologies?  
-    a) Tata Elxsi  
-    b) Infosys  
-    c) TCS
+39. Which Indian Institute of Technology developed the Shakti family of open-source RISC-V microprocessors?  
+   a) IIT Bombay  
+   b) IIT Kanpur  
+   c) IIT Madras
 
-41. Which Indian startup is building solutions for precision agriculture and smart farming?  
-    a) CropIn  
-    b) AgNext Technologies  
-    c) DeHaat
+40. What is the name of the Indian government mission approved in 2024 to build domestic AI compute and foundational models?  
+   a) IndiaAI Mission  
+   b) National Supercomputing Mission  
+   c) MakeAI
 
-42. Which Indian company is developing AI‑powered solutions for customer service and support?  
-    a) Infosys BPM  
-    b) Wipro BPS  
-    c) TCS BPS
+41. Which Indian IT services giant was founded in 1968 as a division of Tata Sons?  
+   a) Wipro  
+   b) TCS  
+   c) HCL Technologies
 
-43. Which Indian startup is using blockchain technology for secure and transparent land‑record management?  
-    a) Veridian  
-    b) CropIn  
-    c) Terra.do
+42. Who is widely regarded as the Father of the Indian IT Industry for founding TCS and pioneering software exports?  
+   a) Nandan Nilekani  
+   b) S. Ramadorai  
+   c) F. C. Kohli
 
-44. Which Indian company is investing in sustainable transportation solutions such as electric buses and charging infrastructure?  
-    a) Ashok Leyland  
-    b) Tata Motors  
-    c) Mahindra & Mahindra
+43. Which IIT Kanpur computer scientist co-created the 2002 AKS primality test that won the Godel Prize?  
+   a) Manindra Agrawal  
+   b) Subhash Khot  
+   c) Madhu Sudan
 
-45. Which Indian startup is using AI and natural‑language processing to improve language translation and interpretation?  
-    a) Reverie Language Technologies  
-    b) Vernacular.ai  
-    c) Senseforth.ai
+44. What is the name of the indigenous mobile operating system developed by IIT Madras-incubated JandK Operations?  
+   a) IndusOS  
+   b) BharOS  
+   c) MayaOS
 
-46. Which Indian company is developing advanced sensor technologies for environmental monitoring and pollution control?  
-    a) Thermax  
-    b) Ion Exchange India  
-    c) Ahlstrom‑Munksjö
+45. Which Indian-born computer scientist won the 1994 ACM Turing Award for pioneering large-scale AI systems?  
+   a) Umesh Vazirani  
+   b) Sanjeev Arora  
+   c) Raj Reddy
 
-47. Which Indian startup is using AI to personalise healthcare recommendations and wellness programmes?  
-    a) HealthifyMe  
-    b) Cure.fit  
-    c) 1mg
+46. Which Indian government platform, launched in 2016, provides a cloud repository for citizens to store verified official documents?  
+   a) DigiLocker  
+   b) UMANG  
+   c) MyGov
 
-48. Which Indian company is developing solutions for smart water management and irrigation?  
-    a) Jain Irrigation Systems  
-    b) Mahindra EPC  
-    c) Kirloskar Brothers Limited
+47. Which Indian fintech company, founded by Kunal Shah, focuses on credit card bill payments and member rewards?  
+   a) Razorpay  
+   b) CRED  
+   c) PhonePe
 
-49. Which Indian startup is using AI and machine learning to improve cybersecurity threat detection and prevention?  
-    a) Cyfirma  
-    b) Lucideus  
-    c) Quick Heal Technologies
+48. What is the name of ISRO's solar observation mission launched in 2023 to study the Sun from the L1 Lagrange point?  
+   a) AstroSat  
+   b) XPoSat  
+   c) Aditya-L1
 
-50. Which Indian company is investing in the development of carbon‑capture and storage technologies?  
-    a) Reliance Industries  
-    b) Tata Steel  
-    c) Adani Group 
+49. Which Indian-born chip engineer led the development of the Pentium processor at Intel?  
+   a) Vinod Dham  
+   b) Sehat Sutardja  
+   c) Sanjay Mehrotra
+
+50. Which Indian-born co-founder of Sun Microsystems later founded the venture firm Khosla Ventures?  
+   a) Gururaj Deshpande  
+   b) Vinod Khosla  
+   c) Promod Haque

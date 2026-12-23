@@ -125,127 +125,127 @@
     b) Confocal microscope  
     c) Phase contrast microscope
 
-26. What unique feature do naked mole‑rats have that makes them valuable in cancer research?  
-    a) Cancer resistance  
-    b) Regenerative abilities  
-    c) Extended lifespan
+26. Which molecule serves as the primary energy currency inside living cells?  
+   a) Adenosine triphosphate (ATP)  
+   b) Deoxyribonucleic acid (DNA)  
+   c) Hemoglobin
 
-27. Who proposed the endosymbiotic theory explaining the origin of mitochondria and chloroplasts?  
-    a) Lynn Margulis  
-    b) Ernst Haeckel  
-    c) Theodor Schwann
+27. What is the name of the process by which a cell engulfs large particles or other cells using its membrane?  
+   a) Osmosis  
+   b) Phagocytosis  
+   c) Transpiration
 
-28. What biological phenomenon was discovered during research on bacterial resistance to viruses?  
-    a) CRISPR‑Cas9  
-    b) RNA interference  
-    c) Restriction enzymes
+28. Which part of the human brain is primarily responsible for coordinating balance and fine motor movement?  
+   a) Medulla oblongata  
+   b) Hippocampus  
+   c) Cerebellum
 
-29. Which mammal can detect electrical signals from other animals?  
-    a) Platypus  
-    b) Dolphin  
-    c) Bat
+29. What type of symbiotic relationship benefits one organism while neither helping nor harming the other?  
+   a) Commensalism  
+   b) Mutualism  
+   c) Parasitism
 
-30. What is the term for the process by which certain bacteria transform into a different strain?  
-    a) Bacterial transformation  
-    b) Conjugation  
-    c) Transduction
+30. Which enzyme in human saliva begins the chemical breakdown of starch into simpler sugars?  
+   a) Pepsin  
+   b) Amylase  
+   c) Lipase
 
-31. Which scientist created the first recombinant DNA molecule in 1972?  
-    a) Paul Berg  
-    b) Herbert Boyer  
-    c) Stanley Cohen
+31. In genetics, what term describes an organism that has two different alleles for a particular trait?  
+   a) Homozygous  
+   b) Polyploid  
+   c) Heterozygous
 
-32. What is the smallest known autonomous living organism?  
-    a) Mycoplasma genitalium  
-    b) Nanoarchaeum equitans  
-    c) Pelagibacter ubique
+32. Which blood vessels carry oxygen-poor blood from the right ventricle of the heart to the lungs?  
+   a) Pulmonary arteries  
+   b) Pulmonary veins  
+   c) Coronary arteries
 
-33. Which evolutionary biologist developed the concept of punctuated equilibrium?  
-    a) Stephen Jay Gould  
-    b) Richard Dawkins  
-    c) E.O. Wilson
+33. What pigment gives red blood cells their color and binds oxygen for transport throughout the body?  
+   a) Myoglobin  
+   b) Hemoglobin  
+   c) Melanin
 
-34. What unique adaptation allows certain frogs to survive being completely frozen?  
-    a) Cryoprotectant production  
-    b) Antifreeze proteins  
-    c) Metabolic shutdown
+34. Which kingdom of life includes organisms such as yeasts, molds, and mushrooms?  
+   a) Protista  
+   b) Plantae  
+   c) Fungi
 
-35. Which scientist's research on chromosomes led to the discovery of sex determination?  
-    a) Nettie Stevens  
-    b) Rosalind Franklin  
-    c) Rita Levi‑Montalcini
+35. What is the programmed, orderly self-destruction of damaged or unneeded cells called?  
+   a) Apoptosis  
+   b) Necrosis  
+   c) Metastasis
 
-36. What is the only known animal that never stops growing throughout its entire life?  
-    a) Greenland shark  
-    b) Lobster  
-    c) Bowhead whale
+36. Which hormone, produced by beta cells in the pancreas, lowers blood glucose levels?  
+   a) Glucagon  
+   b) Insulin  
+   c) Cortisol
 
-37. Which plant has the largest genome of any studied organism?  
-    a) Paris japonica (Japanese canopy plant)  
-    b) Sequoia sempervirens (Redwood)  
-    c) Rafflesia arnoldii (Corpse flower)
+37. What tiny pores on the underside of plant leaves regulate gas exchange and water loss?  
+   a) Lenticels  
+   b) Thylakoids  
+   c) Stomata
 
-38. What revolutionary technique developed in 1983 allows scientists to make millions of copies of DNA?  
-    a) Polymerase Chain Reaction (PCR)  
-    b) Gel electrophoresis  
-    c) Southern blotting
+38. Which nitrogenous base is found in RNA but replaced by thymine in DNA?  
+   a) Uracil  
+   b) Cytosine  
+   c) Guanine
 
-39. Which biologist coined the term "ecology" and defined it as the study of organisms and their environment?  
-    a) Ernst Haeckel  
-    b) Alexander von Humboldt  
-    c) Rachel Carson
+39. What is the name of the protective fatty sheath that insulates nerve axons and speeds up signal transmission?  
+   a) Synapse  
+   b) Myelin  
+   c) Dendrite
 
-40. What is the name of the largest known virus, and what are its characteristics?  
-    a) Mimivirus  
-    b) HIV  
-    c) Ebola
+40. Which process converts atmospheric nitrogen gas into ammonia so plants can absorb it?  
+   a) Denitrification  
+   b) Eutrophication  
+   c) Nitrogen fixation
 
-41. Which scientist first described the complete human circulatory system?  
-    a) William Harvey  
-    b) Andreas Vesalius  
-    c) Galen of Pergamon
+41. What is the functional filtering unit of the human kidney?  
+   a) Nephron  
+   b) Alveolus  
+   c) Villus
 
-42. What is the only known biological structure that can catalyze its own synthesis?  
-    a) Ribozyme  
-    b) Prion  
-    c) Retrovirus
+42. Which class of vertebrates is characterized by having cartilaginous skeletons rather than true bone, such as sharks and rays?  
+   a) Osteichthyes  
+   b) Chondrichthyes  
+   c) Amphibia
 
-43. Which biologist developed the concept of "selfish gene" to explain evolutionary behaviors?  
-    a) Richard Dawkins  
-    b) E.O. Wilson  
-    c) Stephen Jay Gould
+43. What term describes the maximum population size of a species that an ecosystem can sustain indefinitely?  
+   a) Biodiversity index  
+   b) Trophic cascade  
+   c) Carrying capacity
 
-44. What is the term for specialized proteins that speed up biochemical reactions?  
-    a) Enzymes  
-    b) Hormones  
-    c) Antibodies
+44. Which cell organelle is responsible for modifying, sorting, and packaging proteins for secretion?  
+   a) Golgi apparatus  
+   b) Lysosome  
+   c) Peroxisome
 
-45. Which marine microorganism produces most of Earth's oxygen?  
-    a) Prochlorococcus  
-    b) Diatoms  
-    c) Cyanobacteria
+45. What phenomenon occurs when a single gene influences multiple seemingly unrelated phenotypic traits?  
+   a) Epistasis  
+   b) Pleiotropy  
+   c) Codominance
 
-46. What is the only known animal that can demonstrate self‑recognition in a mirror test?  
-    a) Great apes (including humans)  
-    b) Elephants  
-    c) Both a and b
+46. Which scientist demonstrated in 1928 that harmless bacteria could be transformed into virulent ones by a 'transforming principle'?  
+   a) Oswald Avery  
+   b) Alfred Hershey  
+   c) Frederick Griffith
 
-47. Which scientist developed the "one gene, one enzyme" hypothesis?  
-    a) George Beadle  
-    b) Joshua Lederberg  
-    c) Francis Crick
+47. What specialized cells in cnidarians like jellyfish fire harpoon-like structures to capture prey?  
+   a) Cnidocytes  
+   b) Choanocytes  
+   c) Amoebocytes
 
-48. What geological period saw the emergence of the first land plants?  
-    a) Ordovician  
-    b) Silurian  
-    c) Devonian
+48. Which biome is characterized by permafrost, low-growing shrubs, and very short growing seasons?  
+   a) Taiga  
+   b) Tundra  
+   c) Chaparral
 
-49. Which female biologist's work with chimpanzees revolutionized our understanding of primate behavior?  
-    a) Jane Goodall  
-    b) Dian Fossey  
-    c) Biruté Galdikas
+49. What is the term for the evolutionary history and relationships among a group of organisms?  
+   a) Taxonomy  
+   b) Ontogeny  
+   c) Phylogeny
 
-50. What is the term for the recently discovered communication network between plants via underground fungal connections?  
-    a) Wood Wide Web  
-    b) Mycorrhizal Network  
-    c) Fungal Internet 
+50. Which type of immunity is passed from a mother to her baby through breast milk or across the placenta?  
+   a) Passive immunity  
+   b) Active immunity  
+   c) Innate barrier immunity

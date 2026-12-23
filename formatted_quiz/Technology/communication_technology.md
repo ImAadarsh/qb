@@ -75,127 +75,128 @@
     b) Vinton Cerf – 1989  
     c) Robert Metcalfe – 1995
 
-16. What was significant about IBM's Simon Personal Communicator launched in 1994?  
-    a) It was the first smartphone with touchscreen capabilities  
-    b) It introduced email functionality to phones  
-    c) It supported video calling
 
-17. When was Bluetooth technology introduced, and what is its primary purpose?  
-    a) 1994 – Short-range wireless data exchange between devices  
-    b) 1998 – Connecting devices to Wi-Fi networks  
-    c) 2000 – Enabling long-range communication for IoT devices
+16. Which short-range wireless standard, named after a 10th-century Danish king, was first specified in the late 1990s?  
+   a) Zigbee  
+   b) Bluetooth  
+   c) Infrared
 
-18. What is considered the first search engine on the internet, launched in 1990?  
-    a) Yahoo!  
-    b) Archie  
-    c) Google
+17. Which organization oversees and certifies Wi-Fi interoperability standards worldwide?  
+   a) Wi-Fi Alliance  
+   b) Bluetooth SIG  
+   c) USB-IF
 
-19. Which company launched Skype in 2003, revolutionising video calling over the internet?  
-    a) Microsoft  
-    b) eBay  
-    c) Skype Technologies (later acquired by Microsoft)
+18. Which protocol translates human-readable domain names like example.com into numeric IP addresses?  
+   a) DHCP  
+   b) SMTP  
+   c) DNS
 
-20. What was the primary innovation of the first Wi-Fi standard introduced in 1997?  
-    a) High-speed internet connectivity over cables  
-    b) Wireless local-area networking (WLAN)  
-    c) Satellite internet connectivity
+19. In fiber-optic communication, what physical phenomenon keeps light pulses trapped inside the glass core?  
+   a) Total internal reflection  
+   b) Electromagnetic induction  
+   c) Doppler shift
 
-21. Who developed the first email client, and when was it released?  
-    a) Ray Tomlinson – 1971  
-    b) Vint Cerf – 1982  
-    c) Jon Postel – 1985
+20. Which open standard, first drafted in 2011, enables real-time audio and video directly inside web browsers without plugins?  
+   a) WebRTC  
+   b) FTP  
+   c) Telnet
 
-22. What was the name of the first commercially successful smartphone with a physical keyboard, launched in 1996?  
-    a) Nokia 9000 Communicator  
-    b) BlackBerry 850  
-    c) IBM Simon Personal Communicator
+21. What does RCS stand for in modern mobile messaging, widely adopted as the successor to SMS and MMS?  
+   a) Remote Cellular Signal  
+   b) Rich Communication Services  
+   c) Rapid Carrier Sync
 
-23. Which company launched the first smartphone with a multi-touch interface in 2007?  
-    a) Apple  
-    b) Samsung  
-    c) HTC
+22. Which satellite internet constellation operated by SpaceX uses thousands of low-Earth orbit satellites?  
+   a) Iridium  
+   b) OneWeb  
+   c) Starlink
 
-24. What was the significance of the launch of the first 4G LTE network in 2009?  
-    a) It enabled faster mobile internet speeds  
-    b) It introduced Voice over LTE (VoLTE)  
-    c) It marked the beginning of 5G development
+23. What was the maximum data rate of the original 10BASE-T Ethernet standard introduced in 1990?  
+   a) 10 Mbps  
+   b) 100 Mbps  
+   c) 1 Gbps
 
-25. Who is credited with developing the first web browser, and what was its name?  
-    a) Tim Berners-Lee – WorldWideWeb  
-    b) Marc Andreessen – Mosaic  
-    c) Vint Cerf – Netscape Navigator
+24. Who sent the first email over ARPANET in 1971 and popularized the @ symbol in email addresses?  
+   a) Vint Cerf  
+   b) Ray Tomlinson  
+   c) Bob Kahn
 
-26. What was the first social-media platform to reach one billion active users?  
-    a) Facebook  
-    b) Twitter  
-    c) Instagram
+25. Which frequency band was newly opened for Wi-Fi 6E and Wi-Fi 7 alongside 2.4 GHz and 5 GHz?  
+   a) 900 MHz  
+   b) 24 GHz  
+   c) 6 GHz
 
-27. Which company developed the first smartphone with a foldable display, launched in 2019?  
-    a) Samsung  
-    b) Huawei  
-    c) Motorola
+26. What does VoLTE stand for in 4G and 5G cellular networks?  
+   a) Voice over Long-Term Evolution  
+   b) Video on Local Telecom Equipment  
+   c) Virtual Optical Line Transmission
 
-28. What is the primary purpose of the Internet of Things (IoT)?  
-    a) To connect devices for smart-home automation  
-    b) To enhance cybersecurity for networks  
-    c) To develop artificial-intelligence for robotics
+27. Which undersea cable system, completed in 1988, was the first transatlantic fiber-optic telephone cable?  
+   a) TAT-1  
+   b) TAT-8  
+   c) FLAG
 
-29. Who founded the company that developed the first commercial GPS navigation system?  
-    a) John Deere  
-    b) Garmin  
-    c) Magellan Systems Corporation
+28. What technology allows a smartphone to connect to cellular networks using a programmable chip instead of a removable plastic card?  
+   a) Nano-SIM  
+   b) Micro-SIM  
+   c) eSIM
 
-30. What was the name of the first satellite navigation system developed by the Soviet Union?  
-    a) GLONASS  
-    b) GPS  
-    c) Galileo
+29. Which open-source communication protocol, created in 1999 as Jabber, is used for decentralized instant messaging?  
+   a) XMPP  
+   b) IMAP  
+   c) POP3
 
-31. Which company launched the first commercial satellite-internet service in 1996?  
-    a) Hughes Network Systems  
-    b) Inmarsat  
-    c) Iridium Communications
+30. In radio broadcasting, what does AM stand for?  
+   a) Analog Multiplexing  
+   b) Amplitude Modulation  
+   c) Audio Mastering
 
-32. What was the significance of the launch of the first fibre-optic communication system in the 1970s?  
-    a) It enabled faster data transmission over long distances  
-    b) It introduced wireless communication  
-    c) It marked the beginning of satellite communication
+31. Which nonprofit organization coordinates the global DNS root zone and allocates IP address blocks?  
+   a) ITU  
+   b) IEEE  
+   c) ICANN
 
-33. Who developed the first VoIP (Voice over Internet Protocol) technology?  
-    a) Skype Technologies  
-    b) Vonage  
-    c) VocalTec
+32. What is the primary security advantage of HTTPS over standard HTTP?  
+   a) Encrypting web traffic using TLS  
+   b) Compressing images automatically  
+   c) Blocking all pop-up ads
 
-34. What was the primary innovation of the first smartphone with a dual-camera setup, launched in 2016?  
-    a) Enhanced portrait-mode photography  
-    b) Improved video recording capabilities  
-    c) Increased storage capacity
+33. Which 1969 packet-switching network, funded by the US Department of Defense, served as the precursor to the modern internet?  
+   a) Usenet  
+   b) ARPANET  
+   c) CompuServe
 
-35. Which company launched the first smartwatch with cellular connectivity in 2017?  
-    a) Apple  
-    b) Samsung  
-    c) LG
+34. What is the standard default TCP port number for HTTPS web traffic?  
+   a) 21  
+   b) 80  
+   c) 443
 
-36. What is the primary purpose of the 5G network, launched in 2019?  
-    a) To provide faster mobile internet speeds  
-    b) To enhance IoT connectivity  
-    c) To support widespread adoption of cloud computing
+35. Which short-range wireless technology powers contactless mobile payments like Apple Pay and Google Wallet?  
+   a) NFC  
+   b) LoRaWAN  
+   c) WiMAX
 
-37. Who founded the company that developed the first commercial virtual-reality headset, Oculus Rift?  
-    a) Palmer Luckey  
-    b) Mark Zuckerberg  
-    c) John Carmack
+36. What does QoS stand for in computer networking?  
+   a) Queue of Packets  
+   b) Quality of Service  
+   c) Quick Optical Switch
 
-38. What was the name of the first widely used instant-messaging service launched in 1997?  
-    a) ICQ  
-    b) AOL Instant Messenger (AIM)  
-    c) MSN Messenger
+37. Which video compression standard, finalized in 2013 and also known as H.265, improved 4K streaming efficiency?  
+   a) MPEG-2  
+   b) VP8  
+   c) HEVC
 
-39. Which company developed the first smartphone with an in-display fingerprint sensor, launched in 2018?  
-    a) Vivo  
-    b) Samsung  
-    c) Huawei
+38. What type of antenna focuses radio energy in a specific direction rather than broadcasting equally in all directions?  
+   a) Directional antenna  
+   b) Whip antenna  
+   c) Isotropic radiator
 
-40. What was the significance of the launch of the first quantum computer by IBM in 2019?  
-    a) It enabled faster processing of complex data  
-    b) It introduced quantum encryption for secure communication  
-    c) It marked the beginning of AI development for robotics 
+39. Which Indian real-time payment system, launched in 2016, enables instant bank transfers via mobile apps?  
+   a) NEFT  
+   b) UPI  
+   c) SWIFT
+
+40. What is the name of the low-power, wide-area networking protocol commonly used for long-range IoT sensors?  
+   a) Token Ring  
+   b) FireWire  
+   c) LoRaWAN

@@ -125,127 +125,127 @@
     b) Karan Johar  
     c) Anurag Kashyap
 
-26. What martial art does Bollywood actor Rajkummar Rao have formal training in?  
-    a) Karate  
-    b) Taekwondo  
-    c) Judo
+26. Which 2024 album by Taylor Swift broke streaming records upon release and includes the hit single 'Fortnight'?  
+   a) Midnights  
+   b) The Tortured Poets Department  
+   c) Lover
 
-27. What role does Rajkummar Rao play in the Bollywood film "Badhaai Do"?  
-    a) Doctor  
-    b) Teacher  
-    c) Cop
+27. Which South Korean boy band released the chart-topping English singles 'Dynamite' and 'Butter' before its members began mandatory military service?  
+   a) EXO  
+   b) Stray Kids  
+   c) BTS
 
-28. Who is known as the "King of Romance" in Bollywood?  
-    a) Shah Rukh Khan  
-    b) Salman Khan  
-    c) Aamir Khan
+28. Who headlined the 2024 Coachella Valley Music and Arts Festival alongside Lana Del Rey and Tyler, the Creator?  
+   a) Doja Cat  
+   b) Bad Bunny  
+   c) Frank Ocean
 
-29. What was the little girl named in the film "Pan's Labyrinth"?  
-    a) Ofelia  
-    b) Sophia  
-    c) Isabella
+29. Which 2024 pop album by Charli XCX inspired a viral lime-green aesthetic and trend known as 'Brat summer'?  
+   a) Crash  
+   b) Brat  
+   c) Short n' Sweet
 
-30. Who provided the voice for the forgetful fish Dory in "Finding Nemo"?  
-    a) Ellen DeGeneres  
-    b) Meryl Streep  
-    c) Julia Roberts
+30. Who won Album of the Year at the 2024 Grammy Awards for 'Midnights', becoming the first artist to win the award four times?  
+   a) Beyonce  
+   b) Stevie Wonder  
+   c) Taylor Swift
 
-31. Which famous jazz musician has the nickname "Satchmo"?  
-    a) Louis Armstrong  
-    b) Duke Ellington  
-    c) Miles Davis
+31. Which Indian singer-actor made history in 2023 as the first Punjabi artist to perform at the Coachella music festival?  
+   a) Diljit Dosanjh  
+   b) AP Dhillon  
+   c) Karan Aujla
 
-32. What is the real name of British rock singer Freddie Mercury?  
-    a) Farrokh Bulsara  
-    b) Brian May  
-    c) Roger Taylor
+32. What is the name of the fictional town in 'The Simpsons' where Homer, Marge, Bart, Lisa, and Maggie live?  
+   a) Shelbyville  
+   b) Springfield  
+   c) Quahog
 
-33. Which "Star Wars" actor voiced the Joker in "Batman: The Animated Series"?  
-    a) Mark Hamill  
-    b) Harrison Ford  
-    c) Ewan McGregor
+33. Which 2024 hit single by Sabrina Carpenter features the lyrics 'I'm working late 'cause I'm a singer'?  
+   a) Feather  
+   b) Please Please Please  
+   c) Espresso
 
-34. For which song did Lady Gaga win an Oscar in the movie "A Star Is Born"?  
-    a) "Shallow"  
-    b) "Bad Romance"  
-    c) "Poker Face"
+34. Who played the lead role of Wednesday Addams in Tim Burton's hit 2022 Netflix series 'Wednesday'?  
+   a) Jenna Ortega  
+   b) Emma Myers  
+   c) Sadie Sink
 
-35. What is the name of Michelle Obama's 2018 memoir?  
-    a) "Becoming"  
-    b) "The Audacity of Hope"  
-    c) "Dreams from My Father"
+35. Which video game franchise, adapted into an acclaimed 2023 HBO series starring Pedro Pascal and Bella Ramsey, follows Joel and Ellie?  
+   a) Fallout  
+   b) The Last of Us  
+   c) Halo
 
-36. Which eminent scientist hosted the television show "Cosmos"?  
-    a) Neil deGrasse Tyson  
-    b) Carl Sagan  
-    c) Stephen Hawking
+36. Which 2024 country-inspired album by Beyonce debuted at number one on the Billboard 200 and features 'Texas Hold 'Em'?  
+   a) Renaissance  
+   b) Lemonade  
+   c) Cowboy Carter
 
-37. Who played the role of Fox Mulder in the television series "The X‑Files"?  
-    a) David Duchovny  
-    b) Gillian Anderson  
-    c) Chris Carter
+37. In the hit sitcom 'The Office' (US), what is the name of the paper company where Michael Scott works?  
+   a) Dunder Mifflin  
+   b) Wernham Hogg  
+   c) Vance Refrigeration
 
-38. Where does manga originate from?  
-    a) China  
-    b) Japan  
-    c) Korea
+38. Which Japanese manga and anime series follows Monkey D. Luffy and his Straw Hat Pirates in search of the ultimate treasure?  
+   a) Naruto  
+   b) One Piece  
+   c) Bleach
 
-39. Who is considered the founder and foremost practitioner of Pop Art?  
-    a) Andy Warhol  
-    b) Roy Lichtenstein  
-    c) Jasper Johns
+39. Which pop singer won Best New Artist at the 2025 Grammy Awards following breakout hits like 'Good Luck, Babe!' and 'Hot To Go!'?  
+   a) Sabrina Carpenter  
+   b) Benson Boone  
+   c) Chappell Roan
 
-40. In which music‑video film did Britney Spears meet her husband Sam Asghari?  
-    a) "Toxic"  
-    b) "Slumber Party"  
-    c) "Womanizer"
+40. Which Indian-origin comedian and actor co-created the Netflix series 'Never Have I Ever'?  
+   a) Mindy Kaling  
+   b) Hasan Minhaj  
+   c) Aziz Ansari
 
-41. Which "Bridgerton" star plays Fiyero in the film adaptation of "Wicked"?  
-    a) Regé‑Jean Page  
-    b) Jonathan Bailey  
-    c) Luke Thompson
+41. What is the name of the fictional wizarding sport played on broomsticks in the 'Harry Potter' universe?  
+   a) Gobstones  
+   b) Quidditch  
+   c) Triwizard
 
-42. Who gives the voice for the lioness Nala in the 2019 remake of Disney's "The Lion King"?  
-    a) Beyoncé  
-    b) Rihanna  
-    c) Lady Gaga
+42. Which 2024 Marvel blockbuster united Ryan Reynolds and Hugh Jackman on screen as Wade Wilson and Logan?  
+   a) Fantastic Four  
+   b) Thunderbolts  
+   c) Deadpool & Wolverine
 
-43. Which historical document does Nicholas Cage's character steal in "National Treasurse"?  
-    a) The Constitution  
-    b) The Declaration of Independence  
-    c) The Bill of Rights
+43. Which global K-pop girl group consists of Jisoo, Jennie, Rose, and Lisa?  
+   a) Blackpink  
+   b) Twice  
+   c) NewJeans
 
-44. What was the title of Justin Bieber's first single released in 2009?  
-    a) "Baby"  
-    b) "One Time"  
-    c) "Sorry"
+44. In the Pokemon franchise, what is the name of Ash Ketchum's iconic yellow Electric-type partner?  
+   a) Charmander  
+   b) Pikachu  
+   c) Eevee
 
-45. Which famous movie contains the line "Say hello to my little friend"?  
-    a) The Godfather  
-    b) Scarface  
-    c) Goodfellas
+45. Which annual fashion fundraising gala at the Metropolitan Museum of Art in New York is chaired by Anna Wintour?  
+   a) CFDA Awards  
+   b) Cannes Gala  
+   c) Met Gala
 
-46. Which rapper did Kendrick Lamar take aim at in his 2024 single "Not Like Us"?  
-    a) Drake  
-    b) Kanye West  
-    c) J. Cole
+46. Who sang the 2023-2024 viral hit 'Water', which won the inaugural Grammy Award for Best African Music Performance?  
+   a) Tyla  
+   b) Burna Boy  
+   c) Rema
 
-47. Which annual rock festival featuring music on multiple stages began in October 1999?  
-    a) Lollapalooza  
-    b) Coachella Valley Festival  
-    c) Glastonbury Festival
+47. Which 1990s-2000s sitcom followed six friends hanging out at the Central Perk coffeehouse in Manhattan?  
+   a) Seinfeld  
+   b) Friends  
+   c) Frasier
 
-48. Which actor from "The Office" had a career as a pop musician in the 1960s?  
-    a) Steve Carell  
-    b) Rainn Wilson  
-    c) Creed Bratton
+48. Which singer's song 'Pasoori' (with Shae Gill) became a massive global viral hit on Coke Studio Pakistan in 2022?  
+   a) Atif Aslam  
+   b) Rahat Fateh Ali Khan  
+   c) Ali Sethi
 
-49. Which Sanderson sister from "Hocus Pocus" is played by Bette Midler?  
-    a) Winifred  
-    b) Sarah  
-    c) Mary
+49. In the 'Star Wars' universe, what is the name of the green, pointy-eared Jedi Master who speaks in inverted syntax?  
+   a) Yoda  
+   b) Mace Windu  
+   c) Obi-Wan Kenobi
 
-50. In which country was actor Saïd Taghmaoui born?  
-    a) France  
-    b) Morocco  
-    c) Algeria 
+50. Which 2024 Kendrick Lamar diss track won five Grammy Awards in 2025, including Record of the Year and Song of the Year?  
+   a) Euphoria  
+   b) Not Like Us  
+   c) Humble

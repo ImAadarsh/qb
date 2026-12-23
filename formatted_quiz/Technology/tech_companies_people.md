@@ -75,127 +75,128 @@
     b) Jack Ma  
     c) Pony Ma
 
-16. Which startup popularised ride‑sharing services worldwide?  
-    a) Lyft  
-    b) Uber  
-    c) BlaBlaCar
 
-17. What was the original purpose of PayPal when founded in 1998?  
-    a) Peer‑to‑peer money transfer for Palm Pilot devices  
-    b) Online shopping platform  
-    c) Cryptocurrency exchange
+16. Who co-founded NVIDIA in 1993 alongside Chris Malachowsky and Curtis Priem and serves as its CEO?  
+   a) Pat Gelsinger  
+   b) Jensen Huang  
+   c) Hock Tan
 
-18. Which company launched AWS (Amazon Web Services) in 2006, revolutionising cloud computing?  
-    a) Google  
-    b) Amazon  
-    c) Microsoft
+17. Which Taiwanese semiconductor foundry, founded by Morris Chang in 1987, manufactures most of the world's advanced chips?  
+   a) UMC  
+   b) GlobalFoundries  
+   c) TSMC
 
-19. What is SpaceX's stated primary mission?  
-    a) Develop electric vehicles for space exploration  
-    b) Colonise Mars and make humanity multi‑planetary  
-    c) Create reusable rockets for military purposes
+18. Who co-founded OpenAI in 2015 and serves as its CEO?  
+   a) Sam Altman  
+   b) Greg Brockman  
+   c) Eric Schmidt
 
-20. Which brand introduced the first widely adopted personal computer with a GUI?  
-    a) IBM PC  
-    b) Apple Macintosh  
-    c) Commodore PET
+19. Which AI safety and research company was founded in 2021 by former OpenAI executives Dario and Daniela Amodei?  
+   a) Mistral AI  
+   b) Anthropic  
+   c) Perplexity
 
-21. What was Netflix's original business model when it launched in 1997?  
-    a) Online streaming of movies  
-    b) DVD rental‑by‑mail service  
-    c) Cable‑TV subscription
+20. Who is the founder and CEO of SpaceX, and also leads Tesla and xAI?  
+   a) Jeff Bezos  
+   b) Peter Thiel  
+   c) Elon Musk
 
-22. Who co‑founded Twitter alongside Biz Stone and Jack Dorsey in 2006?  
-    a) Evan Williams  
-    b) Reid Hoffman  
-    c) Larry Page
+21. Which British computer scientist invented the World Wide Web and won the 2016 Turing Award?  
+   a) Tim Berners-Lee  
+   b) Vint Cerf  
+   c) Donald Knuth
 
-23. Which company acquired LinkedIn for $26 billion in 2016?  
-    a) Amazon  
-    b) Microsoft  
-    c) Google
+22. Who co-founded Netflix in 1997 with Marc Randolph as a DVD-by-mail rental service?  
+   a) Ted Sarandos  
+   b) Reed Hastings  
+   c) Barry Diller
 
-24. What is the name of Google's parent company formed in 2015?  
-    a) Alphabet Inc.  
-    b) Waymo Inc.  
-    c) DeepMind Technologies
+23. Who succeeded Steve Jobs as CEO of Apple in August 2011?  
+   a) Jony Ive  
+   b) Eddy Cue  
+   c) Tim Cook
 
-25. Which startup pioneered short‑form video content leading to TikTok's popularity?  
-    a) Musical.ly  
-    b) Snapchat  
-    c) Instagram Reels
+24. Who is the CEO of AMD credited with leading its turnaround via the Ryzen and EPYC architectures?  
+   a) Lisa Su  
+   b) Safra Catz  
+   c) Ginni Rometty
 
-26. Who co‑founded Airbnb in 2008?  
-    a) Brian Chesky, Joe Gebbia, and Nathan Blecharczyk  
-    b) Travis Kalanick and Garrett Camp  
-    c) Mark Zuckerberg and Dustin Moskovitz
+25. Which pioneering computer scientist and US Navy Rear Admiral developed the first compiler and influenced COBOL?  
+   a) Margaret Hamilton  
+   b) Grace Hopper  
+   c) Frances Allen
 
-27. Which company developed the first smartphone with a touchscreen interface (iPhone) in 2007?  
-    a) Samsung  
-    b) Apple  
-    c) Google
+26. Who wrote the first published computer algorithm in the 1840s for Charles Babbage's Analytical Engine?  
+   a) Mary Somerville  
+   b) Hedy Lamarr  
+   c) Ada Lovelace
 
-28. What was the name of the first web browser created by Tim Berners‑Lee in 1990?  
-    a) WorldWideWeb  
-    b) Netscape Navigator  
-    c) Internet Explorer
+27. Which Chinese technology company, founded by Zhang Yiming in 2012, owns TikTok?  
+   a) ByteDance  
+   b) Tencent  
+   c) Baidu
 
-29. Who founded Dropbox in 2007?  
-    a) Drew Houston and Arash Ferdowsi  
-    b) Mark Zuckerberg and Eduardo Saverin  
-    c) Reid Hoffman and Lee Hower
+28. Who co-founded Spotify in 2006 in Stockholm alongside Martin Lorentzon?  
+   a) Niklas Zennstrom  
+   b) Daniel Ek  
+   c) Sebastian Siemiatkowski
 
-30. Which company bought Instagram in 2012 for $1 billion?  
-    a) Facebook  
-    b) Twitter  
-    c) Google
+29. Which pioneer of convolutional neural networks won the 2018 Turing Award alongside Bengio and Hinton?  
+   a) Andrew Ng  
+   b) Judea Pearl  
+   c) Yann LeCun
 
-31. What was the primary innovation of the PalmPilot released in 1996?  
-    a) First smartphone with internet capabilities  
-    b) First handheld personal digital assistant (PDA)  
-    c) First device with a touchscreen interface
+30. Who founded Dell Technologies in 1984 from his University of Texas dorm room?  
+   a) Michael Dell  
+   b) Ted Waitt  
+   c) Larry Ellison
 
-32. Who co‑founded LinkedIn in 2002?  
-    a) Reid Hoffman, Lee Hower, Jean‑Luc Vaillant, Eric Lee, and Konstantin Guericke  
-    b) Mark Zuckerberg and Dustin Moskovitz  
-    c) Jack Dorsey and Biz Stone
+31. Which semiconductor company was co-founded by Gordon Moore and Robert Noyce in 1968?  
+   a) Texas Instruments  
+   b) Intel  
+   c) Motorola
 
-33. Which company developed the first successful tablet computer, the iPad, in 2010?  
-    a) Microsoft  
-    b) Apple  
-    c) Samsung
+32. Who co-founded the online payments company Stripe in 2010 with his brother John?  
+   a) Jack Dorsey  
+   b) Max Levchin  
+   c) Patrick Collison
 
-34. What was YouTube's original purpose when founded in 2005?  
-    a) Video‑sharing platform for personal videos  
-    b) Online education platform  
-    c) Live‑streaming service for events
+33. Which British AI researcher and neuroscientist co-founded DeepMind in 2010?  
+   a) Demis Hassabis  
+   b) Nick Bostrom  
+   c) Stuart Russell
 
-35. Who founded Reddit in 2005?  
-    a) Steve Huffman and Alexis Ohanian  
-    b) Mark Zuckerberg and Eduardo Saverin  
-    c) Jack Dorsey and Biz Stone
+34. Who founded Salesforce in 1999, pioneering enterprise cloud-based CRM software?  
+   a) Thomas Siebel  
+   b) Marc Benioff  
+   c) Stewart Butterfield
 
-36. Which company acquired WhatsApp in 2014 for $19 billion?  
-    a) Google  
-    b) Facebook  
-    c) Microsoft
+35. Which software company, founded in 1982 by John Warnock and Charles Geschke, created PostScript and Photoshop?  
+   a) Autodesk  
+   b) Corel  
+   c) Adobe
 
-37. What was the first social‑media platform launched by SixDegrees.com in 1997?  
-    a) Facebook  
-    b) MySpace  
-    c) SixDegrees.com
+36. Who co-founded Airbnb in 2008 alongside Joe Gebbia and Nathan Blecharczyk?  
+   a) Brian Chesky  
+   b) Travis Kalanick  
+   c) Garrett Camp
 
-38. Who co‑founded Slack in 2009?  
-    a) Stewart Butterfield, Eric Costello, Cal Henderson, and Serguei Mourachov  
-    b) Mark Zuckerberg and Dustin Moskovitz  
-    c) Jack Dorsey and Biz Stone
+37. Which South Korean electronics giant, founded in 1938, became the world's largest memory chipmaker?  
+   a) LG Electronics  
+   b) Samsung  
+   c) SK Hynix
 
-39. Which company created the first smartwatch, the Pebble Watch, in 2012?  
-    a) Apple  
-    b) Fitbit  
-    c) Pebble Technology Corporation
+38. Who served as CEO of YouTube from 2014 to 2023 after being Google's 16th employee?  
+   a) Marissa Mayer  
+   b) Meg Whitman  
+   c) Susan Wojcicki
 
-40. Who founded Stripe in 2010?  
-    a) Patrick Collison and John Collison  
-    b) Mark Zuckerberg and Eduardo Saverin  
-    c) Jack Dorsey and Biz Stone 
+39. Which video game company, founded by Gabe Newell and Mike Harrington in 1996, operates the Steam platform?  
+   a) Valve  
+   b) Epic Games  
+   c) Activision
+
+40. Who co-founded Sony in 1946 alongside Masaru Ibuka?  
+   a) Konosuke Matsushita  
+   b) Akio Morita  
+   c) Soichiro Honda

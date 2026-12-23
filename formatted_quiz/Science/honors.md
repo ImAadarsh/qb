@@ -125,127 +125,127 @@
     b) Pritzker Architecture Prize  
     c) Aga Khan Award for Architecture
 
-26. The Holberg Prize is awarded annually for outstanding work in…  
-    a) Mathematics & computer science  
-    b) Arts & humanities, social sciences, law & theology  
-    c) Physics & chemistry
+26. Who became the first person to win two Nobel Prizes in different scientific fields, Physics (1903) and Chemistry (1911)?  
+   a) Linus Pauling  
+   b) Marie Curie  
+   c) John Bardeen
 
-27. Which NAS award honours climate‑change research?  
-    a) Tyler Prize for Environmental Achievement  
-    b) BBVA Foundation Frontiers of Knowledge (Climate Change)  
-    c) Stephen Schneider Climate Science Communications Award
+27. Which 2024 Nobel Prize in Physics laureate is widely known as the 'Godfather of AI' alongside John Hopfield for foundational work on machine learning?  
+   a) Geoffrey Hinton  
+   b) Yann LeCun  
+   c) Yoshua Bengio
 
-28. Which major award, named after an African‑American physician, recognises biomedical research contributions?  
-    a) Canada Gairdner International Award  
-    b) Dr Charles Drew World Prize in Biomedicine  
-    c) Lasker Award
+28. The 2024 Nobel Prize in Chemistry was awarded for computational protein design and protein structure prediction (AlphaFold) to David Baker, Demis Hassabis, and whom?  
+   a) Jennifer Doudna  
+   b) Carolyn Bertozzi  
+   c) John Jumper
 
-29. The Dickson Prize in Science is awarded annually by…  
-    a) Caltech  
-    b) Carnegie Mellon University  
-    c) Harvard University
+29. Which prestigious mathematics prize did Maryam Mirzakhani become the first woman to win in 2014?  
+   a) Abel Prize  
+   b) Fields Medal  
+   c) Wolf Prize
 
-30. The U.S. National Medal of Technology & Innovation recognises exceptional achievement in…  
-    a) Enhancing U.S. competitiveness  
-    b) Basic science research  
-    c) Creative arts
+30. Who won the 1962 Nobel Prize in Physiology or Medicine alongside James Watson and Francis Crick for discovering the structure of DNA?  
+   a) Maurice Wilkins  
+   b) Erwin Chargaff  
+   c) Oswald Avery
 
-31. Which prize honours efforts to reduce disease suffering?  
-    a) Gates Foundation Global Health Award  
-    b) Roux Prize  
-    c) Kochon Prize
+31. Which Indian-born astrophysicist won the 1983 Nobel Prize in Physics for his theoretical studies on the structure and evolution of stars?  
+   a) C. V. Raman  
+   b) Meghnad Saha  
+   c) Subrahmanyan Chandrasekhar
 
-32. Named after a pioneering aviator, which prize recognises aerospace‑engineering contributions?  
-    a) Amelia Earhart Fellowship Awards  
-    b) Wright Brothers Medal  
-    c) Daniel Guggenheim Medal
+32. The 2023 Nobel Prize in Physiology or Medicine was awarded to Katalin Kariko and Drew Weissman for discoveries that enabled which medical breakthrough?  
+   a) CRISPR gene editing  
+   b) mRNA vaccines  
+   c) Monoclonal antibodies
 
-33. Which prize rewards environmentally sustainable innovation with economic & social impact?  
-    a) Earthshot Prize  
-    b) Environmental Prize  
-    c) Green Tech Award
+33. Which scientist is the only person to have won two unshared Nobel Prizes, in Chemistry (1954) and Peace (1962)?  
+   a) Linus Pauling  
+   b) Frederick Sanger  
+   c) Albert Einstein
 
-34. The Bower Award and Prize for Achievement in Science is presented by…  
-    a) MIT  
-    b) The Franklin Institute  
-    c) UC Berkeley
+34. What annual award, established in 2000 by the Shaw Prize Foundation, is NOT one of its three categories?  
+   a) Astronomy  
+   b) Life Science and Medicine  
+   c) Organic Chemistry
 
-35. Which APS prize honours theoretical & mathematical physics breakthroughs?  
-    a) Dannie Heineman Prize for Mathematical Physics  
-    b) Dirac Medal  
-    c) Boltzmann Medal
+35. Who won the 2020 Nobel Prize in Chemistry with Emmanuelle Charpentier for developing the CRISPR-Cas9 gene-editing tool?  
+   a) Katalin Kariko  
+   b) Jennifer Doudna  
+   c) Frances Arnold
 
-36. Which prize honours innovations delivering sustainable water solutions?  
-    a) Stockholm Water Prize  
-    b) Lee Kuan Yew Water Prize  
-    c) Prince Albert II Water Award
+36. Which British physicist won the Nobel Prize in Physics in 2020 for proving that black hole formation is a robust prediction of general relativity?  
+   a) Roger Penrose  
+   b) Stephen Hawking  
+   c) Kip Thorne
 
-37. The "integration of knowledge" award recognising cross‑disciplinary science is…  
-    a) Golden Goose Award  
-    b) John Maddox Prize  
-    c) BBVA Foundation Frontiers of Knowledge Award
+37. The Pritzker Prize, often called the 'Nobel Prize of Architecture', was awarded in 1979 to its very first laureate, who was?  
+   a) Frank Gehry  
+   b) I. M. Pei  
+   c) Philip Johnson
 
-38. Often called the "Environmental Nobel," which prize honours environmental protection efforts?  
-    a) Goldman Environmental Prize  
-    b) Blue Planet Prize  
-    c) Tyler Prize for Environmental Achievement
+38. Which pioneer of computer science received the 2018 Turing Award alongside Geoffrey Hinton and Yoshua Bengio for deep learning?  
+   a) Tim Berners-Lee  
+   b) Yann LeCun  
+   c) Donald Knuth
 
-39. Which literary award honours the best science/nature writing in the UK annually?  
-    a) Royal Society Science Book Prize  
-    b) PEN/E.O. Wilson Literary Science Award  
-    c) National Book Award for Science & Literature
+39. In 2025, Mary E. Brunkow, Fred Ramsdell, and Shimon Sakaguchi won the Nobel Prize in Physiology or Medicine for discoveries concerning what immune system mechanism?  
+   a) Peripheral immune tolerance  
+   b) CAR-T cell therapy  
+   c) Complement cascade
 
-40. Which NSS award recognises civil space achievements?  
-    a) Space Pioneer Award  
-    b) Robert A. Heinlein Award  
-    c) Space Achievement Award
+40. Which prize, endowed by Alfred Nobel's will, was NOT one of the original five Nobel Prizes established in 1895?  
+   a) Physics  
+   b) Literature  
+   c) Economic Sciences
 
-41. Which award celebrates interdisciplinary work solving global development challenges?  
-    a) Keeling Curve Prize  
-    b) Zayed Sustainability Prize  
-    c) Nestlé Creating Shared Value Prize
+41. Who won the 1921 Nobel Prize in Physics for his services to theoretical physics and especially his discovery of the law of the photoelectric effect?  
+   a) Niels Bohr  
+   b) Albert Einstein  
+   c) Max Planck
 
-42. Which science honour (VinFuture Prize) aims to solve world challenges by rewarding top work globally. Which option best describes it?  
-    a) VinFuture Prize  
-    b) Global Grand Challenges  
-    c) Prince Mahidol Award
+42. Which astronomer won the 2019 Nobel Prize in Physics with Didier Queloz for discovering the first exoplanet orbiting a solar-type star?  
+   a) Michel Mayor  
+   b) Vera Rubin  
+   c) Jocelyn Bell Burnell
 
-43. Which award recognises long‑term scientific contributions advancing knowledge?  
-    a) Dickson Prize in Medicine  
-    b) Benjamin Franklin Medal  
-    c) Shaw Prize
+43. The 2022 Nobel Prize in Physics was awarded to Alain Aspect, John Clauser, and Anton Zeilinger for experiments with what quantum phenomenon?  
+   a) Quantum tunneling  
+   b) Superconductivity  
+   c) Entangled photons
 
-44. Which TWAS award honours developing‑country scientists?  
-    a) Kuwait Prize  
-    b) TWAS Prize  
-    c) Obada Prize
+44. Which mathematician won the 2016 Abel Prize for his stunning proof of Fermat's Last Theorem?  
+   a) Terence Tao  
+   b) Andrew Wiles  
+   c) Grigori Perelman
 
-45. Which 1983‑established award recognises excellence in marine biology?  
-    a) A.G. Huntsman Award  
-    b) Ramón Margalef Prize  
-    c) Japan Prize
+45. Who was awarded the 1901 inaugural Nobel Prize in Physics for the discovery of X-rays?  
+   a) Wilhelm Conrad Rontgen  
+   b) Henri Becquerel  
+   c) J. J. Thomson
 
-46. Which prize—"Nobel Prize of Computing"—honours computer‑science contributions?  
-    a) Turing Award  
-    b) Kyoto Prize  
-    c) Lovelace Medal
+46. Which American physicist is the only person to win the Nobel Prize in Physics twice (1956 and 1972)?  
+   a) Richard Feynman  
+   b) Steven Weinberg  
+   c) John Bardeen
 
-47. What is the most prestigious honour from the American Chemical Society?  
-    a) Priestley Medal  
-    b) Irving Langmuir Award  
-    c) Nichols Medal
+47. The Lasker Award, often a precursor to the Nobel Prize, honors outstanding contributions in which field?  
+   a) Astrophysics  
+   b) Medical science  
+   c) Computer engineering
 
-48. The Nevanlinna Prize (every 4 years) is awarded for…  
-    a) Physics  
-    b) Mathematics  
-    c) Information technology
+48. Who won the 2025 Nobel Prize in Chemistry with Susumu Kitagawa and Omar Yaghi for the development of metal-organic frameworks (MOFs)?  
+   a) Richard Robson  
+   b) Jean-Pierre Sauvage  
+   c) Moungi Bawendi
 
-49. Which IEEE award honours electrical/computer engineering contributions?  
-    a) Edison Medal  
-    b) Faraday Medal  
-    c) James Clerk Maxwell Medal
+49. Which 2025 Nobel Prize in Physics laureates (Clarke, Devoret, and Martinis) were honored for demonstrating macroscopic quantum tunneling in what kind of system?  
+   a) Optical lattices  
+   b) Bose-Einstein condensates  
+   c) Electric circuits
 
-50. Which Paleontological Society prize recognises paleontology achievements annually?  
-    a) Romer‑Simpson Medal  
-    b) Mary Anning Award  
-    c) G.G. Simpson Prize 
+50. Which British biochemist won the Nobel Prize in Chemistry twice (1958 and 1980) for protein and DNA sequencing?  
+   a) Dorothy Hodgkin  
+   b) Frederick Sanger  
+   c) Paul Berg

@@ -15,28 +15,29 @@
 13. b) All‑electric sports car with long‑range capability
 14. b) Research In Motion (RIM), now BlackBerry Limited
 15. b) Jack Ma
-16. b) Uber
-17. a) Peer‑to‑peer money transfer for Palm Pilot devices
-18. b) Amazon
-19. b) To colonise Mars and make humanity multi‑planetary
-20. b) Apple Macintosh
-21. b) DVD rental‑by‑mail service
-22. a) Evan Williams
-23. b) Microsoft
-24. a) Alphabet Inc.
-25. a) Musical.ly
-26. a) Brian Chesky, Joe Gebbia, and Nathan Blecharczyk
-27. b) Apple
-28. a) WorldWideWeb
-29. a) Drew Houston and Arash Ferdowsi
-30. a) Facebook
-31. b) First handheld personal digital assistant (PDA)
-32. a) Reid Hoffman, Lee Hower, Jean‑Luc Vaillant, Eric Lee, and Konstantin Guericke
-33. b) Apple
-34. a) Video‑sharing platform for personal videos
-35. a) Steve Huffman and Alexis Ohanian
-36. b) Facebook
-37. c) SixDegrees.com
-38. a) Stewart Butterfield, Eric Costello, Cal Henderson, and Serguei Mourachov
-39. c) Pebble Technology Corporation
-40. a) Patrick Collison and John Collison 
+
+16. b) Jensen Huang
+17. c) TSMC
+18. a) Sam Altman
+19. b) Anthropic
+20. c) Elon Musk
+21. a) Tim Berners-Lee
+22. b) Reed Hastings
+23. c) Tim Cook
+24. a) Lisa Su
+25. b) Grace Hopper
+26. c) Ada Lovelace
+27. a) ByteDance
+28. b) Daniel Ek
+29. c) Yann LeCun
+30. a) Michael Dell
+31. b) Intel
+32. c) Patrick Collison
+33. a) Demis Hassabis
+34. b) Marc Benioff
+35. c) Adobe
+36. a) Brian Chesky
+37. b) Samsung
+38. c) Susan Wojcicki
+39. a) Valve
+40. b) Akio Morita

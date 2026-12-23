@@ -15,28 +15,29 @@
 13. a) Diagnose diseases using knowledge‑based reasoning
 14. a) AI research had failed to deliver practical applications
 15. a) Aristotle
-16. a) Recognize patterns in visual data
-17. a) Development of expert systems for real‑world applications
-18. a) He introduced feedback loops for control systems that inspired machine learning models
-19. b) 1950
-20. a) Developing parallel computing systems and logic programming languages like Prolog
-21. a) Developing the Lisp programming language
-22. a) Allen Newell and Herbert Simon
-23. a) To solve logical problems using reasoning
-24. a) MYCIN
-25. b) Identify organic compounds
-26. b) Overpromised results that failed to materialize
-27. b) Alexander Douglas
-28. a) Developing the first neural network
-29. a) Stanford Research Institute (SRI)
-30. b) Develop a robot that could reason and navigate autonomously
-31. a) Aristotle
-32. a) Neural Network
-33. c) It could not handle complex problems due to the XOR problem
-34. c) James Lighthill
-35. b) Reduced funding and skepticism
-36. a) Parallel computing systems
-37. b) Create expert systems for real‑world applications
-38. a) Edward Feigenbaum and Joshua Lederberg
-39. b) Identify organic compounds
-40. a) John McCarthy 
+
+16. a) Perceptron
+17. b) Perceptrons
+18. c) Backpropagation
+19. a) Watson
+20. b) AlexNet
+21. c) LSTM
+22. a) AlphaGo
+23. b) Attention Is All You Need
+24. c) GAN
+25. a) AlphaFold
+26. b) John Hopfield and Geoffrey Hinton
+27. c) Demis Hassabis and John Jumper
+28. a) Q-learning
+29. b) Support Vector Machine
+30. c) BERT
+31. a) OpenAI
+32. b) Stable Diffusion
+33. c) MNIST
+34. a) ImageNet
+35. b) Arthur Samuel
+36. c) Fifth Generation Computer Systems
+37. a) Convolutional Neural Network
+38. b) LLaMA
+39. c) RLHF
+40. a) DeepSeek

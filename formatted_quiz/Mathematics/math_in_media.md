@@ -125,127 +125,127 @@
     b) Portal  
     c) Final Fantasy
 
-26. Who wrote "The Elements," one of the most influential works in the history of mathematics?  
-    a) Archimedes  
-    b) Euclid  
-    c) Pythagoras
+26. In the 2016 film *Hidden Figures*, which NASA mathematician used Euler's method to calculate orbital trajectories for John Glenn's flight?  
+   a) Dorothy Vaughan  
+   b) Katherine Johnson  
+   c) Mary Jackson
 
-27. Which ancient civilization first used a place‑value system and the concept of zero?  
-    a) Egyptian  
-    b) Babylonian  
-    c) Mayan
+27. In the 2015 film *The Man Who Knew Infinity*, which self-taught Indian mathematician is portrayed alongside G. H. Hardy?  
+   a) Srinivasa Ramanujan  
+   b) Harish-Chandra  
+   c) C. R. Rao
 
-28. Which mathematician is famous for the phrase "Eureka!" after discovering the principle of buoyancy?  
-    a) Archimedes  
-    b) Thales  
-    c) Aristotle
+28. In *Futurama*, writer Ken Keeler (who holds a PhD in mathematics) proved a new theorem in group theory specifically for which episode?  
+   a) "The Prisoner of Benda"  
+   b) "Luck of the Fryrish"  
+   c) "Jurassic Bark"
 
-29. Who is considered the "Father of Modern Mathematics" for connecting algebra and geometry?  
-    a) Isaac Newton  
-    b) René Descartes  
-    c) Gottfried Leibniz
+29. In *The Simpsons* episode "Treehouse of Horror VI," Homer enters a 3D world where which seemingly false equation appears: $1782^{12} + 1841^{12} = 1922^{12}$?  
+   a) An Euler-brick identity  
+   b) A near-miss to Fermat's Last Theorem  
+   c) A Carmichael number test
 
-30. The Fibonacci sequence was first described in what book?  
-    a) Liber Abaci  
-    b) Principia Mathematica  
-    c) *Elements*
+30. In *Good Will Hunting*, the first corridor problem Will solves asks for the number of homeomorphically irreducible trees with $n = 10$ vertices. What is the answer?  
+   a) 8  
+   b) 12  
+   c) 10
 
-31. The Dresden Codex, an 11th‑century manuscript with astronomical observations, belongs to which culture?  
-    a) Maya  
-    b) Yoruba  
-    c) Greek
+31. In the 1997 film *Cube*, prisoners use which mathematical property to identify safe rooms in the deadly maze?  
+   a) Prime numbers and their powers  
+   b) Fibonacci numbers  
+   c) Catalan numbers
 
-32. Who proved Fermat's Last Theorem in 1994 after it had remained unsolved for over 350 years?  
-    a) Andrew Wiles  
-    b) Grigori Perelman  
-    c) Terence Tao
+32. In the 2014 film *The Imitation Game*, Alan Turing leads a team at Bletchley Park to break which German cipher machine?  
+   a) Lorenz  
+   b) Enigma  
+   c) Purple
 
-33. Who transcribed the Rhind Papyrus, which included several fraction problems and an approximation for π?  
-    a) Apophis  
-    b) Khamudi  
-    c) Ahmes
+33. In Lewis Carroll's *Alice's Adventures in Wonderland*, which mathematical concept is satirized when Alice's multiplication table gives $4 \times 5 = 12$ and $4 \times 6 = 13$?  
+   a) Modular arithmetic  
+   b) Non-Euclidean geometry  
+   c) Different number bases
 
-34. Which female mathematician made significant contributions to abstract algebra in the early 20th century?  
-    a) Sofia Kovalevskaya  
-    b) Emmy Noether  
-    c) Ada Lovelace
+34. In Edwin Abbott's 1884 novella *Flatland*, what geometric shape is the narrator, A. Square?  
+   a) A square  
+   b) A triangle  
+   c) A circle
 
-35. Who developed calculus independently of Isaac Newton in the late 17th century?  
-    a) Blaise Pascal  
-    b) Pierre de Fermat  
-    c) Gottfried Wilhelm Leibniz
+35. In the TV series *Person of Interest*, Harold Finch teaches a class that every person's birthday can be found somewhere in the digits of which number?  
+   a) $e$  
+   b) $\pi$  
+   c) $\phi$
 
-36. The House of Wisdom, home to mathematicians such as Al‑Khwarizmi, was located in which city?  
-    a) Baghdad  
-    b) Damascus  
-    c) Alexandria
+36. In the 2005 film *Proof*, starring Gwyneth Paltrow, the central dispute is over the authorship of a groundbreaking proof about what?  
+   a) The Riemann Hypothesis  
+   b) Goldbach's Conjecture  
+   c) Prime numbers
 
-37. Which Chinese mathematician gave a famous approximation of 3.14159 as π in his 3rd‑century commentary?  
-    a) Hu Wang  
-    b) Liu Hui  
-    c) Xiao Ye
+37. In *Jurassic Park* (1993), Ian Malcolm explains the unpredictability of the park using which branch of mathematics?  
+   a) Chaos theory  
+   b) Linear programming  
+   c) Knot theory
 
-38. Known as "The Tentmaker," which Persian polymath worked on cubic polynomials?  
-    a) Al‑Kashi  
-    b) Omar Khayyam  
-    c) Al‑Karaji
+38. In *The Big Bang Theory*, Sheldon Cooper declares which number to be the "best number," leading to a real-world proof of its uniqueness?  
+   a) 42  
+   b) 73  
+   c) 137
 
-39. What Italian mathematician wrote *Ars Magna* (1545) detailing solutions of cubic and quartic equations?  
-    a) Gerolamo Cardano  
-    b) Niccolò Tartaglia  
-    c) Giuseppe Peano
+39. In the 1998 Darren Aronofsky film *Pi*, what is protagonist Max Cohen obsessed with finding in the stock market and the Torah?  
+   a) A 216-digit number pattern  
+   b) The 1000th Mersenne prime  
+   c) A solution to P vs NP
 
-40. What artist famously included the first magic square seen in Europe in his *Melancholia* (1514)?  
-    a) Albrecht Dürer  
-    b) Raphael  
-    c) Leonardo da Vinci
+40. In *Stranger Things* (Season 3), Dustin and Suzie sing a duet before Suzie provides which constant needed to open the safe?  
+   a) Avogadro's number  
+   b) Boltzmann's constant  
+   c) Planck's constant
 
-41. Which mathematical field has seen significant growth in applications for AI in 2024?  
-    a) Topology  
-    b) Graph theory  
-    c) Differential geometry
+41. Which video game features the "Cake is a Lie" facility where players solve spatial and momentum puzzles using a portal device?  
+   a) The Talos Principle  
+   b) Portal  
+   c) Braid
 
-42. What mathematical concept is central to recent developments in quantum computing?  
-    a) Linear algebra  
-    b) Probability theory  
-    c) Number theory
+42. In the 2011 film *Moneyball*, Peter Brand uses which statistical approach (sabermetrics) to build a competitive baseball team on a small budget?  
+   a) On-base percentage and linear regression analysis  
+   b) Bayesian Markov chains  
+   c) Principal component analysis
 
-43. Which mathematical algorithm has recently been improved to help with vaccine distribution?  
-    a) Traveling salesman problem  
-    b) Knapsack algorithm  
-    c) Linear programming
+43. In *Donald in Mathmagic Land* (1959), Disney animates which ancient Greek mathematician's brotherhood and the golden rectangle?  
+   a) Euclid  
+   b) Archimedes  
+   c) Pythagoras
 
-44. What mathematical breakthrough in 2024 has contributed to advancements in weather prediction?  
-    a) Chaos theory applications  
-    b) New differential equations  
-    c) Statistical regression methods
+44. Which BBC podcast and series by Hannah Fry and Adam Rutherford explores everyday mysteries through mathematics and science?  
+   a) The Curious Cases of Rutherford & Fry  
+   b) More or Less  
+   c) The Infinite Monkey Cage
 
-45. Which mathematical concept has recently been applied to improve social media algorithms?  
-    a) Game theory  
-    b) Bayesian statistics  
-    c) Network theory
+45. In *The Martian* (2015), Mark Watney communicates with NASA using which base-16 numbering system to point a camera at ASCII characters?  
+   a) Octal  
+   b) Hexadecimal  
+   c) Binary
 
-46. In March 2024, which mathematical model was used to predict the impact of climate change on global economies?  
-    a) Monte Carlo simulations  
-    b) Markov chain analysis  
-    c) Dynamic stochastic general equilibrium models
+46. In the TV series *Sherlock*, Moriarty taunts Sherlock with a binary code on his fingers that actually turns out to be what?  
+   a) A prime factorization  
+   b) A Fibonacci sequence  
+   c) A red herring
 
-47. Which mathematician recently won the 2024 Abel Prize for contributions to algebraic geometry?  
-    a) Michel Talagrand  
-    b) Claire Voisin  
-    c) Peter Scholze
+47. Which 2007 Spanish thriller features four mathematicians trapped in a shrinking room who must solve logic puzzles before being crushed?  
+   a) Fermat's Room  
+   b) The Oxford Murders  
+   c) Exam
 
-48. Which mathematical technique is central to the latest breakthrough in protein folding prediction?  
-    a) Topological data analysis  
-    b) Deep learning with attention mechanisms  
-    c) Partial differential equations
+48. In *Inception* (2010), the architect Ariadne designs an impossible staircase inspired by which mathematical artist's illusion?  
+   a) Rene Magritte  
+   b) M. C. Escher  
+   c) Salvador Dali
 
-49. In early 2024, what mathematical concept helped researchers improve cryptocurrency security?  
-    a) Elliptic curve cryptography  
-    b) Zero‑knowledge proofs  
-    c) Lattice‑based cryptography
+49. In the puzzle game *2048*, created by Gabriele Cirulli in 2014, players combine tiles representing powers of which number?  
+   a) 2  
+   b) 3  
+   c) 4
 
-50. Which mathematical model has recently been used to optimize renewable energy distribution?  
-    a) Stochastic optimization  
-    b) Linear programming  
-    c) Genetic algorithms 
+50. Which YouTube channel by Burkard Polster is famous for explaining recreational proofs, including why $1+2+3+\dots = -1/12$ in analytic continuation?  
+   a) Numberphile  
+   b) Blackpenredpen  
+   c) Mathologer

@@ -127,127 +127,127 @@
     b) 3  
     c) 6
 
-26. If a 5 × 4 grid is numbered left-to-right, what is the position of the number in the 3rd row, 2nd column?  
-    a) 10  
-    b) 11  
-    c) 12
+26. If $3x - 7 = 14$, what is the value of $6x + 2$?  
+   a) 44  
+   b) 40  
+   c) 46
 
-27. Two lines intersect to form a 90° angle. What are these lines called?  
-    a) Parallel  
-    b) Perpendicular  
-    c) Diagonal
+27. A car travels 180 km in 2.5 hours. What is its average speed?  
+   a) 68 km/h  
+   b) 72 km/h  
+   c) 75 km/h
 
-28. A shopkeeper buys 10 apples for ₹50 and sells them at ₹6 per apple. What is his profit?  
-    a) ₹5  
-    b) ₹10  
-    c) ₹15
+28. What is $15\%$ of $240$?  
+   a) 32  
+   b) 40  
+   c) 36
 
-29. If 256 is flipped in a mirror, what does it look like?  
-    a) 652  
-    b) 256  
-    c) 659
+29. Two angles are supplementary. If one angle measures $38^\circ$, what is the measure of the other angle?  
+   a) $142^\circ$  
+   b) $52^\circ$  
+   c) $132^\circ$
 
-30. What comes next in the sequence? 100, 95, 85, 70, 50, __  
-    a) 25  
-    b) 30  
-    c) 35
+30. If the ratio of boys to girls in a class of 35 students is $3:4$, how many girls are in the class?  
+   a) 15  
+   b) 20  
+   c) 21
 
-31. If A @ B means "A is the sister of B," A # B means "A is the father of B," A $ B means "A is the mother of B," what does P @ Q # R mean?  
-    a) P is the mother of R  
-    b) P is the aunt of R  
-    c) P is the grandmother of R
+31. What is the greatest common divisor (GCD) of 48 and 180?  
+   a) 6  
+   b) 24  
+   c) 12
 
-32. A father gives ₹500 to his two sons and one daughter in the ratio 2:2:1. How much does the daughter get?  
-    a) ₹100  
-    b) ₹150  
-    c) ₹200
+32. A jacket originally priced at \$80 is discounted by $25\%$. What is the sale price?  
+   a) \$60  
+   b) \$55  
+   c) \$65
 
-33. If 1 January 2025 is a Wednesday, what day will 1 March 2025 be?  
-    a) Thursday  
-    b) Friday  
-    c) Saturday
+33. What is the slope of the line passing through the points $(2, 3)$ and $(6, 11)$?  
+   a) 3  
+   b) 2  
+   c) 4
 
-34. If a clock shows 3:45, what is its mirror-image time?  
-    a) 8:15  
-    b) 9:15  
-    c) 8:45
+34. If a square has an area of $196\text{ cm}^2$, what is its perimeter?  
+   a) 48 cm  
+   b) 52 cm  
+   c) 56 cm
 
-35. John is twice as old as Stacy was 5 years ago. If Stacy is now 15, how old is John?  
-    a) 20  
-    b) 25  
-    c) 30
+35. What is the value of $2^5 \times 2^{-2}$?  
+   a) 8  
+   b) 16  
+   c) 4
 
-36. What is 14:30 in 12-hour format?  
-    a) 2:30 AM  
-    b) 2:30 PM  
-    c) 4:30 AM
+36. A worker earns \$18 per hour. If she works 35 hours in a week, how much does she earn?  
+   a) \$610  
+   b) \$630  
+   c) \$650
 
-37. How many faces does a triangular pyramid (tetrahedron) have?  
-    a) 3  
-    b) 4  
-    c) 5
+37. What is the median of the data set $\{14, 8, 22, 11, 19\}$?  
+   a) 11  
+   b) 19  
+   c) 14
 
-38. Estimate √45 to the nearest integer.  
-    a) 6  
-    b) 7  
-    c) 8
+38. A right triangle has legs of length 9 cm and 12 cm. What is the length of the hypotenuse?  
+   a) 15 cm  
+   b) 18 cm  
+   c) 21 cm
 
-39. A building has 20 floors, but the elevator only stops at floors that are multiples of 3. If a person starts at the ground floor (0), how many floors can they visit?  
-    a) 6  
-    b) 7  
-    c) 8
+39. What is the sum of the first 10 positive odd integers ($1 + 3 + 5 + \dots + 19$)?  
+   a) 90  
+   b) 100  
+   c) 110
 
-40. A clock loses 4 minutes every hour. If it shows 6:00 AM now, what will it display after 24 actual hours?  
-    a) 4:24 AM  
-    b) 5:36 AM  
-    c) 6:00 AM
+40. If $A = \{1, 2, 3, 4\}$ and $B = \{3, 4, 5, 6\}$, how many elements are in $A \cup B$?  
+   a) 8  
+   b) 4  
+   c) 6
 
-41. What is the next number in the sequence: 1, 2, 4, 8, 16, __ ?  
-    a) 32  
-    b) 64  
-    c) 128
+41. What is the value of $\frac{3}{4} + \frac{5}{6}$?  
+   a) $19/12$  
+   b) $8/10$  
+   c) $17/12$
 
-42. A car travels from City A to City B at 60 km/h and returns at 40 km/h. What is the average speed for the round trip?  
-    a) 45 km/h  
-    b) 48 km/h  
-    c) 50 km/h
+42. A circle has circumference $16\pi\text{ cm}$. What is its area?  
+   a) $32\pi\text{ cm}^2$  
+   b) $64\pi\text{ cm}^2$  
+   c) $16\pi\text{ cm}^2$
 
-43. If a rectangle has a length of 8 cm and a width of 5 cm, what is its area?  
-    a) 30 cm²  
-    b) 40 cm²  
-    c) 50 cm²
+43. If 8 workers can build a wall in 12 days, how many days will 6 workers take at the same rate?  
+   a) 9 days  
+   b) 14 days  
+   c) 16 days
 
-44. A person invests ₹1000 at a 5 % annual interest rate (compounded annually). How much will they have after 2 years?  
-    a) ₹1050  
-    b) ₹1100  
-    c) ₹1102.50
+44. What is the binary representation of the decimal number 25?  
+   a) 11001  
+   b) 10101  
+   c) 11010
 
-45. What is the sum of the interior angles of a triangle?  
-    a) 180°  
-    b) 270°  
-    c) 360°
+45. A cylindrical tank has radius 4 m and height 5 m. What is its volume?  
+   a) $40\pi\text{ m}^3$  
+   b) $80\pi\text{ m}^3$  
+   c) $20\pi\text{ m}^3$
 
-46. A shopkeeper buys 20 items for ₹100 and sells them at ₹6 per item. What is his profit?  
-    a) ₹20  
-    b) ₹40  
-    c) ₹60
+46. What is the sum of the roots of the quadratic equation $x^2 - 7x + 10 = 0$?  
+   a) 10  
+   b) $-7$  
+   c) 7
 
-47. If a clock shows 9:45 AM, what is its mirror-image time?  
-    a) 6:15 PM  
-    b) 6:45 PM  
-    c) 9:15 PM
+47. A store increases a \$200 item's price by $10\%$ and then decreases the new price by $10\%$. What is the final price?  
+   a) \$198  
+   b) \$200  
+   c) \$196
 
-48. What is the next number in the sequence: 2, 4, 8, 16, __ ?  
-    a) 32  
-    b) 64  
-    c) 128
+48. How many minutes are there in 3.25 hours?  
+   a) 185 minutes  
+   b) 195 minutes  
+   c) 205 minutes
 
-49. A person travels 30 km in 2 hours. What is their average speed?  
-    a) 10 km/h  
-    b) 15 km/h  
-    c) 20 km/h
+49. If $f(x) = 2x^2 - 3$, what is $f(-3)$?  
+   a) 12  
+   b) 21  
+   c) 15
 
-50. If a number is multiplied by 3 and then 5 is added, the result is 23. What is the number?  
-    a) 5  
-    b) 6  
-    c) 7 
+50. What is the next term in the geometric sequence $5, 15, 45, 135, \dots$?  
+   a) 405  
+   b) 395  
+   c) 415

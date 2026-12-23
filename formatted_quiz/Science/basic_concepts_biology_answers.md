@@ -25,28 +25,28 @@
 23. a) Barbara McClintock
 24. a) Down syndrome
 25. a) Electron microscope
-26. a) Cancer resistance
-27. a) Lynn Margulis
-28. a) CRISPR‑Cas9
-29. a) Platypus
-30. a) Bacterial transformation
-31. a) Paul Berg
-32. a) Mycoplasma genitalium
-33. a) Stephen Jay Gould
-34. a) Cryoprotectant production
-35. a) Nettie Stevens
-36. a) Greenland shark
-37. a) Paris japonica (Japanese canopy plant)
-38. a) Polymerase Chain Reaction (PCR)
-39. a) Ernst Haeckel
-40. a) Mimivirus
-41. a) William Harvey
-42. a) Ribozyme
-43. a) Richard Dawkins
-44. a) Enzymes
-45. a) Prochlorococcus
-46. c) Both a and b
-47. a) George Beadle
-48. a) Ordovician
-49. a) Jane Goodall
-50. a) Wood Wide Web 
+26. a) Adenosine triphosphate (ATP)
+27. b) Phagocytosis
+28. c) Cerebellum
+29. a) Commensalism
+30. b) Amylase
+31. c) Heterozygous
+32. a) Pulmonary arteries
+33. b) Hemoglobin
+34. c) Fungi
+35. a) Apoptosis
+36. b) Insulin
+37. c) Stomata
+38. a) Uracil
+39. b) Myelin
+40. c) Nitrogen fixation
+41. a) Nephron
+42. b) Chondrichthyes
+43. c) Carrying capacity
+44. a) Golgi apparatus
+45. b) Pleiotropy
+46. c) Frederick Griffith
+47. a) Cnidocytes
+48. b) Tundra
+49. c) Phylogeny
+50. a) Passive immunity

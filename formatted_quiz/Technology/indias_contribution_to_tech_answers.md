@@ -25,28 +25,29 @@
 23. c) Meesho  
 24. b) Reliance Jio  
 25. c) Perfios  
-26. c) Wipro  
-27. c) Staqu Technologies  
-28. b) ITC Limited  
-29. c) Wysa  
-30. a) Larsen & Toubro  
-31. c) Cellestial E‑Mobility  
-32. b) Adani Green Energy  
-33. c) Kritsnam Technologies  
-34. c) One97 Communications  
-35. a) Pixxel  
-36. c) Adani Defence & Aerospace  
-37. a) Delhivery  
-38. a) Tata Power  
-39. a) BinClean Solutions  
-40. a) Tata Elxsi  
-41. a) CropIn  
-42. a) Infosys BPM  
-43. a) Veridian  
-44. b) Tata Motors  
-45. b) Vernacular.ai  
-46. a) Thermax  
-47. a) HealthifyMe  
-48. a) Jain Irrigation Systems  
-49. b) Lucideus  
-50. a) Reliance Industries 
+
+26. b) Ajay Bhatt
+27. c) N. R. Narayana Murthy
+28. a) Jagadish Chandra Bose
+29. b) PARAM 8000
+30. c) Satya Nadella
+31. a) Sundar Pichai
+32. b) Aadhaar
+33. c) Sabeer Bhatia
+34. a) ONDC
+35. b) BharatNet
+36. c) Skyroot Aerospace
+37. a) Agnikul Cosmos
+38. b) NavIC
+39. c) IIT Madras
+40. a) IndiaAI Mission
+41. b) TCS
+42. c) F. C. Kohli
+43. a) Manindra Agrawal
+44. b) BharOS
+45. c) Raj Reddy
+46. a) DigiLocker
+47. b) CRED
+48. c) Aditya-L1
+49. a) Vinod Dham
+50. b) Vinod Khosla

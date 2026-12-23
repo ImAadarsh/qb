@@ -75,127 +75,128 @@
     b) Research In Motion's touch‑screen tablet to compete with the iPad  
     c) An upcoming e‑reader from Amazon
 
-16. Which Japanese imaging major planned to introduce a mouse‑calculator called 'X Mark I Mouse'?  
-    a) Nikon  
-    b) Canon  
-    c) Sony
 
-17. Which company sold off social‑network Bebo, chat client ICQ, and an investment in Kayak?  
-    a) Yahoo  
-    b) AOL  
-    c) Microsoft
+16. Which programming language, created by Brendan Eich in 10 days in 1995, powers interactivity in web browsers?  
+   a) JavaScript  
+   b) ActionScript  
+   c) VBScript
 
-18. Which site—founded by PayPal co‑founder Max Levchin and making widgets—was bought by Google for $182 million?  
-    a) RockYou  
-    b) Slide  
-    c) Meebo
+17. What does USB stand for in computer connectivity?  
+   a) Unified System Bridge  
+   b) Universal Serial Bus  
+   c) Ultra Speed Bus
 
-19. Which Microsoft Live Labs Web‑optimised visualisation technology began under the name Sand Codex?  
-    a) Silverlight  
-    b) Seadragon  
-    c) Deep Zoom
+18. Which tech giant acquired the code-hosting platform GitHub for $7.5 billion in 2018?  
+   a) Google  
+   b) IBM  
+   c) Microsoft
 
-20. Which website allowed viewing of charity pledges made by billionaires such as Larry Ellison and Bill Gates?  
-    a) CharityNavigator.org  
-    b) GivingPledge.org  
-    c) BillionairesGivingBack.org
+19. What is the name of the distributed, append-only ledger technology underlying Bitcoin?  
+   a) Blockchain  
+   b) Tokenization  
+   c) Sharding
 
-21. Who is credited with inventing the Lisp programming language and coining the term 'Artificial Intelligence'?  
-    a) Alan Turing  
-    b) John McCarthy  
-    c) Marvin Minsky
+20. Which 1984 personal computer by Apple popularized the graphical user interface and mouse for mainstream buyers?  
+   a) Apple IIc  
+   b) Macintosh  
+   c) Newton
 
-22. Who was the COO of Apple at the time?  
-    a) Steve Jobs  
-    b) Tim Cook  
-    c) Jonathan Ive
+21. In computer networking, what does VPN stand for?  
+   a) Verified Packet Node  
+   b) Visual Port Network  
+   c) Virtual Private Network
 
-23. Which famous brand launched "TheSmokingJacket.com," a site with no nudity but plenty of sex talk and jokes?  
-    a) Victoria's Secret  
-    b) Playboy  
-    c) Hustler
+22. Which open-source relational database management system uses an elephant named Slonik as its mascot?  
+   a) PostgreSQL  
+   b) MySQL  
+   c) SQLite
 
-24. Which American politician sparked a Twitter meme by coining the word 'refudiate'?  
-    a) Hillary Clinton  
-    b) Sarah Palin  
-    c) Nancy Pelosi
+23. Which reversible connector standard, introduced in 2014, supports high-speed data, video, and power delivery?  
+   a) Mini-USB  
+   b) USB-C  
+   c) DisplayPort
 
-25. Which company was set to buy most of Motorola's wireless‑network equipment business for about $1.2 billion?  
-    a) Ericsson  
-    b) Nokia Siemens  
-    c) Alcatel‑Lucent
+24. Which Finnish software engineer created the Linux kernel in 1991?  
+   a) Richard Stallman  
+   b) Bjarne Stroustrup  
+   c) Linus Torvalds
 
-26. Paul D. Ceglia claimed to own 84 % of which site, citing a contract with the founder?  
-    a) Twitter  
-    b) Facebook  
-    c) LinkedIn
+25. What does HDMI stand for in audio-video connectivity?  
+   a) High-Definition Multimedia Interface  
+   b) Hybrid Digital Media Input  
+   c) Hardware Display Monitor Interface
 
-27. The "Gorilla Grip of Death" referred to which tech‑world issue?  
-    a) A computer virus  
-    b) Holding the iPhone 4 in a way that affected antenna performance  
-    c) A dangerous new video game
+26. Which 1998 search engine, founded by Larry Page and Sergey Brin, used the PageRank algorithm?  
+   a) AltaVista  
+   b) Google  
+   c) Lycos
 
-28. Which American actress held the patent that underpins Wi‑Fi, GPS, and mobile communications?  
-    a) Marilyn Monroe  
-    b) Hedy Lamarr  
-    c) Grace Hopper
+27. In cybersecurity, what is a zero-day vulnerability?  
+   a) An expired SSL certificate  
+   b) A password reset bug  
+   c) A software flaw unknown to the vendor with no patch yet
 
-29. Thomas Flowers designed the world's first programmable electronic computer. Name it.  
-    a) ENIAC  
-    b) Colossus  
-    c) ABC
+28. Which company created the Swift programming language in 2014 for iOS and macOS development?  
+   a) Apple  
+   b) Meta  
+   c) Oracle
 
-30. If Dennis Ritchie is known for C, who created the D programming language?  
-    a) Bjarne Stroustrup  
-    b) Walter Bright  
-    c) James Gosling
+29. What does JSON stand for as a lightweight data-interchange format?  
+   a) Java Standard Object Network  
+   b) JavaScript Object Notation  
+   c) Joined System Output Node
 
-31. What was the first entirely Indian‑made web‑browser, announced at the time?  
-    a) Bharat Browser  
-    b) Epic  
-    c) Indus Explorer
+30. Which 1971 Intel chip was the world's first commercially available single-chip microprocessor?  
+   a) Intel 8086  
+   b) Intel 8080  
+   c) Intel 4004
 
-32. Which tech company logged a $2.9 billion profit—its best quarter in 42 years?  
-    a) Apple  
-    b) Intel  
-    c) Microsoft
+31. What is the name of the open-source containerization platform launched in 2013 by Solomon Hykes and dotCloud?  
+   a) Docker  
+   b) Vagrant  
+   c) Ansible
 
-33. According to Google's DoubleClick Ad Planner, which site topped the list of the 1,000 most‑visited websites?  
-    a) Google.com  
-    b) Facebook.com  
-    c) Yahoo.com
+32. In cloud computing, what does SaaS stand for?  
+   a) Storage as a System  
+   b) Software as a Service  
+   c) Server as a Solution
 
-34. Which tech major announced a $100‑million healthcare initiative?  
-    a) Microsoft  
-    b) IBM  
-    c) Google
+33. Which cloud platform launched Elastic Compute Cloud (EC2) virtual servers in 2006?  
+   a) Google Cloud  
+   b) Microsoft Azure  
+   c) Amazon Web Services
 
-35. What was the name of the password‑stealing Firefox add‑on that Mozilla disabled after 1,800 downloads?  
-    a) Password Phisher  
-    b) Mozilla Sniffer  
-    c) Keylogger Pro
+34. What programming paradigm organizes software around objects and classes?  
+   a) Object-oriented programming  
+   b) Procedural assembly  
+   c) Logic programming
 
-36. Codename for Intel's micro‑architecture successor to Nehalem?  
-    a) Ivy Bridge  
-    b) Sandy Bridge  
-    c) Haswell
+35. Which company developed the Go (Golang) programming language, announced in 2009?  
+   a) Apple  
+   b) Google  
+   c) Dropbox
 
-37. Which company makes the 'Epic' browser mentioned earlier?  
-    a) Google  
-    b) Hidden Reflex  
-    c) Mozilla
+36. What does LED stand for in display and lighting technology?  
+   a) Linear Energy Diode  
+   b) Low Emission Display  
+   c) Light-Emitting Diode
 
-38. In a marketing exercise, which brand launched a Facebook app that "whitens" your profile picture?  
-    a) Dove  
-    b) Vaseline  
-    c) Olay
+37. Which 1994 online marketplace was originally incorporated under the name Cadabra?  
+   a) Amazon  
+   b) eBay  
+   c) Rakuten
 
-39. Sophos reported India was #2 in spam. Which country topped the list?  
-    a) China  
-    b) US  
-    c) Russia
+38. What is the name of the ultra-fast memory located directly inside or next to CPU cores?  
+   a) Virtual memory  
+   b) Cache memory  
+   c) Swap space
 
-40. The first ARPANET message was "login." On which letter did the link crash?  
-    a) O  
-    b) G  
-    c) I 
+39. Which network protocol automatically assigns IP addresses to devices joining a local network?  
+   a) ARP  
+   b) ICMP  
+   c) DHCP
+
+40. What does MFA stand for in digital account security?  
+   a) Multi-Factor Authentication  
+   b) Managed Firewall Access  
+   c) Mainframe File Authorization

@@ -125,127 +125,127 @@
     b) Satyendra Nath Bose  
     c) C.V. Raman
 
-26. Which Indian company manufactures the Oxford‑AstraZeneca COVID‑19 vaccine under the brand name Covishield?  
-    a) Serum Institute of India  
-    b) Bharat Biotech  
-    c) Zydus Cadila
+26. Which Indian mathematician, known for his extraordinary intuition in number theory, collaborated with G. H. Hardy at Cambridge?  
+   a) Srinivasa Ramanujan  
+   b) Harish-Chandra  
+   c) P. C. Mahalanobis
 
-27. What is the name of the Bollywood film that portrays the story of India's Mars Orbiter Mission (Mangalyaan)?  
-    a) Mission Mangal  
-    b) Rocket Boys  
-    c) Pad Man
+27. In August 2023, which ISRO mission made India the first country to soft-land near the lunar south pole?  
+   a) Chandrayaan-2  
+   b) Chandrayaan-3  
+   c) Mangalyaan
 
-28. Which Indian city is often referred to as the "Biotech Capital of India"?  
-    a) Bangalore  
-    b) Hyderabad  
-    c) Pune
+28. Who is widely regarded as the 'Father of the Indian Space Program' and founded the Physical Research Laboratory?  
+   a) Satish Dhawan  
+   b) A. P. J. Abdul Kalam  
+   c) Vikram Sarabhai
 
-29. What indigenous technology was used by the Indian government to manage and track the COVID‑19 vaccination drive?  
-    a) Co‑WIN  
-    b) Aarogya Setu  
-    c) UMANG
+29. Which ancient Indian physician authored the 'Sushruta Samhita', a foundational text describing surgical instruments and plastic surgery?  
+   a) Sushruta  
+   b) Charaka  
+   c) Vagbhata
 
-30. Which Indian hospital chain is known for performing the first successful liver transplant in India?  
-    a) Apollo Hospitals  
-    b) Christian Medical College (CMC) Vellore  
-    c) All India Institute of Medical Sciences (AIIMS)
+30. What is the name of India's first dedicated solar observation spacecraft, launched by ISRO in September 2023 to the Sun-Earth L1 point?  
+   a) Surya-1  
+   b) Aditya-L1  
+   c) Bhaskara-2
 
-31. What is the name of the Indian Institute of Science‑developed ventilator that was rapidly deployed during the COVID‑19 pandemic?  
-    a) Praana  
-    b) AgVa  
-    c) Jyoti
+31. Which Indian-American biochemist won the 1968 Nobel Prize in Physiology or Medicine for helping decipher the genetic code?  
+   a) Venkatraman Ramakrishnan  
+   b) Homi J. Bhabha  
+   c) Har Gobind Khorana
 
-32. Which Indian company developed the world's first DNA plasmid‑based vaccine for COVID‑19?  
-    a) Zydus Cadila  
-    b) Serum Institute of India  
-    c) Bharat Biotech
+32. Who founded the Indian Statistical Institute (ISI) in Kolkata and developed the Mahalanobis distance metric?  
+   a) Prasanta Chandra Mahalanobis  
+   b) C. R. Rao  
+   c) S. N. Bose
 
-33. Which Indian film featured a scientist inventing a low‑cost sanitary pad‑making machine to empower women in rural India?  
-    a) Mission Mangal  
-    b) Pad Man  
-    c) Toilet: Ek Prem Katha
+33. Which Indian botanist and physicist demonstrated that plants respond to external stimuli and founded the Bose Institute?  
+   a) Birbal Sahni  
+   b) Jagadish Chandra Bose  
+   c) M. S. Swaminathan
 
-34. What is the name of the Indian‑developed payment system that enables real‑time fund transfers between bank accounts?  
-    a) Unified Payments Interface (UPI)  
-    b) Immediate Payment Service (IMPS)  
-    c) National Electronic Funds Transfer (NEFT)
+34. Who is celebrated as the 'Father of India's Green Revolution' for introducing high-yielding wheat varieties?  
+   a) Verghese Kurien  
+   b) Homi J. Bhabha  
+   c) M. S. Swaminathan
 
-35. Which Indian space mission successfully placed a satellite into orbit around Mars in its first attempt?  
-    a) Mangalyaan  
-    b) Chandrayaan‑1  
-    c) Gaganyaan
+35. Which Indian chemist founded Bengal Chemicals & Pharmaceuticals, India's first pharmaceutical company, in 1901?  
+   a) Prafulla Chandra Ray  
+   b) Shanti Swarup Bhatnagar  
+   c) C. N. R. Rao
 
-36. What is the name of the Indian COVID‑19 vaccine developed by Bharat Biotech?  
-    a) Covaxin  
-    b) Covishield  
-    c) Sputnik V
+36. What was the name of India's first indigenously built satellite, launched in 1975?  
+   a) Rohini  
+   b) Aryabhata  
+   c) INSAT-1A
 
-37. What is the name of the Indian Institute of Science (IISc) startup that is developing a next‑generation COVID‑19 vaccine?  
-    a) Mynvax  
-    b) String Bio  
-    c) Pandorum Technologies
+37. Which Indian structural biologist won the 2009 Nobel Prize in Chemistry for studies of the structure and function of the ribosome?  
+   a) C. N. R. Rao  
+   b) G. N. Ramachandran  
+   c) Venkatraman Ramakrishnan
 
-38. Which Indian company is a leading manufacturer of medical devices and equipment, including ventilators?  
-    a) AgVa Healthcare  
-    b) Reliance Life Sciences  
-    c) Biocon
+38. Who is known as the 'Missile Man of India' for his leadership in developing the Agni and Prithvi missiles and later served as President?  
+   a) A. P. J. Abdul Kalam  
+   b) Raja Ramanna  
+   c) K. Sivan
 
-39. What is the name of the Indian government's initiative to provide affordable and quality generic medicines to all?  
-    a) Pradhan Mantri Jan Aushadhi Yojana  
-    b) National Health Mission  
-    c) Ayushman Bharat
+39. Which ancient Indian astronomer and mathematician wrote 'Aryabhatiya' and accurately approximated the value of pi?  
+   a) Bhaskara II  
+   b) Aryabhata  
+   c) Brahmagupta
 
-40. Which Indian city is a major hub for Information Technology (IT) and is often called the "Silicon Valley of India"?  
-    a) Mumbai  
-    b) Bangalore  
-    c) Chennai
+40. What is the name of India's 2013 Mars orbiter mission that succeeded in entering Martian orbit on its very first attempt?  
+   a) Shukrayaan-1  
+   b) Gaganyaan  
+   c) Mangalyaan
 
-41. Which Indian company is a major player in the development of biosimilars and biopharmaceuticals?  
-    a) Biocon  
-    b) Dr. Reddy's Laboratories  
-    c) Sun Pharmaceutical Industries
+41. Which Indian physicist co-developed the Ramachandran plot, a fundamental tool for visualizing protein backbone angles?  
+   a) G. N. Ramachandran  
+   b) E. C. G. Sudarshan  
+   c) Ashoke Sen
 
-42. What is the name of the Indian government's national digital health mission to create a unified healthcare ecosystem?  
-    a) Ayushman Bharat Digital Mission  
-    b) National Digital Health Blueprint  
-    c) National Health Stack
+42. Who was the first woman to earn a PhD in science from an Indian university (1944) and pioneered organic chemistry research on medicinal plants?  
+   a) Tessy Thomas  
+   b) Asima Chatterjee  
+   c) Janaki Ammal
 
-43. What is the name of the Indian company developing mRNA vaccines for COVID‑19 and other infectious diseases?  
-    a) Gennova Biopharmaceuticals  
-    b) Panacea Biotec  
-    c) Cadila Healthcare
+43. Which Indian paleobotanist founded the Institute of Palaeobotany in Lucknow, now named in his honor?  
+   a) Salim Ali  
+   b) Panchanan Maheshwari  
+   c) Birbal Sahni
 
-44. Which Indian tech company is credited with building India's first supercomputer?  
-    a) Centre for Development of Advanced Computing (C‑DAC)  
-    b) Tata Consultancy Services (TCS)  
-    c) Infosys
+44. What is the name of ISRO's human spaceflight program aimed at sending Indian astronauts (Gaganyatris) to low Earth orbit?  
+   a) Gaganyaan  
+   b) Vyommitra  
+   c) Chandrayaan
 
-45. What is the name of the Indian railway coach factory that developed a low‑cost ventilator during the COVID‑19 pandemic?  
-    a) Rail Coach Factory, Kapurthala  
-    b) Integral Coach Factory, Chennai  
-    c) Modern Coach Factory, Raebareli
+45. Which Indian scientist was the first Director-General of CSIR and has India's premier annual science prize named after him?  
+   a) Vikram Sarabhai  
+   b) Shanti Swarup Bhatnagar  
+   c) Meghnad Saha
 
-46. Which Indian institute has developed a biodegradable and affordable alternative to plastic?  
-    a) IIT Delhi  
-    b) Indian Association for the Cultivation of Science  
-    c) CSIR‑National Chemical Laboratory
+46. Who is known as the 'Missile Woman of India' for heading the Agni-IV and Agni-V missile projects at DRDO?  
+   a) Ritu Karidhal  
+   b) Gagandeep Kang  
+   c) Tessy Thomas
 
-47. What is the name of the Indian space agency's proposed mission to study Venus?  
-    a) Shukrayaan‑1  
-    b) Mangalyaan‑2  
-    c) Gaganyaan‑2
+47. Which 12th-century Indian mathematician wrote 'Lilavati' and 'Bijaganita', advancing algebra and calculus concepts?  
+   a) Bhaskara II  
+   b) Madhava of Sangamagrama  
+   c) Varahamihira
 
-48. Which Indian AI start‑up created a robot to sanitize public spaces?  
-    a) Inventus  
-    b) Vistan Robotics  
-    c) GreyOrange
+48. Which Indian-born physicist developed the quantum theory of optical coherence and the V-A theory of weak interactions?  
+   a) Homi J. Bhabha  
+   b) E. C. G. Sudarshan  
+   c) Jayant Narlikar
 
-49. Which Indian company developed India's first indigenously designed 750 kV transformer?  
-    a) Bharat Heavy Electricals Limited (BHEL)  
-    b) Larsen & Toubro  
-    c) Reliance Infrastructure
+49. What is the name of India's indigenous navigation satellite constellation developed by ISRO, also known as NavIC?  
+   a) GAGAN  
+   b) SARAL  
+   c) IRNSS
 
-50. What is the name of the Indian campaign that promotes technology adoption in rural communities?  
-    a) Digital India  
-    b) BharatNet  
-    c) Pradhan Mantri Gramin Digital Saksharta Abhiyan (PMGDISHA) 
+50. Which Indian virologist was elected Fellow of the Royal Society in 2019 for her work on rotavirus vaccines and enteric diseases?  
+   a) Gagandeep Kang  
+   b) Indira Hinduja  
+   c) Soumya Swaminathan

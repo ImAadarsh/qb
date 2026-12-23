@@ -25,28 +25,28 @@
 23. c) Taj‑ul‑Masajid  
 24. a) Kalpana Chawla  
 25. b) Bangalore  
-26. a) Jog Falls  
-27. c) Rabindranath Tagore  
-28. b) Jammu and Kashmir  
-29. a) Golden Temple  
-30. c) Abhinav Bindra  
-31. b) Surat  
-32. a) Indian Museum  
-33. b) Chanakya  
-34. a) Tamil Nadu  
-35. b) St. Cathedral  
-36. a) Salman Rushdie  
-37. b) Bangalore  
-38. a) Arignar Anna Zoological Park  
-39. c) Ved Vyasa  
-40. b) Nagaland  
-41. a) Birla Planetarium  
-42. a) Vinoba Bhave  
-43. b) Surat  
-44. b) Ellora Caves  
-45. b) Valmiki  
-46. a) Kerala  
-47. a) Howrah Bridge  
-48. a) Ravi Shankar  
-49. a) Pune  
-50. c) Great Indian Bustard Sanctuary 
+26. b) Nalanda Mahavihara  
+27. a) A.R. Rahman  
+28. c) Madhya Pradesh  
+29. b) Mohiniyattam  
+30. a) Khushwant Singh  
+31. c) Rajasthan  
+32. b) Pandit Shivkumar Sharma  
+33. a) Ellora Caves  
+34. c) Arundhati Roy  
+35. b) Rath Yatra  
+36. a) Kalamkari  
+37. c) Kolkata  
+38. b) S.S. Rajamouli  
+39. a) Gujarat  
+40. c) Sarojini Naidu  
+41. b) Kalaripayattu  
+42. a) Charminar  
+43. c) R.K. Narayan  
+44. b) Manipur  
+45. a) Khayal  
+46. c) Nek Chand  
+47. b) Silappatikaram  
+48. a) Madhya Pradesh  
+49. c) Tabla  
+50. b) Navratri  
