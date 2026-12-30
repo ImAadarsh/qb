@@ -102,10 +102,10 @@
     b) Rectangle  
     c) Both are equal
 
-21. A square and a rectangle have the same perimeter of 40 cm. The rectangle has a length of 12 cm. Which shape has a larger area?  
-    a) Square  
-    b) Rectangle  
-    c) Both are equal
+21. What is the value of $15^2 - 14^2$?  
+    a) 29  
+    b) 27  
+    c) 31
 
 22. A circular pond has radius 7 m. If fencing costs ₹50 per meter, how much will it cost to fence around the pond? (Use π = 3.14)  
     a) ₹2000  
@@ -118,7 +118,7 @@
     c) 6
 
 24. If x:y = 3:5 and x + y = 40, what is the value of x?  
-    a) 10  
+    a) 15  
     b) 20  
     c) 18
 

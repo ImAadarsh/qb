@@ -24,7 +24,7 @@
 22. a) She developed number theory
 23. a) Georg Cantor
 24. a) Karl Weierstrass
-25. b) Mikhail V. Ostrogradsky
+25. b) Mikhail Ostrogradsky
 26. b) Archimedes
 27. a) Leonhard Euler
 28. c) Muhammad ibn Musa al-Khwarizmi

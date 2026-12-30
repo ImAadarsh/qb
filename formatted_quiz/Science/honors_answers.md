@@ -12,7 +12,7 @@
 10. c) Wolf Prize
 11. a) Technology & film
 12. c) George Box Medal
-13. a) Space sciences & earth sciences
+13. a) Space & earth sciences
 14. b) All branches of engineering
 15. b) UNESCO Kalinga Prize
 16. a) Neuroscience, nanoscience & astronomy

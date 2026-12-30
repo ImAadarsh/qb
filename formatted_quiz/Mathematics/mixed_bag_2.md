@@ -76,7 +76,7 @@
     c) 16
 
 16. A person invests ₹1 000 at a 5 % annual interest rate. How much will they have after 1 year?  
-    a) ₹1 050  
+    a) ₹1,050  
     b) ₹1 100  
     c) ₹1 150
 

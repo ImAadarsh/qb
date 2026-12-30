@@ -1,19 +1,19 @@
 **ANSWER KEY: Modern Technology**
 
-1. b) The header changed to 'Goooooooal'
+1. b) The header at the bottom changed to 'Goooooooal' from the usual 'Goooooogle'.
 2. b) Background imagery
 3. b) Adobe Integrated Runtime
-4. b) Google's new Web indexing system (Caffeine)
+4. b) It is Google's new Web indexing system that provides 50 % fresher results than its last index.
 5. b) iOS
 6. b) VMware
 7. b) Supercomputers
 8. b) David Beckham
-9. b) An object file without source code
+9. b) An object file loaded into the kernel without publicly available source code
 10. b) Universal Media Disc (UMD)
 11. b) Bing Cashback
 12. b) Nokia
 13. b) Michael Jordan
-14. b) MPEG LA consortium
+14. b) MPEG LA consortium of 26 companies
 15. b) Raymie Stata
 16. b) Qualcomm
 17. b) HTC Corporation
